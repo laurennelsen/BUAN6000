@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-course-content-format" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Course Content and Format</title>
+
+
+<subsection xml:id="subsec-course-description">
+    <title>Course Description</title>
+
+    <p>
+        This course will provide students with an understanding of how organizations can successfully collect, organize, manipulate, use, prospect and present data. Students will manipulate and interpret actual data using software such as Excel, SPSS, Power BI, Tableau, or Watson.    </p>
+    <p>
+        <em>Prerequisite Information: 
+        </em>
+    </p>
+    <p>
+        Successful completion of QUAN 2020 and Junior standing in the College of Business are required.  You are expected to be proficient in Excel – do not expect class time to be devoted to learning Excel basics.    </p>
+    
+</subsection>
+
+
+<subsection xml:id="subsec-course-format">
+    <title>Course Format</title>
+
+    <p>
+        The course will be online, and a tentative schedule is included later in the syllabus.  On Canvas, the course is organized by weekly modules. 
+    </p>
+    <p>
+        Based on a background coverage of Descriptive Statistics, Data Visualization, Probability, Statistical Inference, and the philosophy of information presentation, we will use Excel and Tableau to produce data analysis of real-world data samples.
+
+        </p>
+
+        <p>
+        This class may be run more informally than what you might have experienced in QUAN 2010 and 2020.  You are now more experienced and mature learners, and our course will focus mostly on projects/case studies/quizzes/homework instead of exams.  You should do the assigned reading from the schedule below each week.
+        
+    </p>
+    
+</subsection>
+
+
+<subsection xml:id="subsec-learning-objectives">
+    <title>Course Learning Objectives</title>
+
+    <p>
+
+<ul>
+    <li>
+        <p>
+            Students will understand the principles and concepts of descriptive statistics in a business context, extending the coverage in QUAN 2010 and QUAN 2020.
+
+        </p>
+    </li>
+    <li>
+        <p>
+           Students will develop a philosophy of information presentation, and apply the concepts of descriptive statistics to make effective data displays to support decision making.
+
+        </p>
+    </li>
+    <li>
+        <p>
+           Students will apply descriptive analytics tools and software to uncover patterns and relationships in data.
+
+        </p>
+    </li>
+    <li>
+        <p>
+            Students will summarize and communicate insights provided by data in a professional business context.
+
+        </p>
+    </li>
+</ul>
+    </p>
+
+
+
+
+    
+</subsection>
+
+
+
+</section>

@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-building-on-skills" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Building on Skills We've Learned</title>
+
+  <introduction>
+    <p>
+        In this section we're going to create charts and dashboards that build on the skills we've learned so far in this class.
+    </p>
+  </introduction>
+
+  <p>
+    In the next couple examples, we're going to create <em>butterfly charts</em> (which are also sometimes called <em>tornado charts</em> or <em>diverging bar charts</em>).  They are used to show side-by-side bar charts, and an example of a butterfly chart is shown below, which is from <url href="https://www.tableau.com/blog/using-tornado-chart">this link</url>.
+  
+
+  <image source="sheets/tornadochart.png" width="60%">
+</image>
+
+</p>
+
+<exercise>
+    <title>Holiday Movies Dashboard</title>
+    <introduction>
+        
+    <p>
+        Download the files linked below.  (These files are from <url href="https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-12-12">the site at this link</url>.)
+    </p>
+    <p>
+         <url href="external/sheets/holiday_movies.csv" />
+    </p>
+    <p>
+         <url href="external/sheets/holiday_movie_genres.csv" />
+    </p>
+    <p>
+        We're going to make a dashboard <url href="https://public.tableau.com/views/HolidayMovies_17960608005630/Dashboard1?:showVizHome=no">like the one at this link</url>.
+    </p>
+    </introduction>
+
+    <task>
+        <statement>
+            <p>
+                We want to create a butterfly chart like the one below showing the number of Christmas movies and other holiday movies by decade in the dataset:
+                       <image source="sheets/HolidayButterfly.png" width="100%"></image>
+
+            </p>
+            <p>
+                <ul>
+                    <li>
+                        <p>
+                            Connect to the file <c>holiday_movies.csv</c> in Tableau.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Create a calculated field called <q>Decade</q>: <c>INT([Year] / 10) * 10</c>
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Create a calculated field called <q>Christmas movies (positive)</q> that will let us count the number of Christmas movies for each genre:
+                            <c>IF [Christmas] = TRUE THEN 1
+                                ELSE 0
+                                END</c> 
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Create a calculated field called <q>Other Holiday Movies (negative)</q> that will let us show the number of holiday movies that are not classified as Christmas movies in the negative direction:
+                            <c>IF [Christmas] = FALSE THEN -1
+                                ELSE 0
+                                END</c>
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Drag <q>Decade</q> to Rows (and make sure it is set to be a dimension), and put <q>SUM(Other Holiday Movies (negative))</q> and <q>SUM(Christmas movies (positive))</q> on Columns.
+                        </p>
+                        
+                        <p>
+                            Click the dropdown arrow on <q>SUM(Christmas movies (positive))</q> and select <q>Dual Axis</q>.
+                        </p>
+                        <p>
+                            Change both of the marks cards to <q>bar</q>.
+                         </p>
+                         <p>
+                            Right-click on the top axis and select <q>Synchronize Axis</q>.
+                            </p>
+
+                    </li>
+                    <li>
+                        <p>
+                            Now we want to fix the values that show up when we hover over the bars.  Create the two calculated fields, and drag them to detail on the appropriate marks card:
+                            <ul>
+                                <li>
+                                    <p><q>Number of other holiday movies</q>
+                                        <c>ABS([Other Holiday Movies (negative)])</c>
+                                    </p>
+                                </li>
+                                <li>
+                                    <p><q>Number of Christmas movies</q>
+                                        <c>ABS([Christmas movies (positive)])</c>
+                                    </p>
+                                </li>
+                            </ul>
+                        </p>
+                        <p>
+                            (To remove the other labels on the bars, click <q>Tooltip</q> on each marks card, and edit what is shown.)
+                        </p>
+                        </li>
+                </ul>
+            </p>
+        </statement>
+    </task>
+
+    <task>
+        <statement>
+          <p>
+            The genres are entered in a format that is easier to deal with in the file <c>holiday_movie_genres.csv</c>.  Connect to this file in Tableau and establish a relationship between the tables using <q>Tconst</q>.
+         </p>
+        </statement>
+    </task>
+
+    <task>
+        <statement>
+            <p>
+                Create the other charts shown in the example dashboard and make the dashboard.
+            </p>
+        </statement>
+    </task>
+
+    
+    
+</exercise>
+
+<exercise>
+<title>City of Denver Checkbook OData Dashboard and Story Example</title>
+<introduction>
+    <p>
+    Go to the link below and connect to the dataset using OData in Tableau.  
+    </p>
+    <p>
+    <url href="https://data.colorado.gov/Business/City-of-Denver-Checkbook/wnau-xrqi/about_data" />
+  </p>
+
+  <p>
+    We are going to make a dashboard <url href="https://public.tableau.com/app/profile/lauren.nelsen/viz/ColoradoExpenses/Dashboard1?publish=yes">like this one</url>, and a story (using that dashboard) <url href="https://public.tableau.com/app/profile/lauren.nelsen/viz/ColoradoExpenses/Story1?publish=yes">like this one</url>.
+  </p>
+
+</introduction>
+
+<task>
+    <statement>
+        <p>
+            Create the butterfly chart that is shown below showing spending for the Fire Department and for Wastewater Management in different expense categories (excluding Professional Services and Safety Supplies and Equipment).
+        </p>
+        <p>
+            <image source="sheets/SpendingButterflyChart.png" width="100%"></image>
+        </p>
+        <p>
+            To do this, I recommend following the steps below:
+            <ul>
+                <li>
+                    <p>
+                        Create parameters called <q>Department A</q> and <q>Department B</q>, and set them to both be strings.  For <q>Department A</q>, set the Current Value to be <q>Wastewater Management Division</q>, and for <q>Department B</q>, set the Current Value to be <q>Fire Department</q>.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Create a calculated field called <q>Department A Spending</q>:
+                        <c>IF [Department] = [Department A] THEN
+                             [Amount]
+                            END</c>
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Create a calculated field called <q>Department B Spending</q>:
+                        <c>IF [Department] = [Department B] THEN
+                             -[Amount]
+                            END</c>
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Use the calculated fields you just created to create a chart that looks like the one below:
+                    </p>
+                    <p>
+                 <image source="sheets/spendingscreenshot.png" width="100%"></image>
+                    </p>
+                    <p>
+                        (Filter appropriately and select <q>Dual Axis</q> and <q>Synchronize Axes</q> so that your bar chart looks like the one shown.)
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Create calculated fields to label the bars with more helpful labels:
+                        <ul>
+                            <li>
+                                <p>
+                                   <q>Fire Department Spending</q>: <c>ABS(SUM([Department B Spending]))</c>
+                                </p>
+                            </li>
+                            <li>
+                                <p>
+                                   <q>Wastewater Management Spending</q>: <c>ABS(SUM([Department A Spending]))</c>
+                                </p>
+                            </li>
+                        </ul>
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Edit the tooltips to only display helpful values on the bars.
+                    </p>
+                </li>
+            </ul>
+        </p>
+    </statement>
+</task>
+
+
+<task>
+    <statement>
+        <p>
+            Create treemaps to show spending by category and subcategory in the Fire Department and in Wastewater Management.  (These are the charts on the bottom of the <url href="https://public.tableau.com/app/profile/lauren.nelsen/viz/ColoradoExpenses/Dashboard1?publish=yes">example dashboard</url>.)
+        </p>
+        <p>
+            Create a dashboard with the butterfly chart at the top and the treemaps at the bottom, as shown in the above example.
+        </p>
+    </statement>
+</task>
+
+
+<task>
+    <statement>
+        <p>
+            Now create Sankey charts showing the flow of money by category and subcategory in the Fire Department and in Wastewater Management, as in the images below.
+       <image source="sheets/SankeyFire.png" width="100%"></image>
+        <image source="sheets/SankeyWastewater.png" width="100%"></image>
+        </p>
+    </statement>
+</task>
+
+
+<task>
+    <statement>
+        <p>
+            Create a story <url href="https://public.tableau.com/app/profile/lauren.nelsen/viz/ColoradoExpenses/Story1?publish=yes">like this one</url> that has the dashboard and the Sankey charts that you have already created.
+        </p>
+    </statement>
+</task>
+      
+    </exercise>
+
+
+
+<exercise>
+<title>FAA Passenger Boarding (Enplanement) Data</title>
+
+<p>
+    Go to <url href="https://www.faa.gov/airports/planning_capacity/passenger_allcargo_stats/passenger">this link</url> and download the <q>CY 2025 Passenger Boarding Data
+</q>.
+</p>
+<p>
+    Make a story (made up of dashboards) like the one at <url href="https://public.tableau.com/views/Airports_17962676522200/Story1">this link</url>.
+</p>
+
+
+
+</exercise>
+
+
+
+  </section>

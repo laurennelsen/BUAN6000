@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<chapter xml:id="ch-data-visualization" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Data Visualization</title>
+
+<introduction>
+  <p>
+    <p> (This is Chapter 3 in our textbook.) </p>
+
+  </p>
+</introduction>
+
+  <!-- include sections -->
+   <xi:include href="sec-data-viz-slides.ptx" />
+   <xi:include href="sec-data-viz-exercises.ptx" />
+   <xi:include href="sec-extra-tableau-practice.ptx" />
+   <xi:include href="sec-generative-ai-and-data-viz.ptx" />
+
+</chapter>

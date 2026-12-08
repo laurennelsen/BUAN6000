@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-instructor-info" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Instructor Information</title>
+
+  <introduction>
+  <p> Welcome to BUAN 3500! </p>
+  </introduction>
+
+
+
+
+
+  <p>
+    <em>Instructor:</em>  Dr. Lauren M. Nelsen
+  </p>
+  <p>
+    <em>Email:</em>	lnelsen@uccs.edu  (Note that Nelsen is spelled “en” instead of “on” at the end.)
+  </p>
+  <p>
+    <em>Office Location:</em>		Dwire Hall #362
+  </p>
+  <p>
+    <em>Office Hours:</em>
+    <ul>
+        <li>
+            <p>
+                <em>In-person office hours:</em> Tuesdays from 11am-noon and Thursdays from 9:30am-10:30am
+            </p>
+        </li>
+        <li>
+            <p>
+                <em>Online office hours:</em> Wednesday from noon-1pm (Go to the <q>Zoom</q> tab on Canvas.)
+            </p>
+        </li>
+        <li>
+            <p>
+                <em>Course Location:</em>  	Online
+            </p>
+        </li>
+    </ul>
+  </p>
+
+
+  <subsection xml:id="subsec-course-communication">
+    <title>Course Communication</title>
+
+
+    <p>
+        I do my best to reply to emails within 24 hours, but on weekends it may take longer.
+    </p>
+    <p>
+        I will use both Canvas and email to communicate with the class.
+    </p>
+    
+  </subsection>
+
+
+
+
+
+</section>

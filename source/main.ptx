@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<pretext xml:lang="en-US" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <!-- we first include a file which contains the docinfo element: -->
+  <xi:include href="./docinfo.ptx" />
+
+  <book xml:id="syllabus">
+    <title>BUAN 3500: Data Visualization and Descriptive Analytics in Business</title>
+    <subtitle>Fall 2026</subtitle>
+
+    <!-- Include frontmatter -->
+    <xi:include href="./frontmatter.ptx" />
+
+    <!-- Include chapters -->
+     <!--<xi:include href="./ch-syllabus.ptx" />-->
+    <xi:include href="./ch-intro-bus-analytics.ptx" />
+    <xi:include href="./ch-descriptive-statistics.ptx" />
+    <xi:include href="./ch-data-visualization.ptx" />
+    <xi:include href="./ch-dashboards.ptx" />
+ <xi:include href="./ch-probability.ptx" />
+    <xi:include href="./ch-descriptive-data-mining.ptx" />
+    <xi:include href="./ch-statistical-inference.ptx" />
+    <xi:include href="./ch-miscellaneous.ptx" />
+   <!-- <xi:include href="./ch-videos.ptx" />--> 
+
+
+    <!-- Include backmatter -->
+    <xi:include href="./backmatter.ptx" />
+
+  </book>
+</pretext>

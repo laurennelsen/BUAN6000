@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-required-materials" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Required Materials</title>
+
+<subsection xml:id="subsec-required-materials">
+    <title>Required Texts/Readings/Materials</title>
+
+    <p>
+        <ul>
+            <li>
+                <p>
+                    Business Analytics, 5th edition, by Camm, Cochran, Fry, and Ohlmann, with MindTap.  (ISBN 9780357902226).    
+                    <ul>
+                        <li>
+                            <p>
+                                <em>Note:  This text will automatically appear as an eBook in the course Canvas page.  There will be an option to purchase a soft-bound edition if desired.
+                                        </em>
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                We will be using an online system called MindTap for this course, which comes with our book and will be integrated with Canvas.
+
+                            </p>
+                        </li>
+                    </ul>
+                </p>
+            </li>
+            <li>
+                <p>
+                   The Visual Display of Quantitative Information, 2nd edition (paperback); by Edward R. Tufte; ISBN #978-1930824133
+                </p>
+            </li>
+            <li>
+                <p>
+                    Microsoft Excel with the Data Analysis Add-In enabled.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Tableau:  In addition to Excel, we will be using a tool called Tableau for data visualization that you can download and register for free using the code below:
+                </p>
+                <li>
+                    <p>
+                       <url href=" https://www.tableau.com/academic/students" />
+
+                    </p>
+                </li>
+                <li>
+                    <p>
+                       (Tableau should also be installed on computers in the classroom.)
+
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        <em>Product Key for Tableau:</em>  TCBU-5BF8-3000-FD98-9CED
+                    </p>
+                </li>
+            </li>
+        </ul>
+    </p>
+    
+</subsection>
+
+
+<subsection xml:id="subsec-TAAP">
+    <title>TAAP:  Textbook Affordability and Access Program</title>
+
+    <p>
+        Course materials are available through TAAP (Textbook Affordability and Access Program). Log into your portal through uccs.textbookx.com. You can review your personalized value sheet within your portal to see if TAAP benefits you. There is the option to TAAP out if the program does not fit your needs.
+    </p>
+
+    <p>
+        <em>TAAP Materials Pick-Up:</em>
+    </p>
+    <p>
+        Digital course materials are generally accessed through Canvas. 
+    </p>
+    <p>
+        Physical course materials can be picked up at the Campus Store unless you opted for home delivery. 
+    </p>
+    <p>
+        <em>More Information:</em>
+    </p>
+    <p>
+        <ul>
+            <li>
+                <p>
+                <url href="https://www.uccs.edu/taap">Textbook Affordability and Access Program | UCCS </url>
+                </p>
+            </li>
+            <li>
+                <p>
+                <url href="https://uccs.textbookx.com/institutional/index.php">UCCS TAAP Portal</url>
+                </p>
+            </li>
+        </ul>
+    </p>
+    <p>
+        <em>Troubleshooting:</em>
+    </p>
+    <p>
+        Backordered items, TAAPing out, deadlines, returns, and other inquiries.  Email: shop@uccs.edu 
+    </p>
+    
+</subsection>
+
+<subsection xml:id="subsec-technology">
+    <title>Technology Requirements</title>
+
+    <p>
+        This course requires the use of a UCCS email account, a computer/laptop, and a reliable internet connection. Review the <url href="https://oit.uccs.edu/services/personal-computing-and-devices/stupurchasing">UCCS Online Technical Requirements</url>  for exact specifications. Communication will be by UCCS email and Canvas. If your UCCS email is not your primary address, consider <url href="https://support.microsoft.com/en-us/office/use-rules-to-automatically-forward-messages-45aa9664-4911-4f96-9663-ece42816d746">forwarding your UCCS email address to another account</url> you check often. All official course information must be sent through your UCCS account or Canvas.
+    </p>
+    <p>
+        (We will be meeting in a computer lab, so it's okay if you don't have a personal computer -- you can use a computer in our classroom.  But you are still expected to check email/Canvas regularly.)
+    </p>
+    
+</subsection>
+
+<subsection xml:id="subsec-tech-competencies">
+    <title>Technology Competencies</title>
+
+    <p>
+        You are expected to begin this course with basic computing skills that include using Canvas, Microsoft Word, accessing online research databases, and corresponding using your UCCS email. Knowledge of certain multimedia tools, such as PowerPoint or other audio/video platforms is a plus. See UCCS Online Technical Skills for more information. 
+    </p>
+    
+</subsection>
+
+</section>

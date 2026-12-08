@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<chapter xml:id="ch-statistical-inference" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Statistical Inference</title>
+
+<introduction>
+  <p>
+    <p> (This is Chapter 7 in our textbook.) </p>
+
+  </p>
+</introduction>
+
+  <!-- include sections -->
+   <xi:include href="sec-stats-inference-slides.ptx" />
+   <xi:include href="worksheet-confidence-intervals-hyp-testing.ptx" />
+   <xi:include href="worksheet-sample-size.ptx" />
+
+</chapter>
