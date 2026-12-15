@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-chapter6" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Chapter 6</title>
+
+
+<subsection xml:id="subsec-probability">
+    <title>Probability</title>
+    
+
+<exercise>
+    <title>Market Return</title>
+
+    <p>
+        An investor believes there are five possible outcomes for the national economy in the coming year.
+    </p>
+
+    <p>
+        <tabular halign="center">
+    <row header="yes" bottom="minor" >
+      <cell>Economic outcome </cell>
+      <cell>Probability </cell>
+      <cell>Market return </cell>
+    </row>
+    <row>
+      <cell>Rapid Expansion</cell>
+      <cell>0.12</cell>
+      <cell><m>23.0\%</m></cell>
+    </row>
+    <row>
+      <cell>Moderate Expansion</cell>
+      <cell>0.40</cell>
+      <cell><m>18.0\%</m></cell>
+    </row>
+    <row>
+      <cell>No Growth</cell>
+      <cell>0.25</cell>
+      <cell><m>15.0\%</m></cell>
+    </row>
+    <row>
+      <cell>Moderate Contraction</cell>
+      <cell>0.15</cell>
+      <cell><m>9.0\%</m></cell>
+    </row>
+    <row>
+      <cell>Serious Contraction</cell>
+      <cell>0.08</cell>
+      <cell><m>3.0\%</m></cell>
+    </row>
+  </tabular>
+    </p>
+
+    <p>
+For each outcome, the investor has estimated the market return and assessed the related probability.
+        </p>
+
+        <p>
+            Compute the mean, variance, and standard deviation of the probability distribution of the market return for the coming year.
+        </p>
+        <p>
+            (We'll compute the summary measures using the function SUMPRODUCT in Excel.)
+        </p>
+    
+    <p>
+        [insert Excel file]
+    </p>
+    
+</exercise>
+
+
+</subsection>
+
+<subsection xml:id="subsec-discrete-continuous">
+    <title>Discrete and Continuous Random Variables</title>
+    
+</subsection>
+
+<subsection xml:id="subsec-cont-dist">
+    <title>Continuous Distributions and
+Density Functions</title>
+    
+</subsection>
+
+<subsection xml:id="subsec-normal-dist">
+    <title>The Normal Distribution</title>
+    
+
+
+<exercise>
+    <title>Standardizing Returns from Mutual Funds</title>
+    
+    <p>
+        The annual returns for 30 mutual funds are included in the file
+Standardizing.xlsx. [insert Excel file]
+    </p>
+
+    <p>
+        Calculate the mean and standard deviation of each annual return and then use
+the standardizing formula to calculate the corresponding Z-value.
+    </p>
+
+    <p>
+    Objective: To use Excel® to standardize annual returns of various mutual funds.
+
+    </p>
+
+        
+</exercise>
+
+<exercise>
+    <title>Using NORM.DIST to Compute Normal Probabilities</title>
+    
+    <p>
+        The distribution for customer demand (units per month) is normal with
+mean (<m>\mu</m>) = 750 and standard deviation (<m>\sigma</m>) = 100
+    </p>
+
+    <task>
+        <statement>
+            <p>
+                Find the probability that demand will be at most 900 units/month.
+            </p>
+        </statement>
+        <answer>
+            <p>
+                <m>P(X\leq 900)=NORM.DIST(900,750,100,\text{TRUE})\approx 0.9332</m>
+            </p>
+        </answer>
+    </task>
+
+    <task>
+        <statement>
+            <p>
+                Find the probability that demand will exceed 700 units/month.
+            </p>
+        </statement>
+        <answer>
+            <p>
+                <m>P(X>700)=1-NORM.DIST(700,750,100,\text{TRUE})\approx 0.6915</m>
+            </p>
+        </answer>
+    </task>
+
+    <task>
+        <statement>
+            <p>
+                Find the probability that demand will be between 700 and 900 units/month.
+            </p>
+        </statement>
+        <answer>
+            <p>
+                <m>P(700\le X\le 900)=NORM.DIST(900,750,100,\text{TRUE})-NORM.DIST(700,750,100,\text{TRUE})\approx 0.6247</m>
+            </p>
+        </answer>
+    </task>
+
+    <task>
+        <statement>
+            <p>
+                What level of demand would be exceeded at most <m>10\%</m> of the time?
+            </p>
+        </statement>
+        <answer>
+            <p>
+                This question is asking us to find the <m>x</m> such that the probability <m>P(X\le x)=0.9</m>.  (That is, we want to find the point that has an area of 0.9 to the left.)
+            </p>
+            <p>
+                <m>NORM.INV(0.90,750,100)\approx 878.155</m>
+            </p>
+        </answer>
+    </task>
+    
+</exercise>
+
+
+</subsection>
+
+<subsection xml:id="subsec-random-variable">
+    <title>The Probability Distribution of a Random Variable</title>
+    
+</subsection>
+
+<subsection xml:id="subsec-binomial">
+    <title>The Binomial Distribution</title>
+    
+
+
+<exercise>
+    <title>Computing Binomial Probabilities</title>
+    <statement>
+        
+    <p>
+        Suppose 10 individuals receive a telemarking promotion. Each individual
+has a 0.2 probability of making a purchase. Find the probability that exactly
+3 of the 10 individuals make a purchase.
+    </p>
+
+    </statement>
+    <answer>
+        <p>
+            Let <m>X=\{\# \text{ of customers making a purchase}\}</m>.
+        </p>
+        <p>
+            <m>P(X=3)=BINOM.DIST(3,10,0.2,False)\approx 0.20133</m>
+        </p>
+    </answer>
+</exercise>
+
+[insert stuff about TRUE/FALSE for discrete distributions like this in Excel]
+
+
+<exercise>
+    <title>Daily Sales at a Supermarket</title>
+    
+    <p>
+        Historical data indicate that the amount spent per customer at a supermarket is normally distributed with mean <m>\mu=\$85</m> and standard deviation is <m>\sigma=\$30</m>.  If 500 customers shop daily, calculate <m>\mu</m> and <m>\sigma</m> for the number of customers who spend at least <m>\$100</m>.  Then calculate the probability that at least <m>30\%</m> of all customers spend at least <m>\$100</m>.
+    </p>
+
+    <p>
+        [insert Excel file]
+    </p>
+    
+</exercise>
+
+
+</subsection>
+
+<subsection xml:id="subsec-poisson-exponential">
+    <title>The Poisson and Exponential Distributions</title>
+    
+
+
+<exercise>
+    <title>Managin TV Inventory</title>
+    
+<p>
+    A department store needs to
+decide on an inventory policy for stocking TVs.
+</p>
+
+<p>
+    Monthly demand varies randomly, with a
+historical average of 17 TVs sold per month.
+</p>
+
+<p>
+   <em>Objective:</em> To model the probability distribution
+of monthly demand for plasma screen TVs with
+a Poisson distribution.
+</p>
+
+<p>
+    Let <m>X</m> be the demand in a given month, with the historical average demand per month being <m>\lambda=17</m>.
+</p>
+
+<p>
+    [insert Excel file]
+</p>
+    
+</exercise>
+
+
+</subsection>
+
+  </section>

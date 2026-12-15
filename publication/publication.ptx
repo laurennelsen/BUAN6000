@@ -50,7 +50,7 @@
     <!-- numbering should appear.                                     -->
     <!-- For use with a book organized by part, you can set the -->
     <!--  @part-structure to "decorative" or "structural" -->
-    <divisions part-structure="decorative" chapter-start="1" level="1"/>
+    <divisions part-structure="decorative" chapter-start="1" level="0"/>
     <!-- The next elements say how the levels deep to break up the    -->
     <!-- numbering of the respective elements. Can't be more than the -->
     <!-- @level on divisions above.                                   -->
@@ -77,7 +77,7 @@
   </latex>
 
   <html>
-    <analytics google-gst="G-PPQ70P783P"/>
+    <!--<analytics google-gst="G-PPQ70P783P"/>-->
 
 
     <platform host="web"/>

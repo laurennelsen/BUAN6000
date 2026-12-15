@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-chapter8" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Chapter 8:  Statistical Inference</title>
+
+<introduction>
+    <p>
+        ....big idea of statistical inference....
+    </p>
+</introduction>
+
+<subsection xml:id="subsec-sampling">
+    <title>Sampling</title>
+    
+
+<definition xml:id="def-sampling">
+    <statement>
+        <p>
+            ...simple random sampling and stratified random sampling....
+        </p>
+    </statement>
+</definition>
+
+
+</subsection>
+
+
+<subsection xml:id="subsec-sampling-distributions">
+    <title>Sampling Distributions</title>
+    
+
+<theorem xml:id="thm-central-limit">
+    <title>The Central Limit Theorem</title>
+    
+    <statement>
+        <p>
+            For any population distribution with mean <m>\mu</m> and standard deviation <m>\sigma</m>, the sampling distribution of the sample mean <m>\bar{X}</m> is approximately normal (for <m>n\ge 30</m>) with mean <m>\mu</m> and standard deviation <m>\sigma/\sqrt{n}</m>, and the approximation improves as <m>n</m> increases.
+        </p>
+    </statement>
+</theorem>
+
+
+<p>
+    ....If we don't know <m>\mu</m> (the population mean), then we usually don't know <m>\sigma</m> (the population standard deviation).  So we replace <m>\sigma</m> with <m>s</m> (the sample standard deviation) since that is a value we can calculate using our sample data.
+</p>
+
+<p>
+    When we replace <m>\sigma</m> with <m>s</m>, then the sampling distribution is no longer normal, and instead, it follows something called the <em>t-distribution</em>.
+</p>
+
+
+<p>
+    .....say stuff about the t-distribution........
+</p>
+
+</subsection>
+
+
+<subsection xml:id="subsec-Students-t-distribution">
+    <title>T-Distribution</title>
+
+    <p>
+        Insert Excel file that Mona has....
+    </p>
+
+
+    <p>
+        <ul>
+            <li>
+                <p>
+                   Left-tail:  .......
+                </p>
+            </li>
+            <li>
+                <p>
+                    Right-tail: ......
+                </p>
+            </li>
+        </ul>
+    </p>
+
+
+    <p>
+        <ul>
+            <li>
+                <p>
+                    T.INV:  Left-tailed......
+                </p>
+            </li>
+            <li>
+                <p>
+                    two-tailed.....
+                </p>
+            </li>
+        </ul>
+    </p>
+    
+</subsection>
+
+
+<subsection xml:id="subsec-statistical-inference">
+    <title>Statistical Inference</title>
+    
+<p>
+    If I have some sample data and want to use that to try to say something about my population mean, then there are really two things that I might want to do:
+    <ul>
+        <li>
+            <p>
+                Estimate my population mean using my sample mean (confidence interval)
+            </p>
+        </li>
+        <li>
+            <p>
+                See if I have enough evidence from my sample to make a certain statement about my population mean (hypothesis test)
+            </p>
+        </li>
+    </ul>
+</p>
+
+<p>
+    ....include an example about confidence interval vs. hypothesis test....
+</p>
+
+
+<p>
+    ....stuff about hypothesis testing....
+</p>
+
+<p>
+    There are two approaches when we're doing hypothesis testing:
+    <ul>
+        <li>
+            <p>
+                Critical Value Method
+            </p>
+        </li>
+        <li>
+            <p>
+                P-value Method
+            </p>
+        </li>
+    </ul>
+</p>
+
+
+<p>
+    .......put stuff in about hypothesis testing.......
+</p>
+
+
+<p>
+    Significance from p-values......
+</p>
+
+<definition xml:id="def-types-error">
+<title>Type I and Type II Errors</title>
+
+    <statement>
+        <p>
+            We might incorrectly reject the null hypothesis when it is true, or we might incorrectly fail to reject the null hypothesis when it is false.  These are called Type I and Type II errors.
+        </p>
+        <p>
+            <ul>
+                <li>
+                    <p>
+                        A <em>Type I error</em> occurs when you incorrectly reject a null hypothesis that is true.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        A <em>Type II error</em> occurs when you incorrectly fail to reject a null hypothesis that is false.
+                    </p>
+                </li>
+            </ul>
+        </p>
+        <p>
+            ....insert video or image......
+        </p>
+    </statement>
+</definition>
+
+
+<example>
+    <title>Errors in Hypothesis Testing</title>
+    
+    <p>
+        ....insert an example to decide if it's a type I or type II error....
+    </p>
+    
+</example>
+
+</subsection>
+
+
+  </section>

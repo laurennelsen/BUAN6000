@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-chapter3" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Chapter 3:  Finding Relationships among Variables</title>
+
+
+<subsection xml:id="subsec-relationships-categorical">
+    <title>Relationships between Categorical Variables</title>
+    
+
+    <definition xml:id="def-crosstabs">
+        <statement>
+            <p>
+                definition of crosstabs/contingency table....
+            </p>
+        </statement>
+    </definition>
+<example>
+    <title>Relationship between [insert and insert]</title>
+    
+    <p>
+        Insert an Excel example creating a contingency table.
+    </p>
+    
+</example>
+
+
+</subsection>
+
+
+<subsection xml:id="subsec-relationships-categorical-numerical">
+    <title>Relationships between Categorical Variables and a Numerical Variable</title>
+    <p>
+        ...comparison problem....
+    </p>
+
+
+    <example>
+        <title>Baseball Salaries</title>
+        <p>
+            The file Baseball Salaries 2022 Extra.xlsx contains several extra categorical
+variables in addition to the salary data examined in the previous chapter.
+<ul>
+    <li>
+        <p>
+            Position (Pitcher, Catcher, 1st-3rd Baseman, Des. Hitter, Shortstop or Outfielder)
+        </p>
+    </li>
+    <li>
+        <p>
+            Pitcher        </p>
+    </li>
+    <li>
+        <p>
+            League (American or National)
+        </p>
+    </li>
+    <li>
+        <p>
+            Division (National West, American East, etc.)
+        </p>
+    </li>
+    <li>
+        <p>
+            Yankees (if the team is the New York Yankees)
+        </p>
+    </li>
+    <li>
+        <p>
+            Playoff 2021 Team (if the team made it to the 2021 playoffs)
+        </p>
+    </li>
+    <li>
+        <p>
+            World Series 2021 Team (if the team made it to the 2021 World Series)
+        </p>
+    </li>
+</ul>
+        </p>
+
+        <p>
+            <em>Objective:</em> To break down baseball salaries by various categorical variables.
+        </p>
+        
+    </example>
+</subsection>
+
+
+<subsection xml:id="subsec-relationships-numeric">
+    <title>Relationships between Numeric Variables</title>
+    
+
+    <definition xml:id="def-scatterplot">
+        <statement>
+            <p>
+                
+            </p>
+        </statement>
+    </definition>
+
+<example>
+    <title>Golf Statistics on the PGA tour</title>
+    <p>
+        We imported 2003–2017 yearly statistics on the top 200 Professional Golf
+Association (PGA) Tour golf players into the file Golf Stats.xlsx.
+    </p>
+
+    <p>
+        The file includes yearly observations including age, earnings, events played, rounds
+played, 36-hole cuts made, top 10s, wins, statistics about efficiency in the various
+parts of the game (driving, putting, greens in regulation (GIR), and sand saves), as
+well as about hole scores (eagles, birdies, pars, and bogies.)
+    </p>
+
+    <p>
+       <em>Objective:</em> To use scatterplots in search of relationships in the golf data.
+    </p>
+
+    <p>
+        We want to explore possible relationships in the data by answering these questions:
+        <ul>
+            <li>
+                <p>
+                    Do younger players play more events?
+                </p>
+            </li>
+            <li>
+                <p>
+                    Are earnings related to age?
+                </p>
+            </li>
+            <li>
+                <p>
+                    Which is most strongly related to earnings:  driving, putting, or greens in regulation?
+                </p>
+            </li>
+            <li>
+                <p>
+                    Do the answers to these questions remain the same from year to year?
+                </p>
+            </li>
+        </ul>
+    </p>
+    
+</example>
+
+<definition xml:id="def-trend-lines">
+    <statement>
+        <p>
+            
+        </p>
+    </statement>
+</definition>
+
+
+<example>
+    ....insert example of adding trend line to scatterplot.....
+</example>
+
+
+
+<definition xml:id="def-correlation-covariance">
+    <statement>
+        <p>
+            
+        </p>
+    </statement>
+</definition>
+
+<example>
+<title>Golf Statistics (Continued)</title>
+    <p>
+        In the previous subsection, you saw how relationships between several of the golf
+variables can be detected with scatterplots.
+    </p>
+<p>
+    Build a correlation table of each pair of golf variables using Excel's functions CORREL and INDIRECT.  Follow these steps:
+    <ol>
+        <li>
+            <p>
+                Select all columns of variables to be correlated, including their variable
+names in the top row, and create range names with the Create from
+Selection button on the Formulas ribbon.
+            </p>
+        </li>
+        <li>
+            <p>
+                Copy variable names to the top row and left column of your correlation table.
+            </p>
+        </li>
+        <li>
+            <p>
+                Create a copyable formula involving the CORREL and INDIRECT functions
+to calculate all correlations in the table.
+            </p>
+        </li>
+    </ol>
+</p>
+</example>
+
+</subsection>
+
+
+
+  </section>

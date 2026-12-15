@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-week2-additional-examples" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Additional Examples</title>
+
+
+<exercise>
+    <title>Personnel Testing</title>
+
+    <p>
+        Applicants at a certain company take an assessment as part of the application process.  The scores of job applicants are normally distributed with <m>\mu=525</m> and <m>\sigma=55</m>.
+    </p>
+
+    <p>
+        The personnel manager wants to change the existing hiring policy that automatically accepts scores greater than 600 and automatically rejects scores less than 425.
+    </p>
+    <p>
+        The manager wants to replace the old policy with a new hiring policy that automatically accepts the highest <m>15\%</m> and automatically rejects the lowest <m>10\%</m> of applicants.
+    </p>
+    <p>
+        Determine test scores that would be used to accept or reject job applicants under this proposed new policy.
+    </p>
+    
+</exercise>
+
+
+<exercise>
+    <title>Quality Control at PaperStock</title>
+    
+    <p>
+        The fiber content of a typical 1000-square-foot roll produced at the PaperStock Company manufacturing facility varies according to a <m>N(\mu,\sigma)</m> distribution.
+    </p>
+
+    <p>
+        At this facility, a given roll of paper must be rejected if its actual fiber content is less than 19.8 pounds or greater than 20.3 pounds.
+    </p>
+
+    <p>
+        The variability in fiber content is 0.10 pounds when the process is <q>good</q> but increases to 0.15 pounds when the machine goes <q>bad</q>.
+    </p>
+
+    <p>
+       <em>Objective:</em> To determine the machine settings that produce paper of acceptable
+quality at PaperStock Company.
+    </p>
+    
+<p>
+    Calculate the probability that a given roll is rejected for a setting of <m>\mu=20</m> when the machine is <q>good</q> and when it is <q>bad</q>.
+</p>
+
+</exercise>
+
+
+<exercise>
+    <title>Overbooking by Airlines</title>
+    
+    <p>
+        We want to assess the benefits and drawbacks of airline overbooking.
+    </p>
+
+    <p>
+        For a flight with 200 seats, calculate the probability that:
+        <ul>
+            <li>
+                <p>
+                    more than 205 passengers show up
+                </p>
+            </li>
+            <li>
+                <p>
+                    more than 200 passengers show up
+                </p>
+            </li>
+            <li>
+                <p>
+                    at least 195 seats are filled
+                </p>
+            </li>
+            <li>
+                <p>
+                    at least 190 seats are filled
+                </p>
+            </li>
+        </ul>
+        Assume that the no-show rate is <m>10\%</m>.  (That is, assume that each ticketed passenger shows up with probability 0.90.)
+    </p>
+    <p>
+        Use the BINOM.DIST function and a data table to determine the probabilities.
+    </p>
+    
+</exercise>
+
+  </section>

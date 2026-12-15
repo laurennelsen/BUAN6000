@@ -5,23 +5,19 @@
   <xi:include href="./docinfo.ptx" />
 
   <book xml:id="syllabus">
-    <title>BUAN 3500: Data Visualization and Descriptive Analytics in Business</title>
-    <subtitle>Fall 2026</subtitle>
+    <title>BUAN 3600: Business Analytics Fundamentals</title>
+    <subtitle>Spring 2027</subtitle>
 
     <!-- Include frontmatter -->
     <xi:include href="./frontmatter.ptx" />
 
     <!-- Include chapters -->
-     <!--<xi:include href="./ch-syllabus.ptx" />-->
-    <xi:include href="./ch-intro-bus-analytics.ptx" />
-    <xi:include href="./ch-descriptive-statistics.ptx" />
-    <xi:include href="./ch-data-visualization.ptx" />
-    <xi:include href="./ch-dashboards.ptx" />
- <xi:include href="./ch-probability.ptx" />
-    <xi:include href="./ch-descriptive-data-mining.ptx" />
-    <xi:include href="./ch-statistical-inference.ptx" />
-    <xi:include href="./ch-miscellaneous.ptx" />
-   <!-- <xi:include href="./ch-videos.ptx" />--> 
+    <xi:include href="./ch-week1.ptx" />
+    <xi:include href="./ch-week2.ptx" />
+    <xi:include href="./ch-week6.ptx" />
+        <xi:include href="./ch-week7.ptx" />
+
+
 
 
     <!-- Include backmatter -->

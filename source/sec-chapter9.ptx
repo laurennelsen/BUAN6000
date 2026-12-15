@@ -1,0 +1,439 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-chapter9" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Chapter 9:  Regression Analysis</title>
+
+<subsection xml:id="subsec-intro-regression">
+    <title>Introduction to Regression</title>
+    
+<p>
+    say stuff about what regression is and what the variables are.....
+</p>
+
+
+<p>
+    There are business applications of regression analysis in so many different areas!  Some examples include:
+    <ul>
+        <li>
+            <p>
+                Economics and market analysis:  How is demand impacted by price?
+            </p>
+        </li>
+        <li>
+            <p>
+                Marketing:  How does advertising time on TV and radio influence sales?
+            </p>
+        </li>
+        <li>
+            <p>
+                Operations:  Forecasting demand patterns to make production/inventory decisions
+            </p>
+        </li>
+        <li>
+            <p>
+                Finance:  Forcasting cash flows, interest rates, economic climate, etc.
+            </p>
+        </li>
+        <li>
+            <p>
+                Accounting:  Estimating production costs 
+            </p>
+        </li>
+    </ul>
+</p>
+
+
+<p>
+    Include some examples with pictures.....
+</p>
+
+<definition xml:id="def-cross-sec-time-series">
+    <statement>
+        <p>
+            We're going to deal with/analyze two types of data:
+            <ul>
+                <li>
+                    <p>
+                        <em>Cross-sectional data</em> are usually data gathered from approximately the same period of time from a population
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        <em>Time series data</em> involve one or more variables that are observed at several, usually equally-spaced, points in time.
+                        <ul>
+                            <li>
+                                <p>
+                                    Time series variables are usually related to their own past values <ndash/> a property called <em>autocorrelation</em> <ndash/> which adds complications to the analysis.
+                                </p>
+                            </li>
+                        </ul>
+                    </p>
+                </li>
+            </ul>
+        </p>
+    </statement>
+</definition>
+
+
+<definition xml:id="def-single-multiple-regression">
+    <statement>
+        <p>
+            
+        </p>
+    </statement>
+</definition>
+
+
+<p>
+    When we're modeling relationships in trends in data, we want to create charts to better understand datasets.
+    <ul>
+        <li>
+            <p>
+                For cross-sectional data, use a scatter chart to compare two quantitative variables.
+            </p>
+        </li>
+        <li>
+            <p>
+                For time series data, use a line chart to see how a value changes over time.
+            </p>
+        </li>
+    </ul>
+</p>
+
+
+</subsection>
+
+
+<subsection xml:id="subsec-scatterplots-graphing-relationships">
+    <title>Scatterplots:  Graphing Relationships</title>
+    
+<p>
+    Drawing scatterplots is a good way to begin regression analysis.
+</p>
+<p>
+    A scatterplot is a graphical plot of two variables, an <m>x</m> and a <m>y</m>.  If there is any relationship between the two variables, it is usually apparent from the scatterplot.
+</p>
+
+<p>
+    .....insert geogebra link with  moving points and correlation coefficients.....
+</p>
+
+<example>
+    <title>Sales versus Promotions at Pharmex</title>
+    
+    <p>
+        Pharmex has collected data from 50 randomly selected metropolitan regions
+to see how effective its advertising and other promotional activities are.
+    </p>
+    <p>
+        [insert Excel file]
+    </p>
+    <p>
+        There are two variables: Pharmex’s promotional expenditures as a percentage
+of those of the leading competitor (“Promote”) and Pharmex’s sales as a
+percentage of those of the leading competitor (“Sales”).
+    </p>
+
+    <p>
+        Use a scatterplot to examine the relationship between promotional expenditures and sales at Pharmex.
+    </p>
+    
+</example>
+
+
+<example>
+    <title>Explaining Overhead Costs at Bendrix</title>
+    
+    <p>
+        A company manufactures various types of parts for automobiles.  The manager of the company wants to get a better understanding of overhead costs.
+    </p>
+
+    <p>
+        The data file below contains observations of overhead costs, machine hours, and the number of production runs at the company.
+    </p>
+    <p>
+        [insert Excel file]
+    </p>
+    <p>
+        We want to use scatterplots to examine the relationships among overhead, machine hours, and production runs at Bendrix.
+    </p>
+    <p>
+        (Each observation/row corresponds to a single month.)
+    </p>
+    
+</example>
+
+<p>
+    Scatterplots are useful for detecting behavior that might not be obvious otherwise.  These behaviors can include:
+    <ul>
+        <li>
+            <p>
+                Linear versus non-linear relationships
+            </p>
+        </li>
+        <li>
+            <p>
+                Outliers <ndash/> an observation that valls outside the general pattern of the rest of the data
+            </p>
+        </li>
+        <li>
+            <p>
+                Unequal variance <ndash/> occurs when variance of the dependent variable (<m>y</m>) depends on the value of the independent variable (scatterplot has a fan shape)
+            </p>
+        </li>
+        <li>
+            <p>
+                No relationship
+            </p>
+        </li>
+    </ul>
+</p>
+
+</subsection>
+
+<subsection xml:id="subsec-scatterplots-linear-vs-nonlinear">
+    <title>Scatterplots:  Linear vs. Nonlinear Relationships</title>
+    
+<p>
+    <ul>
+        <li>
+            <p>
+                A linear relationship means that the points tend to cluster around a straight line.  [insert picture/example]
+            </p>
+        </li>
+        <li>
+            <p>
+                The scatterplot below illustrates a <em>non-linear</em> relationship.  A straight line is not appropriate for this data.  (However, data can be linearized through transformation.)
+            </p>
+        </li>
+    </ul>
+</p>
+
+</subsection>
+
+
+<subsection xml:id="subsec-scatterplots-outliers">
+    <title>Scatterplots:  Outliers</title>
+    
+<p>
+    Scatterplots are especially useful for identifying <em>outliers</em> <ndash/> observations that fall outside of the general pattern of the rest of the observations.
+    [include example!!!]
+    <ul>
+        <li>
+            <p>
+                If an outlier is clearly not a member of the population of interest, it is probably best to delete it from the analysis.
+            </p>
+        </li>
+        <li>
+            <p>
+                If it isn't clear, run the regression
+analysis with them and again
+without them.  (If the results are the same in
+both cases, it is probably best to
+report them with the outliers
+included.)
+            </p>
+        </li>
+        
+    </ul>
+</p>
+
+</subsection>
+
+<subsection xml:id="subsec-scatterplots-unequal-variance">
+    <title>Scatterplots:  Unequal Variance</title>
+    <p>
+        Occasionally, the variance of the dependent variable depends on the value of the
+explanatory variable.
+    </p>
+    <p>
+        The image below illustrates an example of unequal variance.
+        <ul>
+            <li>
+                <p>
+                    There is a clear upward
+relationship, but the amount spent
+varies as salary increases,
+creating a fan shape.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Unequal variance violates one of
+the assumptions of linear
+regression analysis, but there are
+ways to deal with it.
+                </p>
+            </li>
+        </ul>
+        [insert example image!!!]
+    </p>
+</subsection>
+
+<subsection xml:id="subsec-scatterplots-no-relationship">
+    <title>Scatterplots:  No Relationship</title>
+    <p>
+        A scatterplot can provide one other useful piece of information:                      It can indicate that there is no relationship between a pair of variables.  (At least no relationship worth pursuing.)
+
+        <ul>
+           
+            <li>
+                <p>
+                    This is usually the case
+when the scatterplot
+appears as a shapeless
+swarm of points, as
+illustrated in the scatterplot
+below.
+                </p>
+            </li>
+            <li>
+                <p>
+                    If two variables in the plot
+are the only variables in
+the dataset, there is no
+need for further analysis.
+                </p>
+            </li>
+        </ul>
+        [insert example image!!!!]
+    </p>
+</subsection>
+
+<subsection xml:id="subsec-simple-regression">
+    <title>Linear Regression</title>
+    <p>
+        Scatterplots and correlations indicate linear
+relationships and the strengths of these relationships,
+but they do not <em>quantify</em> them.
+    </p>
+
+    <p>
+        Simple linear regression quantifies the relationship
+where there is a <em>single</em> explanatory variable (<m>x</m>).
+    </p>
+    <p>
+        A simple regression model will be of the form
+        <me> \hat{y}=b_0+b_1x</me>
+    </p>
+
+<p>
+    stuff about least squares and multiple regression, etc.
+</p>
+
+
+<example>
+    <title>Sales vs. Promotions (continued)</title>
+    
+    <p>
+        Find the least squares line for sales as a function of promotional expenses at
+Pharmex using both of the following approaches:
+<ul>
+    <li>
+        <p>
+            Superimpose a trend line on a scatterplot and display the equation of the line on the chart.
+        </p>
+    </li>
+    <li>
+        <p>
+            Use Excel's built-in INTERCEPT and SLOPE functions.
+        </p>
+    </li>
+</ul>
+    </p>
+    <p>
+        [insert Excel file]
+    </p>
+    
+</example>
+
+<note>
+    <p>
+        The methods in the example above apply only 
+    </p>
+</note>
+
+
+<example>
+    <title>Sales vs. Promotions (continued) using LINEST function</title>
+    
+    <p>
+        We can also use Excel's LINEST function to find the regression model.  (It is a strange function, and we generally don't recommend it, but it is available for simple or multiple regression.)
+    </p>
+
+    <p>
+        [insert Excel file]
+    </p>
+    
+</example>
+
+
+<p>
+    ....put stuff in about standard error of estimate and R-squared
+</p>
+
+
+</subsection>
+
+
+<subsection xml:id="subsec-multiple-regression">
+    <title>Multiple Regression</title>
+
+    <p>
+        ...put stuff in about this....
+    </p>
+
+
+    <example>
+        <title>Multiple Regression of Overhead Data</title>
+        
+        <p>
+            Use the dataset below to estimate and interpret the equation for Overhead when both explanatory variables,
+Machine Hours and Production Runs, are included in the regression equation.  (Use the Regression tool in Excel's built-in Analysis ToolPak add-in.)
+        </p>
+        <p>
+            ...insert data....
+        </p>
+        
+    </example>
+
+
+    <p>
+        The <m>R^2</m> value is again the percentage of variation of the
+dependent variable explained by the combined set of
+explanatory variables, but it has a serious <em>drawback</em> when we're doing multiple regression.  It can only increase when
+extra explanatory variables are added to an equation.  So when we're doing multiple regression, we instead use something called the <em>adjusted <m>R^2</m></em>.
+    </p>
+
+    <definition xml:id="def-adjusted-r2">
+        <statement>
+            <p>
+                The <em>adjusted <m>R^2</m></em> is an alternative measure that adjusts <m>R^2</m> for the number of explanatory variables in the equation.
+            </p>
+            <p>
+                It is used primarily to monitor whether extra explanatory variables really belong in the equation.
+            </p>
+            <me> R^2_A = 1-\frac{(1-R^2)(n-1)}{n-k-1} </me>
+            <p>
+                where <q>k</q> is the number of independent variables in the model.
+            </p>
+        </statement>
+    </definition>
+
+
+    <p>
+        ...talk about the p-value in multiple regression......
+    </p>
+    
+</subsection>
+
+<subsection xml:id="subsec-dummy-variables">
+    <title>Dummy Variables</title>
+    
+<p>
+    .....add all the other stuff at the end of this chapter.....
+</p>
+
+</subsection>
+
+  </section>

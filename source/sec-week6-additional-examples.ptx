@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-week6-additional-examples" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Additional Examples</title>
+
+<introduction>
+    <p>
+        We're going to do hypothesis testing and confidence interval estimation for several population parameters:
+        <ul>
+            <li>
+                <p>
+                    a mean
+                </p>
+            </li>
+            <li>
+                <p>
+                    the difference between two means
+                </p>
+            </li>
+            <li>
+                <p>
+                    a proportion
+                </p>
+            </li>
+            <li>
+                <p>
+                    the difference between two proportions
+                </p>
+            </li>
+        </ul>
+    </p>
+    <p>
+        ....stuff about templates....?
+    </p>
+</introduction>
+
+
+<subsection xml:id="subsec-tails">
+    <title>Tails of a hypothesis test</title>
+    
+<tabular>
+    <row>
+        <cell><m>H_a</m></cell>
+        <cell><m>H_0</m></cell>
+        <cell>Tails of the test</cell>
+        <cell>Picture</cell>
+    </row>
+    <row>
+        <cell><m>\neq </m></cell>
+        <cell><m> = </m></cell>
+        <cell>2-tailed </cell>
+        <cell>insert image</cell>
+    </row>
+    <row>
+        <cell><m> \lt </m></cell>
+        <cell><m> \ge </m></cell>
+        <cell>left-tailed</cell>
+        <cell>insert image</cell>
+    </row>
+    <row>
+        <cell><m> \gt </m></cell>
+        <cell><m> \le </m></cell>
+        <cell>right-tailed</cell>
+        <cell>insert image</cell>
+    </row>
+</tabular>
+
+</subsection>
+
+
+<subsection xml:id="subsec-inference-mean">
+    <title>Inference about a Population Mean</title>
+    
+    <p>
+        We want to say something about a population mean <m>\mu</m> using some sample data.
+        <ul>
+            <li>
+                <p>
+                    <m>\bar{x}</m> is the point estimate
+                </p>
+            </li>
+            <li>
+                <p>
+                    <m>s/sqrt{n}</m> is the standard error estimate, and
+                </p>
+            </li>
+            <li>
+                <p>
+                    the <m>t</m> distribution with <m>n-1</m> degrees of freedom is the relevant sampling distribution.
+                </p>
+            </li>
+        </ul>
+    </p>
+
+    <example>
+        <title>Testing a new drug</title>
+        <p>
+            The times to recover for 50 randomly selected patients using drug B are listed in
+column B of the file Drug Comparison.xlsx.
+        </p>
+        <p>
+            <em>Objective:</em> To test whether patients recover, on
+average, more quickly when using drug B than
+when using the existing drug A.
+        </p>
+
+        <p>
+            ....insert Excel file....
+        </p>
+        
+    </example>
+
+</subsection>
+
+
+<subsection xml:id="subsec-inference-two-means">
+    <title>Inference about the Difference of Two Means</title>
+    
+    <p>
+        .....put stuff about this.....
+    </p>
+
+
+<example>
+    <title>Productivity and Exercise</title>
+    
+    <p>
+        Informatrix Software Company installed exercise equipment on site a year
+ago and wants to know if it has had an effect on productivity.
+    </p>
+
+    <p>
+        The company gathered data on a sample of 80 randomly chosen
+employees: 23 used the exercise facility regularly, 6 exercised regularly
+elsewhere, and 51 admitted to being nonexercisers.
+    </p>
+
+    <p>
+        Test to see if the mean productivity rating for the exerciser population (<m>\mu_1</m>) is greater than the mean productivity rating for the nonexerciser population (<m>\mu_2</m>).
+    </p>
+    
+</example>
+
+
+<example>
+    <title>Sales Presentation Reactions</title>
+    
+    <p>
+        ....change this to not have husbands and wives....
+    </p>
+    <p>
+        A sample of 10 husbands' and wives'
+sales presentation ratings are included in
+the file Sales Presentation
+Ratings.xlsx.
+    </p>
+
+    <p>
+        Objective: To use a paired-sample
+procedure to test whether there is any
+difference between husbands' and wives'
+mean presentation ratings.
+    </p>
+    
+</example>
+
+</subsection>
+
+
+<subsection xml:id="subsec-inference-proportions">
+    <title>Inference for Proportions</title>
+
+    <p>
+        How often have you heard on the evening news a survey finding such as:
+    </p>
+    <p>
+        <q><m>52\%</m> of the public agree with the president's handling of the economy, with a sampling error of plus or minus <m>3\%.</m></q>
+    </p>
+
+    <p>
+        Surveys are often used to estimate proportions, such as the proportion of
+        <ul>
+            <li>
+                <p>
+                    the public that agrees (or disagrees) with a certain statement
+                </p>
+            </li>
+            <li>
+                <p>
+                    parts that are within specification limits
+                </p>
+            </li>
+            <li>
+                <p>
+                    customer accounts that are at least two months overdue, and many others
+                </p>
+            </li>
+        </ul>
+    </p>
+    
+<p>
+    The following example illustrates a <em>z-test for a population proportion <m>p</m></em>.
+</p>
+
+<note>
+    <p>
+        We don't want to confuse the unknown proportion <m>p</m> with the <m>p</m>-value of the test.  They are logically difference concepts, and just happen to both share the letter <m>p</m>.
+    </p>
+</note>
+
+
+<example>
+    <title>Customer Complaints</title>
+    
+    <p>
+        The manager of a customer service department estimates that <m>15\%</m> of written
+complaints have not obtained a satisfactory response within 30 days of the time the
+letters were first received.
+    </p>
+
+    <p>
+        To meet the goal of halving this value to <m>7.5\%</m> or less, the manager introduces a
+new process where the complaining customers receive a prompt and courteous
+form letter that responds to their problem.
+    </p>
+
+    <p>
+        With this new process in place, the manager observes a sample proportion of unsatisfied customers of <m>\frac{23}{400}=0.0575</m>
+    </p>
+
+    <p>
+        <em>Objective:</em>  To use a test for a proportion to see if the new process of responding to
+complaint letters results in an acceptably low proportion of unsatisfied customers.
+    </p>
+
+    <p>
+        We want to test the hypotheses below, where <m>p</m> is the proportion of all complaints that are still unsatisfied after 30 days.
+    </p>
+    <me> H_0:\;\; p\geq 0.075 \\ H_a:\;\; p\lt 0.075 </me>
+    
+</example>
+
+</subsection>
+
+
+<subsection xml:id="subsec-inference-difference-proportions">
+    <title>Inference about the Difference in Proportions Between two Populations</title>
+    
+<p>
+    ....say stuff about this.....
+</p>
+
+<example>
+    <title>Employee Empowerment</title>
+    
+    <p>
+        ArmCo management at the Midwest plant decided to initiate a number of policies to
+respond to suggestions from employees who felt ignored by upper management.
+    </p>
+
+    <p>
+        To check the policies' effectiveness, they randomly selected 100 employees from
+their Midwest plant and 300 employees from other plants and asked them to fill out
+a questionnaire six months after implementing the new policies at the Midwest
+plant.
+    </p>
+
+    <p>
+        The Yes/No survey contained two questions:
+        <ol>
+            <li>
+                <p>
+                    Management at Midwest plant is responsive
+to employee suggestions for improvements.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Management at Midwest plant is more
+responsive to suggestions than it used to
+be.
+                </p>
+            </li>
+        </ol>
+    </p>
+
+    <p>
+        <em>Objective:</em> To use a test for the difference
+between proportions to see whether employees
+appreciate the new suggestions program.
+    </p>
+    
+</example>
+
+</subsection>
+
+  </section>

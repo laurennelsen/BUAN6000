@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<chapter xml:id="ch-week7" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Week 7</title>
+
+<introduction>
+  <p>
+   
+  </p>
+</introduction>
+
+  <!-- include sections -->
+      <xi:include href="sec-chapter9.ptx"/>
+            <xi:include href="sec-chapter10.ptx"/>
+            <xi:include href="sec-week7-additional-examples.ptx" />
+
+
+</chapter>

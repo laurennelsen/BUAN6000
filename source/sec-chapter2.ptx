@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-chapter2" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Chapter 2:  Describing the Distribution of a Variable</title>
+
+<subsection xml:id="subsec-importance-data-viz">
+    <title>Importance of data Visualization</title>
+    
+</subsection>
+
+<subsection xml:id="subsec-definitions">
+    <title>Definitions</title>
+
+
+    <example>
+        <title>Survey Data</title>
+        <p>
+            The dataset linked below shows a few of the 30
+responses from a
+questionnaire concerning certain environmental
+policies. (See the file
+Questionnaire Data.xlsx [insert link to dataset].)
+        </p>
+
+
+        <p>
+            put in a question.....
+        </p>
+        
+    </example>
+
+
+    <definition xml:id="def-data-types">
+        <statement>
+            <p>
+                <ul>
+                    <li>
+                        <p>
+                            A variable is <em>numeric</em> (or <em>quantitative</em>) if meaningful arithmetic can be
+performed on it.
+                        </p>
+                        <p>
+                            Otherwise, the variable is <em>categorial</em> (or <em>qualitative</em>).
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            
+                        </p>
+                    </li>
+                </ul>
+            </p>
+        </statement>
+    </definition>
+
+
+    <definition xml:id="def-data-types-numerica">
+        <statement>
+            <p>
+                
+            </p>
+        </statement>
+    </definition>
+    
+</subsection>
+
+
+
+<subsection xml:id="subsec-summarizing-categorical">
+    <title>Summarizing Categorical Variables</title>
+    
+
+<example>
+    <title>Supermarket Sales</title>
+    
+    <p>
+        The file Supermarket Transactions.xlsx contains over 14,000 transactions made
+by supermarket customers over a period of approximately two years.
+    </p>
+    <p>
+        [insert Excel file]
+    </p>
+
+    <p>
+        We want to summarize categorical variables in a large dataset like this.
+    </p>
+    
+</example>
+
+
+</subsection>
+
+
+<subsection xml:id="subsec-summarizing-numerical">
+    <title>Summarizing Numerical Variables</title>
+    
+<definition xml:id="def-measures-central">
+<title>Measures of Central Tendency</title>
+
+
+    <statement>
+        <p>
+            
+        </p>
+    </statement>
+</definition>
+
+<example>
+    <title>Baseball Salaries</title>
+    
+    <p>
+        The file Baseball Salaries.xlsx contains data on 841 Major League Baseball (MLB)
+players in the 2022 season.
+    </p>
+
+    <p>
+        [insert file]
+    </p>
+
+    <p>
+        There are four variables: the player’s team, name, position, and salary.
+    </p>
+
+    <p>
+        <em>Objective:</em> To learn how salaries are distributed across all 2022 MLB players.
+    </p>
+    
+</example>
+
+
+<definition xml:id="def-percentiles-quartiles">
+<title>Percentiles and Quartiles</title>
+
+
+    <statement>
+        <p>
+            
+        </p>
+    </statement>
+</definition>
+
+
+<definition xml:id="def-measures-variability">
+<title>Measures of Variability</title>
+
+    <statement>
+        <p>
+            
+        </p>
+    </statement>
+</definition>
+
+
+<definition xml:id="def-skewness">
+<title>Measures of Shape</title>
+
+
+    <statement>
+        <p>
+            
+        </p>
+    </statement>
+</definition>
+
+
+
+</subsection>
+
+
+<subsection xml:id="subsec-empirical-rule">
+    <title>Empirical Rule</title>
+    
+</subsection>
+
+
+<subsection xml:id="subsec-charts-numeric">
+    <title>Charts for Numeric Variables</title>
+    
+<definition xml:id="def-charts-numeric">
+    <statement>
+        <p>
+            
+        </p>
+    </statement>
+</definition>
+
+
+<example>
+    <title>Histogram of 2022 Baseball Salaries</title>
+    <p>
+        Numerous tools have been developed for creating histograms quickly and easily.
+For Excel users, these include the following:
+<ol>
+    <li>
+        <p>
+            Histogram chart in the Statistics Chart group
+        </p>
+    </li>
+    <li>
+        <p>
+            Histogram tool in the Analysis ToolPak
+        </p>
+    </li>
+</ol>
+    </p>
+
+    <p>
+        Create a histogram for <em>Salary</em> using the histogram chart type on the Insert ribbon.
+    </p>
+
+    <p>
+        How is the distribution of baseball salaries skewed?
+    </p>
+    
+</example>
+
+
+<definition xml:id="def-boxplot">
+    <statement>
+        <p>
+            
+        </p>
+    </statement>
+</definition>
+
+
+<example>
+    <title>Box Plot of 2022 Baseball Salaries</title>
+    
+    <p>
+        To create a box plot of the 2018 baseball salaries in
+Excel, follow these steps:
+<ol>
+    <li>
+        <p>
+            select the entire Salary column
+        </p>
+    </li>
+    <li>
+        <p>
+            click the histogram chart type on the Insert ribbon
+        </p>
+    </li>
+    <li>
+        <p>
+            select the Box and Whisker chart.
+        </p>
+    </li>
+</ol>
+    </p>
+
+    <p>
+        Once you've created the chart, use this chart to decide how the distribution is skewed.
+    </p>
+    
+</example>
+
+
+</subsection>
+
+  </section>

@@ -15,6 +15,12 @@
     </date>
   </titlepage>
 
+  <acknowledgement>
+  <p>
+  These notes were created using slides made by Dr. Mona Jabbari, Assistant Professor of Business Analytics and Supply Chain Management at UCCS.
+  </p>
+  </acknowledgement>
+
   <colophon>
 
     <website>
@@ -22,7 +28,7 @@
     </website>
 
     <copyright>
-      <year>2024<ndash />2024</year>
+      <year>2026<ndash /></year>
       <holder>Lauren Nelsen</holder>
       <shortlicense> This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit <url href="http://creativecommons.org/licenses/by-sa/4.0/" visual="creativecommons.org/licenses/by-sa/4.0"> CreativeCommons.org</url>
       </shortlicense>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-chapter10" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Chapter 10:  Regression Analysis:  Statistical Inference</title>
+
+<introduction>
+    <p>
+        We previously discussed how to fit a regression equation to the observations
+in a sample to understand the relationship between a dependent variable <m>Y</m> and one
+or more explanatory variables (<m>X</m>'s).
+    </p>
+    <p>
+        Now we assume that the observations in the sample are drawn from some larger population to address two basic problems:
+        <ul>
+            <li>
+                <p>
+                    The population regression model
+                    <ul>
+                        <li>
+                            <p>
+                                Infer a population's intercept and slope term(s) from the corresponding sample terms estimated by the regression equation.
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                Determine which explanatory variables belong in the equation/model.
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                Infer whether there is any population regression equation worth pursuing.
+                            </p>
+                        </li>
+                    </ul>
+                </p>
+            </li>
+            <li>
+                <p>
+                    Prediction
+                    <ul>
+                        <li>
+                            <p>
+                                Predict values of the dependent variable for new observations.
+                            </p>
+                        </li>
+                    </ul>
+                </p>
+            </li>
+        </ul>
+    </p>
+</introduction>
+
+<subsection xml:id="subsec-regression-assumptions">
+    <title>Regression Assumptions:  Constant Variance</title>
+    <p>
+        
+    </p>
+</subsection>
+
+
+  </section>
