@@ -66,7 +66,7 @@ eBookConfig.enable_chatcodes =  false;
 </script>
 <!--*** Runestone Services ***-->
 <script src="_static/prefix-runtime.1efc9cb8a1f8a2d7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.aca9c30d77eb9bbd.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
-<script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+<script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script defer src="https://cdn.jsdelivr.net/npm/@doenet/standalone@latest/coordinator.js" data-iframe-selector="iframe[data-doenet-coordinate]" data-max-live-viewers="3" data-max-concurrent-boots="2" data-shared-core-workers="true"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
 </script>
 </head>
 <body id="changeme" class="pretext book ignore-math">
@@ -137,10 +137,11 @@ eBookConfig.enable_chatcodes =  false;
 <div class="toc-title-box"><a href="sec-chapter2.html" class="internal"><span class="title">Chapter 2:  Describing the Distribution of a Variable</span></a></div>
 <ul class="structural toc-item-list active" id="ptx-toc-group-sec-chapter2">
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter2.html#subsec-importance-data-viz" class="internal"><span class="title">Importance of data Visualization</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter2.html#subsec-necessary-steps-data-analysis" class="internal"><span class="title">There are four necessary steps in data analysis:</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter2.html#subsec-definitions" class="internal"><span class="title">Definitions</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter2.html#subsec-summarizing-categorical" class="internal"><span class="title">Summarizing Categorical Variables</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter2.html#subsec-summarizing-numerical" class="internal"><span class="title">Summarizing Numerical Variables</span></a></div></li>
-<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter2.html#subsec-empirical-rule" class="internal"><span class="title">Empirical Rule</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter2.html#subsec-empirical-rule" class="internal"><span class="title">The Empirical Rule</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter2.html#subsec-charts-numeric" class="internal"><span class="title">Charts for Numeric Variables</span></a></div></li>
 </ul>
 </li>
@@ -231,28 +232,176 @@ eBookConfig.enable_chatcodes =  false;
 <h1 class="heading hide-type">
 <span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Chapter 2:  Describing the Distribution of a Variable</span>
 </h1>
+<section class="introduction" id="sec-chapter2-2">
+<div class="para logical" id="sec-chapter2-2-1">
+<div class="para">Our goal is to present data in a form that makes sense to people.  Tools that are used to do this include:</div>
+<ul class="disc" id="sec-chapter2-2-1-1">
+<li id="sec-chapter2-2-1-1-1">
+<div class="para" id="sec-chapter2-2-1-1-1-1">Graphs:  bar charts, pie charts, histograms, scatter charts, and time series graphs<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-chapter2-2-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#sec-chapter2-2-1-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="sec-chapter2-2-1-1-2">
+<div class="para" id="sec-chapter2-2-1-1-2-1">Numerical summary measures:  counts, percentages, averages, and measures of volatility<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-chapter2-2-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#sec-chapter2-2-1-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="sec-chapter2-2-1-1-3">
+<div class="para" id="sec-chapter2-2-1-1-3-1">Tables of summary measures:  totals, averages, and counts, grouped by categories<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-chapter2-2-1-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#sec-chapter2-2-1-1-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-chapter2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section>
 <section class="subsection" id="subsec-importance-data-viz">
 <h2 class="heading hide-type">
 <span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Importance of data Visualization</span>
 </h2>
+<div class="para logical" id="subsec-importance-data-viz-2">
+<div class="para">“A picture is worth a thousand words”</div>
+<ul class="disc" id="subsec-importance-data-viz-2-2">
+<li id="subsec-importance-data-viz-2-2-1">
+<div class="para" id="subsec-importance-data-viz-2-2-1-1">Research shows that the human brain can process visual images much faster than rows of numbers and text<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-importance-data-viz-2-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-importance-data-viz-2-2-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-importance-data-viz-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-importance-data-viz-3">
+<ul class="disc" id="subsec-importance-data-viz-3-1">
+<li id="subsec-importance-data-viz-3-1-1">
+<div class="para" id="subsec-importance-data-viz-3-1-1-1">Visual objects have more common (universal) meanings:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-importance-data-viz-3-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-importance-data-viz-3-1-1-2">
+<ul class="circle" id="subsec-importance-data-viz-3-1-1-2-1">
+<li id="subsec-importance-data-viz-3-1-1-2-1-1">
+<div class="para" id="subsec-importance-data-viz-3-1-1-2-1-1-1">In airports, many signs have symbols instead of words<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-importance-data-viz-3-1-1-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-importance-data-viz-3-1-1-2-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-importance-data-viz-3-1-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-importance-data-viz-3-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="subsec-importance-data-viz-3-1-2">
+<div class="para" id="subsec-importance-data-viz-3-1-2-1">Data visualizations can be an effective way of conveying your ideas<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-importance-data-viz-3-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-importance-data-viz-3-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-importance-data-viz-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
 <div class="autopermalink" aria-hidden="true" data-description="Subsection: Importance of data Visualization"><a tabindex="-1" href="#subsec-importance-data-viz" title="Copy heading and permalink for Subsection: Importance of data Visualization" aria-label="Copy heading and permalink for Subsection: Importance of data Visualization">🔗</a></div>
+</section>
+<section class="subsection" id="subsec-necessary-steps-data-analysis">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">There are four necessary steps in data analysis:</span>
+</h2>
+<div class="para logical" id="subsec-necessary-steps-data-analysis-2">
+<ul class="disc" id="subsec-necessary-steps-data-analysis-2-1">
+<li id="subsec-necessary-steps-data-analysis-2-1-1">
+<div class="para" id="subsec-necessary-steps-data-analysis-2-1-1-1">Recognize a problem that needs to be solved.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-necessary-steps-data-analysis-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-necessary-steps-data-analysis-2-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="subsec-necessary-steps-data-analysis-2-1-2">
+<div class="para" id="subsec-necessary-steps-data-analysis-2-1-2-1">Gather data to help understand and then solve the problem.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-necessary-steps-data-analysis-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-necessary-steps-data-analysis-2-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="subsec-necessary-steps-data-analysis-2-1-3">
+<div class="para" id="subsec-necessary-steps-data-analysis-2-1-3-1">Analyze the data using the tools you will learn.  (The analysis can sometimes repeat steps.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-necessary-steps-data-analysis-2-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-necessary-steps-data-analysis-2-1-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="subsec-necessary-steps-data-analysis-2-1-4">
+<div class="para" id="subsec-necessary-steps-data-analysis-2-1-4-1">Act on this analysis by changing policies, undertaking initiatives, publishing reports, and so on.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-necessary-steps-data-analysis-2-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-necessary-steps-data-analysis-2-1-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-necessary-steps-data-analysis-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsection: There are four necessary steps in data analysis:"><a tabindex="-1" href="#subsec-necessary-steps-data-analysis" title="Copy heading and permalink for Subsection: There are four necessary steps in data analysis:" aria-label="Copy heading and permalink for Subsection: There are four necessary steps in data analysis:">🔗</a></div>
 </section>
 <section class="subsection" id="subsec-definitions">
 <h2 class="heading hide-type">
 <span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Definitions</span>
 </h2>
-<details id="subsec-definitions-2" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
-<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Survey Data.</span>
+<article class="definition definition-like" id="def-population-samples"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para" id="def-population-samples-1-1">A <em class="emphasis">population</em> includes all of the entities of interest in a study (people, households, machines, etc.).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-population-samples-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical" id="def-population-samples-1-2">
+<div class="para">Examples:</div>
+<ul class="disc" id="def-population-samples-1-2-1">
+<li id="def-population-samples-1-2-1-1">
+<div class="para" id="def-population-samples-1-2-1-1-1">All potential voters in a presidential election<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-population-samples-1-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-population-samples-1-2-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="def-population-samples-1-2-1-2">
+<div class="para" id="def-population-samples-1-2-1-2-1">All Netflix subscribers<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-population-samples-1-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-population-samples-1-2-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="def-population-samples-1-2-1-3">
+<div class="para" id="def-population-samples-1-2-1-3-1">All invoices submitted for Medicare reimbursement by nursing homes<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-population-samples-1-2-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-population-samples-1-2-1-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-population-samples-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="def-population-samples-1-3">A <em class="emphasis">sample</em> is a subset of the population, often randomly chosen, and preferably representative of the population as a whole.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-population-samples-1-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 1"><a tabindex="-1" href="#def-population-samples" title="Copy heading and permalink for Definition 1" aria-label="Copy heading and permalink for Definition 1">🔗</a></div>
+</article>
+<article class="definition definition-like" id="def-datasets-variables-observations"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para" id="def-datasets-variables-observations-1-1">A <em class="emphasis">data set</em> is usually a rectangular array of data, with variables in columns and observations in rows.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-datasets-variables-observations-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="def-datasets-variables-observations-1-2">A <em class="emphasis">variable</em> (or <em class="emphasis">field</em> or <em class="emphasis">attribute</em>) is a characteristic of members of a population, such as height, gender, or salary.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-datasets-variables-observations-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="def-datasets-variables-observations-1-3">An <em class="emphasis">observation</em> (or <em class="emphasis">case</em> or <em class="emphasis">record</em>) is a list of all variable values for a single member of a population.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-datasets-variables-observations-1-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 2"><a tabindex="-1" href="#def-datasets-variables-observations" title="Copy heading and permalink for Definition 2" aria-label="Copy heading and permalink for Definition 2">🔗</a></div>
+</article>
+<details id="subsec-definitions-4" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Survey Data.</span>
 </h3></summary>
 <article class="example example-like knowl__content">
-<div class="para" id="subsec-definitions-2-2">The dataset linked below shows a few of the 30 responses from a questionnaire concerning certain environmental policies. (See the file Questionnaire Data.xlsx [insert link to dataset].)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-definitions-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-definitions-4-2">The dataset linked below shows a few of the 30 responses from a questionnaire concerning certain environmental policies.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-definitions-4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="subsec-definitions-2-3">put in a question.....<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-definitions-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-definitions-4-3">
+<a class="external" href="external/sheets/QuestionairreData.xlsx" target="_blank"><code class="code-inline tex2jax_ignore">external/sheets/QuestionairreData.xlsx</code></a><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-definitions-4-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 1: Survey Data"><a tabindex="-1" href="#subsec-definitions-2" title="Copy heading and permalink for Example 1: Survey Data" aria-label="Copy heading and permalink for Example 1: Survey Data">🔗</a></div>
+<div class="para" id="subsec-definitions-4-4">Variables include age, gender, state, number of children, salary, and opinion.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-definitions-4-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-definitions-4-5">
+<ul class="disc" id="subsec-definitions-4-5-1">
+<li id="subsec-definitions-4-5-1-1">
+<div class="para" id="subsec-definitions-4-5-1-1-1">Include a row that lists variable names<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-definitions-4-5-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-definitions-4-5-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="subsec-definitions-4-5-1-2">
+<div class="para" id="subsec-definitions-4-5-1-2-1">Include a column that shows the index of the observation.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-definitions-4-5-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-definitions-4-5-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-definitions-4-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3: Survey Data"><a tabindex="-1" href="#subsec-definitions-4" title="Copy heading and permalink for Example 3: Survey Data" aria-label="Copy heading and permalink for Example 3: Survey Data">🔗</a></div>
 </article></details>
 <article class="definition definition-like" id="def-data-types"><h3 class="heading">
-<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h3>
 <div class="para logical" id="def-data-types-1-1">
 <ul class="disc" id="def-data-types-1-1-1">
@@ -270,152 +419,966 @@ eBookConfig.enable_chatcodes =  false;
 </ul>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-data-types-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Definition 2"><a tabindex="-1" href="#def-data-types" title="Copy heading and permalink for Definition 2" aria-label="Copy heading and permalink for Definition 2">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 4"><a tabindex="-1" href="#def-data-types" title="Copy heading and permalink for Definition 4" aria-label="Copy heading and permalink for Definition 4">🔗</a></div>
 </article>
-<article class="definition definition-like" id="def-data-types-numerica"><h3 class="heading">
-<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+<article class="definition definition-like" id="def-data-types-numeric"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Data Types.</span>
 </h3>
-<div class="para" id="def-data-types-numerica-1-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-data-types-numerica-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
-<div class="autopermalink" aria-hidden="true" data-description="Definition 3"><a tabindex="-1" href="#def-data-types-numerica" title="Copy heading and permalink for Definition 3" aria-label="Copy heading and permalink for Definition 3">🔗</a></div>
+<div class="para" id="def-data-types-numeric-2-1">A variable is <em class="emphasis">numeric</em> if meaningful arithmetic can be performed on it.  A variable is <em class="emphasis">categorical</em> if descriptive terms, i.e. categories, are used to describe data.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-data-types-numeric-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical" id="def-data-types-numeric-2-2">
+<div class="para">There is also a third data type, a <em class="emphasis">date</em> variable.</div>
+<ul class="disc" id="def-data-types-numeric-2-2-2">
+<li id="def-data-types-numeric-2-2-2-1">
+<div class="para" id="def-data-types-numeric-2-2-2-1-1">Excel stores dates as numbers, but dates are treated differently from typical numbers.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-data-types-numeric-2-2-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-data-types-numeric-2-2-2-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-data-types-numeric-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="def-data-types-numeric-2-3">A categorical variable is <em class="emphasis">ordinal</em> if there is a natural ordering of its possible values.  If there is no natural ordering, it is <em class="emphasis">nominal</em>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-data-types-numeric-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 5: Data Types"><a tabindex="-1" href="#def-data-types-numeric" title="Copy heading and permalink for Definition 5: Data Types" aria-label="Copy heading and permalink for Definition 5: Data Types">🔗</a></div>
+</article>
+<details id="subsec-definitions-7" class="exercise exercise-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Numeric or Categorical.</span>
+</h3></summary>
+<article class="exercise exercise-like knowl__content">
+<div class="introduction" id="subsec-definitions-7-2">
+<div class="para" id="subsec-definitions-7-2-1">Decide if the variable is numeric or categorical.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-definitions-7-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="subsec-definitions-7-3"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="ptx-runestone-container"><div class="runestone multiplechoice_section">
+<div class="exercise-statement">
+<div class="para" id="subsec-definitions-7-3-1-1">Age (in years)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-definitions-7-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<ul data-component="multiplechoice" class="exercise-interactives" data-multipleanswers="false">
+<li data-component="answer" id="_opt_a" data-correct="">
+<div class="para" id="subsec-definitions-7-3-2-1-1-1">numeric</div>
+</li>
+<li data-component="feedback" id="_opt_a">
+<li data-component="answer" id="_opt_b">
+<div class="para" id="subsec-definitions-7-3-2-2-1-1">categorical</div>
+</li>
+<li data-component="feedback" id="_opt_b">
+</ul>
+</div></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.a"><a tabindex="-1" href="#subsec-definitions-7-3" title="Copy heading and permalink for Task 6.a" aria-label="Copy heading and permalink for Task 6.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="subsec-definitions-7-4"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="ptx-runestone-container"><div class="runestone multiplechoice_section">
+<div class="exercise-statement">
+<div class="para" id="subsec-definitions-7-4-1-1">Zip code<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-definitions-7-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<ul data-component="multiplechoice" class="exercise-interactives" data-multipleanswers="false">
+<li data-component="answer" id="_opt_a">
+<div class="para" id="subsec-definitions-7-4-2-1-1-1">numeric</div>
+</li>
+<li data-component="feedback" id="_opt_a">
+<li data-component="answer" id="_opt_b" data-correct="">
+<div class="para" id="subsec-definitions-7-4-2-2-1-1">categorical</div>
+</li>
+<li data-component="feedback" id="_opt_b">
+</ul>
+</div></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.b"><a tabindex="-1" href="#subsec-definitions-7-4" title="Copy heading and permalink for Task 6.b" aria-label="Copy heading and permalink for Task 6.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="subsec-definitions-7-5"><h4 class="heading"><span class="codenumber">(c)</span></h4>
+<div class="ptx-runestone-container"><div class="runestone multiplechoice_section">
+<div class="exercise-statement">
+<div class="para" id="subsec-definitions-7-5-1-1">State<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-definitions-7-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<ul data-component="multiplechoice" class="exercise-interactives" data-multipleanswers="false">
+<li data-component="answer" id="_opt_a">
+<div class="para" id="subsec-definitions-7-5-2-1-1-1">numeric</div>
+</li>
+<li data-component="feedback" id="_opt_a">
+<li data-component="answer" id="_opt_b" data-correct="">
+<div class="para" id="subsec-definitions-7-5-2-2-1-1">categorical</div>
+</li>
+<li data-component="feedback" id="_opt_b">
+</ul>
+</div></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.c"><a tabindex="-1" href="#subsec-definitions-7-5" title="Copy heading and permalink for Task 6.c" aria-label="Copy heading and permalink for Task 6.c">🔗</a></div>
+</article>
+<article class="task exercise-like" id="subsec-definitions-7-6"><h4 class="heading"><span class="codenumber">(d)</span></h4>
+<div class="ptx-runestone-container"><div class="runestone multiplechoice_section">
+<div class="exercise-statement">
+<div class="para" id="subsec-definitions-7-6-1-1">Salary<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-definitions-7-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<ul data-component="multiplechoice" class="exercise-interactives" data-multipleanswers="false">
+<li data-component="answer" id="_opt_a" data-correct="">
+<div class="para" id="subsec-definitions-7-6-2-1-1-1">numeric</div>
+</li>
+<li data-component="feedback" id="_opt_a">
+<li data-component="answer" id="_opt_b">
+<div class="para" id="subsec-definitions-7-6-2-2-1-1">categorical</div>
+</li>
+<li data-component="feedback" id="_opt_b">
+</ul>
+</div></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.d"><a tabindex="-1" href="#subsec-definitions-7-6" title="Copy heading and permalink for Task 6.d" aria-label="Copy heading and permalink for Task 6.d">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Example 6: Numeric or Categorical"><a tabindex="-1" href="#subsec-definitions-7" title="Copy heading and permalink for Example 6: Numeric or Categorical" aria-label="Copy heading and permalink for Example 6: Numeric or Categorical">🔗</a></div>
+</article></details>
+<details id="subsec-definitions-8" class="exercise exercise-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">7</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Ordinal or Nominal.</span>
+</h3></summary>
+<article class="exercise exercise-like knowl__content">
+<div class="introduction" id="subsec-definitions-8-2">
+<div class="para" id="subsec-definitions-8-2-1">The variables below are all categorical.  Decide if each of these categorical variables is ordinal or nominal.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-definitions-8-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="subsec-definitions-8-3"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="ptx-runestone-container"><div class="runestone multiplechoice_section">
+<div class="exercise-statement">
+<div class="para" id="subsec-definitions-8-3-1-1">the types of vehicles driven by people in an organization<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-definitions-8-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<ul data-component="multiplechoice" class="exercise-interactives" data-multipleanswers="false">
+<li data-component="answer" id="_opt_a">
+<div class="para" id="subsec-definitions-8-3-2-1-1-1">ordinal</div>
+</li>
+<li data-component="feedback" id="_opt_a">
+<li data-component="answer" id="_opt_b" data-correct="">
+<div class="para" id="subsec-definitions-8-3-2-2-1-1">nominal</div>
+</li>
+<li data-component="feedback" id="_opt_b">
+</ul>
+</div></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 7.a"><a tabindex="-1" href="#subsec-definitions-8-3" title="Copy heading and permalink for Task 7.a" aria-label="Copy heading and permalink for Task 7.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="subsec-definitions-8-4"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="ptx-runestone-container"><div class="runestone multiplechoice_section">
+<div class="exercise-statement">
+<div class="para" id="subsec-definitions-8-4-1-1">the letter grade earned in a course<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-definitions-8-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<ul data-component="multiplechoice" class="exercise-interactives" data-multipleanswers="false">
+<li data-component="answer" id="_opt_a" data-correct="">
+<div class="para" id="subsec-definitions-8-4-2-1-1-1">ordinal</div>
+</li>
+<li data-component="feedback" id="_opt_a">
+<li data-component="answer" id="_opt_b">
+<div class="para" id="subsec-definitions-8-4-2-2-1-1">nominal</div>
+</li>
+<li data-component="feedback" id="_opt_b">
+</ul>
+</div></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 7.b"><a tabindex="-1" href="#subsec-definitions-8-4" title="Copy heading and permalink for Task 7.b" aria-label="Copy heading and permalink for Task 7.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="subsec-definitions-8-5"><h4 class="heading"><span class="codenumber">(c)</span></h4>
+<div class="ptx-runestone-container"><div class="runestone multiplechoice_section">
+<div class="exercise-statement">
+<div class="para" id="subsec-definitions-8-5-1-1">marital status<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-definitions-8-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<ul data-component="multiplechoice" class="exercise-interactives" data-multipleanswers="false">
+<li data-component="answer" id="_opt_a">
+<div class="para" id="subsec-definitions-8-5-2-1-1-1">ordinal</div>
+</li>
+<li data-component="feedback" id="_opt_a">
+<li data-component="answer" id="_opt_b" data-correct="">
+<div class="para" id="subsec-definitions-8-5-2-2-1-1">nominal</div>
+</li>
+<li data-component="feedback" id="_opt_b">
+</ul>
+</div></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 7.c"><a tabindex="-1" href="#subsec-definitions-8-5" title="Copy heading and permalink for Task 7.c" aria-label="Copy heading and permalink for Task 7.c">🔗</a></div>
+</article>
+<article class="task exercise-like" id="subsec-definitions-8-6"><h4 class="heading"><span class="codenumber">(d)</span></h4>
+<div class="ptx-runestone-container"><div class="runestone multiplechoice_section">
+<div class="exercise-statement">
+<div class="para" id="subsec-definitions-8-6-1-1">responses to a survey asking how satisfied customers were on a scale to “not satisfied” to “very satisfied”<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-definitions-8-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<ul data-component="multiplechoice" class="exercise-interactives" data-multipleanswers="false">
+<li data-component="answer" id="_opt_a" data-correct="">
+<div class="para" id="subsec-definitions-8-6-2-1-1-1">ordinal</div>
+</li>
+<li data-component="feedback" id="_opt_a">
+<li data-component="answer" id="_opt_b">
+<div class="para" id="subsec-definitions-8-6-2-2-1-1">nominal</div>
+</li>
+<li data-component="feedback" id="_opt_b">
+</ul>
+</div></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 7.d"><a tabindex="-1" href="#subsec-definitions-8-6" title="Copy heading and permalink for Task 7.d" aria-label="Copy heading and permalink for Task 7.d">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Example 7: Ordinal or Nominal"><a tabindex="-1" href="#subsec-definitions-8" title="Copy heading and permalink for Example 7: Ordinal or Nominal" aria-label="Copy heading and permalink for Example 7: Ordinal or Nominal">🔗</a></div>
+</article></details>
+<article class="definition definition-like" id="def-dummy-binned"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">8</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="def-dummy-binned-1-1">
+<div class="para">Categorical variables can be coded numerically.  A <em class="emphasis">dummy variable</em> is a 0-1 coded variable for a specific category.</div>
+<ul class="disc" id="def-dummy-binned-1-1-2">
+<li id="def-dummy-binned-1-1-2-1">
+<div class="para" id="def-dummy-binned-1-1-2-1-1">It is coded as 1 for all observations in that category, and 0 for all observations not in that category.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-dummy-binned-1-1-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-dummy-binned-1-1-2-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-dummy-binned-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="def-dummy-binned-1-2">A <em class="emphasis">binned</em> (or <em class="emphasis">discretized</em>) variable corresponds to a numerical variable that has been categorized into discrete categories.  (These categories are usually called <em class="emphasis">bins</em>.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-dummy-binned-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 8"><a tabindex="-1" href="#def-dummy-binned" title="Copy heading and permalink for Definition 8" aria-label="Copy heading and permalink for Definition 8">🔗</a></div>
+</article>
+<article class="definition definition-like" id="def-discrete-continuous"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="def-discrete-continuous-1-1">
+<ul class="disc" id="def-discrete-continuous-1-1-1">
+<li id="def-discrete-continuous-1-1-1-1">
+<div class="para" id="def-discrete-continuous-1-1-1-1-1">A numeric variable is <em class="emphasis">discrete</em> if it results from a count, such as the number of children.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-discrete-continuous-1-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-discrete-continuous-1-1-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="def-discrete-continuous-1-1-1-2">
+<div class="para" id="def-discrete-continuous-1-1-1-2-1">
+<em class="emphasis">Continuous</em> variables are based on measured observations and can take on any (possibly positive) real number.  (Examples of continous variables are things like weight, height, and salary.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-discrete-continuous-1-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-discrete-continuous-1-1-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-discrete-continuous-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 9"><a tabindex="-1" href="#def-discrete-continuous" title="Copy heading and permalink for Definition 9" aria-label="Copy heading and permalink for Definition 9">🔗</a></div>
+</article>
+<details id="subsec-definitions-11" class="exercise exercise-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">10</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Continuous variables.</span>
+</h3></summary>
+<article class="exercise exercise-like knowl__content"><div class="ptx-runestone-container"><div class="runestone multiplechoice_section">
+<div class="exercise-statement">
+<div class="para" id="subsec-definitions-11-2-1">Which of the following are <em class="emphasis">continuous</em> values?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-definitions-11-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<ul data-component="multiplechoice" class="exercise-interactives" data-multipleanswers="true" data-random="">
+<li data-component="answer" id="_opt_a">
+<div class="para" id="subsec-definitions-11-3-1-1-1">number of children someone has</div>
+</li>
+<li data-component="feedback" id="_opt_a">
+<li data-component="answer" id="_opt_b" data-correct="">
+<div class="para" id="subsec-definitions-11-3-2-1-1">salary</div>
+</li>
+<li data-component="feedback" id="_opt_b">
+<li data-component="answer" id="_opt_c" data-correct="">
+<div class="para" id="subsec-definitions-11-3-3-1-1">distance from work to home</div>
+</li>
+<li data-component="feedback" id="_opt_c">
+<li data-component="answer" id="_opt_d">
+<div class="para" id="subsec-definitions-11-3-4-1-1">number of vehicles owned</div>
+</li>
+<li data-component="feedback" id="_opt_d">
+<li data-component="answer" id="_opt_e">
+<div class="para" id="subsec-definitions-11-3-5-1-1">age</div>
+</li>
+<li data-component="feedback" id="_opt_e">
+<li data-component="answer" id="_opt_f">
+<div class="para" id="subsec-definitions-11-3-6-1-1">height</div>
+</li>
+<li data-component="feedback" id="_opt_f">
+</ul>
+</div></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 10: Continuous variables"><a tabindex="-1" href="#subsec-definitions-11" title="Copy heading and permalink for Example 10: Continuous variables" aria-label="Copy heading and permalink for Example 10: Continuous variables">🔗</a></div>
+</article></details>
+<details id="subsec-definitions-12" class="exercise exercise-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">11</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Discrete variables.</span>
+</h3></summary>
+<article class="exercise exercise-like knowl__content"><div class="ptx-runestone-container"><div class="runestone multiplechoice_section">
+<div class="exercise-statement">
+<div class="para" id="subsec-definitions-12-2-1">Which of the following are <em class="emphasis">discrete</em> values?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-definitions-12-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<ul data-component="multiplechoice" class="exercise-interactives" data-multipleanswers="true" data-random="">
+<li data-component="answer" id="_opt_a" data-correct="">
+<div class="para" id="subsec-definitions-12-3-1-1-1">number of iPads sold</div>
+</li>
+<li data-component="feedback" id="_opt_a">
+<li data-component="answer" id="_opt_b" data-correct="">
+<div class="para" id="subsec-definitions-12-3-2-1-1">number of light bulbs that burned for more than 1000 hours in a quality control program</div>
+</li>
+<li data-component="feedback" id="_opt_b">
+<li data-component="answer" id="_opt_c">
+<div class="para" id="subsec-definitions-12-3-3-1-1">weight</div>
+</li>
+<li data-component="feedback" id="_opt_c">
+<li data-component="answer" id="_opt_d">
+<div class="para" id="subsec-definitions-12-3-4-1-1">time</div>
+</li>
+<li data-component="feedback" id="_opt_d">
+<li data-component="answer" id="_opt_e">
+<div class="para" id="subsec-definitions-12-3-5-1-1">distance</div>
+</li>
+<li data-component="feedback" id="_opt_e">
+<li data-component="answer" id="_opt_f">
+<div class="para" id="subsec-definitions-12-3-6-1-1">number of hours a light bulb burned before going out</div>
+</li>
+<li data-component="feedback" id="_opt_f">
+</ul>
+</div></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 11: Discrete variables"><a tabindex="-1" href="#subsec-definitions-12" title="Copy heading and permalink for Example 11: Discrete variables" aria-label="Copy heading and permalink for Example 11: Discrete variables">🔗</a></div>
+</article></details>
+<div class="para" id="subsec-definitions-13">Datasets can also be categorized as cross-sectional or time series:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-definitions-13" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def-cross-sectional-time-series"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">12</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="def-cross-sectional-time-series-1-1">
+<ul class="disc" id="def-cross-sectional-time-series-1-1-1">
+<li id="def-cross-sectional-time-series-1-1-1-1">
+<div class="para" id="def-cross-sectional-time-series-1-1-1-1-1">
+<em class="emphasis">Cross-sectional</em> data are data on a cross-section of a population at a distinct point in time.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-cross-sectional-time-series-1-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-cross-sectional-time-series-1-1-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="def-cross-sectional-time-series-1-1-1-2">
+<div class="para" id="def-cross-sectional-time-series-1-1-1-2-1">
+<em class="emphasis">Time series</em> data are data collected over time.  (See the example of quarterly revenues below.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-cross-sectional-time-series-1-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="def-cross-sectional-time-series-1-1-1-2-2">
+<div class="tabular-box natural-width"><table class="tabular">
+<tr>
+<td class="l m b3 r3 l3 t3 lines"><em class="emphasis">Quarter</em></td>
+<td class="l m b3 r3 l0 t3 lines"><em class="emphasis">Revenue</em></td>
+</tr>
+<tr>
+<td class="l m b3 r3 l3 t0 lines">Q1-2025</td>
+<td class="l m b3 r3 l0 t0 lines"><span class="process-math">\(\$1,026,000\)</span></td>
+</tr>
+<tr>
+<td class="l m b3 r3 l3 t0 lines">Q2-2025</td>
+<td class="l m b3 r3 l0 t0 lines"><span class="process-math">\(\$1,473,000\)</span></td>
+</tr>
+<tr>
+<td class="l m b3 r3 l3 t0 lines">Q3-2025</td>
+<td class="l m b3 r3 l0 t0 lines"><span class="process-math">\(\$2,001,000\)</span></td>
+</tr>
+<tr>
+<td class="l m b3 r3 l3 t0 lines">Q3-2025</td>
+<td class="l m b3 r3 l0 t0 lines"><span class="process-math">\(\$1,885,000\)</span></td>
+</tr>
+</table></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-cross-sectional-time-series-1-1-1-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-cross-sectional-time-series-1-1-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-cross-sectional-time-series-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 12"><a tabindex="-1" href="#def-cross-sectional-time-series" title="Copy heading and permalink for Definition 12" aria-label="Copy heading and permalink for Definition 12">🔗</a></div>
 </article><div class="autopermalink" aria-hidden="true" data-description="Subsection: Definitions"><a tabindex="-1" href="#subsec-definitions" title="Copy heading and permalink for Subsection: Definitions" aria-label="Copy heading and permalink for Subsection: Definitions">🔗</a></div>
 </section>
 <section class="subsection" id="subsec-summarizing-categorical">
 <h2 class="heading hide-type">
 <span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Summarizing Categorical Variables</span>
 </h2>
-<details id="subsec-summarizing-categorical-2" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
-<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Supermarket Sales.</span>
+<section class="introduction" id="subsec-summarizing-categorical-2">
+<div class="para logical" id="subsec-summarizing-categorical-2-1">
+<div class="para">There are only a few possibilites for describing a categorical variable, all based on counting:</div>
+<ul class="disc" id="subsec-summarizing-categorical-2-1-1">
+<li id="subsec-summarizing-categorical-2-1-1-1">
+<div class="para" id="subsec-summarizing-categorical-2-1-1-1-1">Count the number of categories.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-categorical-2-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-summarizing-categorical-2-1-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="subsec-summarizing-categorical-2-1-1-2">
+<div class="para" id="subsec-summarizing-categorical-2-1-1-2-1">Give the categories names.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-categorical-2-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-summarizing-categorical-2-1-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="subsec-summarizing-categorical-2-1-1-3">
+<div class="para logical" id="subsec-summarizing-categorical-2-1-1-3-1">
+<div class="para">Count the number of observations in each category.  (The resulting counts can be reported as “raw coutns” or as percentages of totals.)</div>
+<ul class="circle" id="subsec-summarizing-categorical-2-1-1-3-1-2">
+<li id="subsec-summarizing-categorical-2-1-1-3-1-2-1">
+<div class="para" id="subsec-summarizing-categorical-2-1-1-3-1-2-1-1">Once you have the counts, you can display them graphically, usually in a column chart (or potentially something like a pie chart).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-categorical-2-1-1-3-1-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-summarizing-categorical-2-1-1-3-1-2-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-categorical-2-1-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-summarizing-categorical-2-1-1-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-categorical-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section>
+<details id="subsec-summarizing-categorical-3" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">13</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Supermarket Sales.</span>
 </h3></summary>
 <article class="example example-like knowl__content">
-<div class="para" id="subsec-summarizing-categorical-2-2">The file Supermarket Transactions.xlsx contains over 14,000 transactions made by supermarket customers over a period of approximately two years.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-categorical-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-summarizing-categorical-3-2-1">The file Supermarket Transactions.xlsx contains over 14,000 transactions made by supermarket customers over a period of approximately two years.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-categorical-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="subsec-summarizing-categorical-3-2-2">
+<a class="external" href="external/sheets/SupermarketTransactions.xlsx" target="_blank"><code class="code-inline tex2jax_ignore">external/sheets/SupermarketTransactions.xlsx</code></a><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-categorical-3-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="subsec-summarizing-categorical-3-2-3">We want to summarize categorical variables in a large dataset like this and create tables and charts like the ones shown in the image below.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-categorical-3-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="subsec-summarizing-categorical-3-2-4">
+<div class="image-box" style="width: 100%; margin-left: 0%; margin-right: 0%;"><img src="external/sheets/SummaryVariables.png" class="contained"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-categorical-3-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="subsec-summarizing-categorical-2-3">[insert Excel file]<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-categorical-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="solutions">
+<details id="subsec-summarizing-categorical-3-3" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="subsec-summarizing-categorical-3-3-1">Most of the variables in this dataset are categorical.  Purchase Date is a date variable, and Children, Units Sold, and Revenue are all numerical.  Transaction and Customer ID are only used to identify.  All of the other variables are categorical.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-categorical-3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="subsec-summarizing-categorical-2-4">We want to summarize categorical variables in a large dataset like this.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-categorical-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-summarizing-categorical-3-3-2">
+<a class="external" href="external/sheets/SupermarketTransactionsSolutions.xlsx" target="_blank"><code class="code-inline tex2jax_ignore">external/sheets/SupermarketTransactionsSolutions.xlsx</code></a><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-categorical-3-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 4: Supermarket Sales"><a tabindex="-1" href="#subsec-summarizing-categorical-2" title="Copy heading and permalink for Example 4: Supermarket Sales" aria-label="Copy heading and permalink for Example 4: Supermarket Sales">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Answer 13.1"><a tabindex="-1" href="#subsec-summarizing-categorical-3-3" title="Copy heading and permalink for Answer 13.1" aria-label="Copy heading and permalink for Answer 13.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 13: Supermarket Sales"><a tabindex="-1" href="#subsec-summarizing-categorical-3" title="Copy heading and permalink for Example 13: Supermarket Sales" aria-label="Copy heading and permalink for Example 13: Supermarket Sales">🔗</a></div>
 </article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection: Summarizing Categorical Variables"><a tabindex="-1" href="#subsec-summarizing-categorical" title="Copy heading and permalink for Subsection: Summarizing Categorical Variables" aria-label="Copy heading and permalink for Subsection: Summarizing Categorical Variables">🔗</a></div>
 </section>
 <section class="subsection" id="subsec-summarizing-numerical">
 <h2 class="heading hide-type">
 <span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Summarizing Numerical Variables</span>
 </h2>
-<article class="definition definition-like" id="def-measures-central"><h3 class="heading">
-<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Measures of Central Tendency.</span>
+<div class="para" id="subsec-summarizing-numerical-2">Throughout this discussion of numeric summary measures, we will focus on a Salary variable in the file below.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-summarizing-numerical-3">
+<a class="external" href="external/sheets/BaseballSalaries2022.xlsx" target="_blank"><code class="code-inline tex2jax_ignore">external/sheets/BaseballSalaries2022.xlsx</code></a><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-summarizing-numerical-4">
+<div class="para">Using this dataset, we will discuss the following:</div>
+<ul class="disc" id="subsec-summarizing-numerical-4-1">
+<li id="subsec-summarizing-numerical-4-1-1">
+<div class="para" id="subsec-summarizing-numerical-4-1-1-1">Measures of Central Tendency<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-4-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-summarizing-numerical-4-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="subsec-summarizing-numerical-4-1-2">
+<div class="para" id="subsec-summarizing-numerical-4-1-2-1">Minimum, Maximum, Percentiles, and Quartiles<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-4-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-summarizing-numerical-4-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="subsec-summarizing-numerical-4-1-3">
+<div class="para" id="subsec-summarizing-numerical-4-1-3-1">Measures of Variability<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-4-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-summarizing-numerical-4-1-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="subsec-summarizing-numerical-4-1-4">
+<div class="para" id="subsec-summarizing-numerical-4-1-4-1">Empirical Rules for Interpreting Standard Deviation<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-4-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-summarizing-numerical-4-1-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="subsec-summarizing-numerical-4-1-5">
+<div class="para" id="subsec-summarizing-numerical-4-1-5-1">Measures of Shape<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-4-1-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-summarizing-numerical-4-1-5" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="subsec-summarizing-numerical-4-1-6">
+<div class="para" id="subsec-summarizing-numerical-4-1-6-1">Numerical Summary Measures in the Status Bar<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-4-1-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-summarizing-numerical-4-1-6" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def-mean"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">14</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h3>
-<div class="para" id="def-measures-central-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-measures-central-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
-<div class="autopermalink" aria-hidden="true" data-description="Definition 5: Measures of Central Tendency"><a tabindex="-1" href="#def-measures-central" title="Copy heading and permalink for Definition 5: Measures of Central Tendency" aria-label="Copy heading and permalink for Definition 5: Measures of Central Tendency">🔗</a></div>
+<div class="para" id="def-mean-1-1">The <em class="emphasis">mean</em> (<span class="process-math">\(\mu\)</span> or <span class="process-math">\(\overline{x}\)</span>) is the most common measure of central tendency and is calculated by summing all the data points and dividing by the size of the data set.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-mean-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical" id="def-mean-1-2">
+<div class="displaymath process-math" id="def-mean-1-2-1">
+\begin{equation*}
+\boxed{ \text{Excel formula:  AVERAGE} }
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-mean-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical" id="def-mean-1-3">
+<div class="para">The mean is the sum of the data items divided by the number of items:</div>
+<div class="displaymath process-math" id="def-mean-1-3-1">
+\begin{equation*}
+\text{Mean}=\frac{\sum x}{n},
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(\sum x\)</span> represents the sum of all the data items and <span class="process-math">\(n\)</span> represents the numbef of items.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-mean-1-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical" id="def-mean-1-4">
+<ul class="disc" id="def-mean-1-4-1">
+<li id="def-mean-1-4-1-1">
+<div class="para" id="def-mean-1-4-1-1-1">The mean of a sample is symbolized by <span class="process-math">\(\overline{x}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-mean-1-4-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-mean-1-4-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="def-mean-1-4-1-2">
+<div class="para" id="def-mean-1-4-1-2-1">The mean of an entire population is symbolized by <span class="process-math">\(\mu\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-mean-1-4-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-mean-1-4-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-mean-1-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 14"><a tabindex="-1" href="#def-mean" title="Copy heading and permalink for Definition 14" aria-label="Copy heading and permalink for Definition 14">🔗</a></div>
 </article>
-<details id="subsec-summarizing-numerical-3" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
-<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Baseball Salaries.</span>
+<details id="subsec-summarizing-numerical-6" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">15</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Mean/Average Salary.</span>
 </h3></summary>
 <article class="example example-like knowl__content">
-<div class="para" id="subsec-summarizing-numerical-3-2">The file Baseball Salaries.xlsx contains data on 841 Major League Baseball (MLB) players in the 2022 season.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-summarizing-numerical-6-2-1">Find the mean (or average) salary in the dataset below.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="subsec-summarizing-numerical-6-2-2">
+<a class="external" href="external/sheets/BaseballSalaries2022.xlsx" target="_blank"><code class="code-inline tex2jax_ignore">external/sheets/BaseballSalaries2022.xlsx</code></a><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-6-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="subsec-summarizing-numerical-3-3">[insert file]<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="solutions">
+<details id="subsec-summarizing-numerical-6-3" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="subsec-summarizing-numerical-6-3-1">=AVERAGE(’Salaries 2022’!D2:D842)=\$3,940,579<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-6-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="subsec-summarizing-numerical-3-4">There are four variables: the player’s team, name, position, and salary.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Answer 15.1"><a tabindex="-1" href="#subsec-summarizing-numerical-6-3" title="Copy heading and permalink for Answer 15.1" aria-label="Copy heading and permalink for Answer 15.1">🔗</a></div>
+</div></details>
 </div>
-<div class="para" id="subsec-summarizing-numerical-3-5">
-<em class="emphasis">Objective:</em> To learn how salaries are distributed across all 2022 MLB players.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 15: Mean/Average Salary"><a tabindex="-1" href="#subsec-summarizing-numerical-6" title="Copy heading and permalink for Example 15: Mean/Average Salary" aria-label="Copy heading and permalink for Example 15: Mean/Average Salary">🔗</a></div>
+</article></details>
+<article class="definition definition-like" id="def-median"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">16</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para" id="def-median-1-1">The <em class="emphasis">median</em> is the value in the data set for which half of the observations are higher and half are lower.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-median-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical" id="def-median-1-2">
+<div class="displaymath process-math" id="def-median-1-2-1">
+\begin{equation*}
+\boxed{ \text{Excel formula:  MEDIAN} }
+\end{equation*}
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 6: Baseball Salaries"><a tabindex="-1" href="#subsec-summarizing-numerical-3" title="Copy heading and permalink for Example 6: Baseball Salaries" aria-label="Copy heading and permalink for Example 6: Baseball Salaries">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-median-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical" id="def-median-1-3">
+<div class="para">To find the median of a group of data items without using Excel,</div>
+<ol class="decimal" id="def-median-1-3-1">
+<li id="def-median-1-3-1-1">
+<div class="para" id="def-median-1-3-1-1-1">Arrange the data items in order, from smallest to largest.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-median-1-3-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#def-median-1-3-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="def-median-1-3-1-2">
+<div class="para" id="def-median-1-3-1-2-1">If the number of data items is odd, the median is the data item in the middle of the list.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-median-1-3-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#def-median-1-3-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="def-median-1-3-1-3">
+<div class="para" id="def-median-1-3-1-3-1">If the number of data items is even, the median is the mean of the two middle data items.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-median-1-3-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#def-median-1-3-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-median-1-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 16"><a tabindex="-1" href="#def-median" title="Copy heading and permalink for Definition 16" aria-label="Copy heading and permalink for Definition 16">🔗</a></div>
+</article>
+<article class="definition definition-like" id="def-mode"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">17</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para" id="def-mode-1-1">The <em class="emphasis">mode</em> is the data value that occurs most often in a data set.  If more than one data value has the highest frequency, then each of these data values is a mode.  If there is no data value that occurs most often, then the data set has no mode.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-mode-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="def-mode-1-2">(In many cases where a variable is essentially continuous, the mode might not be very interesting.  However, sometimes it may reveal interesting information about our dataset.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-mode-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 17"><a tabindex="-1" href="#def-mode" title="Copy heading and permalink for Definition 17" aria-label="Copy heading and permalink for Definition 17">🔗</a></div>
+</article>
+<details id="subsec-summarizing-numerical-9" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">18</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Baseball Salaries.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="subsec-summarizing-numerical-9-2">The file Baseball Salaries.xlsx contains data on 841 Major League Baseball (MLB) players in the 2022 season.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-9-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-summarizing-numerical-9-3">[insert file]<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-9-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-summarizing-numerical-9-4">There are four variables: the player’s team, name, position, and salary.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-9-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-summarizing-numerical-9-5">
+<em class="emphasis">Objective:</em> To learn how salaries are distributed across all 2022 MLB players.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-9-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 18: Baseball Salaries"><a tabindex="-1" href="#subsec-summarizing-numerical-9" title="Copy heading and permalink for Example 18: Baseball Salaries" aria-label="Copy heading and permalink for Example 18: Baseball Salaries">🔗</a></div>
 </article></details>
 <article class="definition definition-like" id="def-percentiles-quartiles"><h3 class="heading">
-<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">7</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Percentiles and Quartiles.</span>
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">19</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Percentiles and Quartiles.</span>
 </h3>
-<div class="para" id="def-percentiles-quartiles-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-percentiles-quartiles-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
-<div class="autopermalink" aria-hidden="true" data-description="Definition 7: Percentiles and Quartiles"><a tabindex="-1" href="#def-percentiles-quartiles" title="Copy heading and permalink for Definition 7: Percentiles and Quartiles" aria-label="Copy heading and permalink for Definition 7: Percentiles and Quartiles">🔗</a></div>
+<div class="para" id="def-percentiles-quartiles-2-1">If <span class="process-math">\(n\%\)</span> of the items in a distribution are less than a particular data item, we say that the data item is in the <em class="emphasis"><span class="process-math">\(n\)</span>th percentile</em> of the distribution.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-percentiles-quartiles-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="def-percentiles-quartiles-2-2">
+<em class="emphasis">Quartiles</em> are commonly encountered percentiles.  Quartiles divide data sets into four equal parts.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-percentiles-quartiles-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="def-percentiles-quartiles-3"><div class="interactive-iframe-container"><iframe src="https://www.desmos.com/calculator/vvwn57gsoa" id="desmos-quartiles" style="width:600px; height:450px; display: block; "></iframe></div>
+<div class="interactive-iframe-container__opener"><a href="desmos-quartiles.html" title="Open in new tab" aria-label="Open in new tab" target="_blank"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe89e;</span></a></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">20<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Quartiles Example powered by Desmos<div class="autopermalink" aria-hidden="true" data-description="Figure 20"><a tabindex="-1" href="#def-percentiles-quartiles-3" title="Copy heading and permalink for Figure 20" aria-label="Copy heading and permalink for Figure 20">🔗</a></div></figcaption>
+</figure>
+<div class="para" id="def-percentiles-quartiles-4">The first, second, and third quartiles in a data set are the values for the <span class="process-math">\(25\)</span>th, <span class="process-math">\(50\)</span>th, and <span class="process-math">\(75\)</span>th percentiles, respectively.  They are denoted by <span class="process-math">\(Q_1\text{,}\)</span> <span class="process-math">\(Q_2\text{,}\)</span> and <span class="process-math">\(Q_3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-percentiles-quartiles-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="def-percentiles-quartiles-5">Note:  By definition, the second quartile (50th percentile) is equal to the median.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-percentiles-quartiles-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="def-percentiles-quartiles-6">
+<div class="image-box" style="width: 100%; margin-left: 0%; margin-right: 0%;"><img src="external/sheets/percentiles.png" class="contained"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-percentiles-quartiles-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 19: Percentiles and Quartiles"><a tabindex="-1" href="#def-percentiles-quartiles" title="Copy heading and permalink for Definition 19: Percentiles and Quartiles" aria-label="Copy heading and permalink for Definition 19: Percentiles and Quartiles">🔗</a></div>
 </article>
 <article class="definition definition-like" id="def-measures-variability"><h3 class="heading">
-<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">8</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Measures of Variability.</span>
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Measures of Variability.</span>
 </h3>
-<div class="para" id="def-measures-variability-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-measures-variability-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
-<div class="autopermalink" aria-hidden="true" data-description="Definition 8: Measures of Variability"><a tabindex="-1" href="#def-measures-variability" title="Copy heading and permalink for Definition 8: Measures of Variability" aria-label="Copy heading and permalink for Definition 8: Measures of Variability">🔗</a></div>
+<div class="para logical" id="def-measures-variability-2-1">
+<ul class="disc" id="def-measures-variability-2-1-1">
+<li id="def-measures-variability-2-1-1-1">
+<div class="para" id="def-measures-variability-2-1-1-1-1">The <em class="emphasis">range</em> is the maximimum value minus the minimum value.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-measures-variability-2-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-measures-variability-2-1-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="def-measures-variability-2-1-1-2">
+<div class="para logical" id="def-measures-variability-2-1-1-2-1">
+<div class="para">The <em class="emphasis">interquartile range</em> (IQR) is <span class="process-math">\(Q3-Q1\text{.}\)</span>
+</div>
+<ul class="circle" id="def-measures-variability-2-1-1-2-1-3">
+<li id="def-measures-variability-2-1-1-2-1-3-1">
+<div class="para" id="def-measures-variability-2-1-1-2-1-3-1-1">The IQR is the range of the middle <span class="process-math">\(50\%\)</span> of the data.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-measures-variability-2-1-1-2-1-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-measures-variability-2-1-1-2-1-3-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="def-measures-variability-2-1-1-2-1-3-2">
+<div class="para" id="def-measures-variability-2-1-1-2-1-3-2-1">It is less sensitive to extreme values than the range.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-measures-variability-2-1-1-2-1-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-measures-variability-2-1-1-2-1-3-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-measures-variability-2-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-measures-variability-2-1-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="def-measures-variability-2-1-1-3">
+<div class="para" id="def-measures-variability-2-1-1-3-1">The <em class="emphasis">variance</em> is approximately the average of the squared deviations from the mean.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-measures-variability-2-1-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-measures-variability-2-1-1-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="def-measures-variability-2-1-1-4">
+<div class="para logical" id="def-measures-variability-2-1-1-4-1">
+<div class="para">The <em class="emphasis">sample variance</em> is denoted by <span class="process-math">\(s^2\text{,}\)</span> and the population variance by <span class="process-math">\(\sigma^2\text{.}\)</span>
+</div>
+<ul class="circle" id="def-measures-variability-2-1-1-4-1-4">
+<li id="def-measures-variability-2-1-1-4-1-4-1">
+<div class="para" id="def-measures-variability-2-1-1-4-1-4-1-1">
+<span class="process-math">\(\displaystyle s^2=\sum_{i=1}{n} \frac{(x_i-\bar{x})^2}{n-1}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-measures-variability-2-1-1-4-1-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-measures-variability-2-1-1-4-1-4-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="def-measures-variability-2-1-1-4-1-4-2">
+<div class="para" id="def-measures-variability-2-1-1-4-1-4-2-1">
+<span class="process-math">\(\displaystyle \sigma^2=\sum_{i=1}{n} \frac{(x_i-\mu)^2}{n}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-measures-variability-2-1-1-4-1-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-measures-variability-2-1-1-4-1-4-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="def-measures-variability-2-1-1-4-1-4-3">
+<div class="para" id="def-measures-variability-2-1-1-4-1-4-3-1">In Excel, use VAR.S to obtain the sample variance and VAR.P to obtain the population variance.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-measures-variability-2-1-1-4-1-4-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-measures-variability-2-1-1-4-1-4-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="def-measures-variability-2-1-1-4-1-4-4">
+<div class="para" id="def-measures-variability-2-1-1-4-1-4-4-1">A funcamental problem with variance is that it is in squared units. (For example, if our variable is <span class="process-math">\(\$\text{,}\)</span> then variance would be in <span class="process-math">\(\$^2\text{.}\)</span>)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-measures-variability-2-1-1-4-1-4-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-measures-variability-2-1-1-4-1-4-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-measures-variability-2-1-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-measures-variability-2-1-1-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="def-measures-variability-2-1-1-5">
+<div class="para logical" id="def-measures-variability-2-1-1-5-1">
+<div class="para">The square root of the variance is the <em class="emphasis">standard deviation</em>, which is the square root of the variance.</div>
+<ul class="circle" id="def-measures-variability-2-1-1-5-1-2">
+<li id="def-measures-variability-2-1-1-5-1-2-1">
+<div class="para" id="def-measures-variability-2-1-1-5-1-2-1-1">The <em class="emphasis">sample standard deviation</em>, denoted by <span class="process-math">\(s\text{,}\)</span> is the square root of the sample variance.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-measures-variability-2-1-1-5-1-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-measures-variability-2-1-1-5-1-2-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="def-measures-variability-2-1-1-5-1-2-2">
+<div class="para" id="def-measures-variability-2-1-1-5-1-2-2-1">The <em class="emphasis">population standard deviation</em>, denoted by <span class="process-math">\(\sigma\text{,}\)</span> is the square root of the population variance.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-measures-variability-2-1-1-5-1-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-measures-variability-2-1-1-5-1-2-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="def-measures-variability-2-1-1-5-1-2-3">
+<div class="para" id="def-measures-variability-2-1-1-5-1-2-3-1">In Excel, use STDEV.S to find <span class="process-math">\(s\)</span> and use STDEV.P to find <span class="process-math">\(\sigma\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-measures-variability-2-1-1-5-1-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-measures-variability-2-1-1-5-1-2-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-measures-variability-2-1-1-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-measures-variability-2-1-1-5" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-measures-variability-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 21: Measures of Variability"><a tabindex="-1" href="#def-measures-variability" title="Copy heading and permalink for Definition 21: Measures of Variability" aria-label="Copy heading and permalink for Definition 21: Measures of Variability">🔗</a></div>
 </article>
-<article class="definition definition-like" id="def-skewness"><h3 class="heading">
-<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Measures of Shape.</span>
+<article class="definition definition-like" id="def-skew"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">22</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h3>
-<div class="para" id="def-skewness-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-skewness-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
-<div class="autopermalink" aria-hidden="true" data-description="Definition 9: Measures of Shape"><a tabindex="-1" href="#def-skewness" title="Copy heading and permalink for Definition 9: Measures of Shape" aria-label="Copy heading and permalink for Definition 9: Measures of Shape">🔗</a></div>
-</article><div class="autopermalink" aria-hidden="true" data-description="Subsection: Summarizing Numerical Variables"><a tabindex="-1" href="#subsec-summarizing-numerical" title="Copy heading and permalink for Subsection: Summarizing Numerical Variables" aria-label="Copy heading and permalink for Subsection: Summarizing Numerical Variables">🔗</a></div>
+<div class="para logical" id="def-skew-1-1">
+<div class="para">
+<em class="emphasis">Skewness</em> occurs when there is a lack of symmetry.</div>
+<ul class="disc" id="def-skew-1-1-2">
+<li id="def-skew-1-1-2-1">
+<div class="para" id="def-skew-1-1-2-1-1">A variable can be <em class="emphasis">skewed to the right</em> (or <em class="emphasis">positively skewed</em>) because of some really <em class="emphasis">large</em> values (e.g., really large baseball salaries)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-skew-1-1-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-skew-1-1-2-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="def-skew-1-1-2-2">
+<div class="para" id="def-skew-1-1-2-2-1">Or it can be <em class="emphasis">skewed to the left</em> (or <em class="emphasis">negatively skewed</em>) because of some really small values (e.g. temperature lows in Antarctica).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-skew-1-1-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-skew-1-1-2-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="def-skew-1-1-2-3">
+<div class="para" id="def-skew-1-1-2-3-1">In Excel, a measure of skewness can be calculated with the SKEW function.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-skew-1-1-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-skew-1-1-2-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-skew-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 22"><a tabindex="-1" href="#def-skew" title="Copy heading and permalink for Definition 22" aria-label="Copy heading and permalink for Definition 22">🔗</a></div>
+</article>
+<figure class="figure figure-like" id="fig-left-skew"><div class="image-box" style="width: 100%; margin-left: 0%; margin-right: 0%;"><img src="generated/latex-image/tikz-left-skew.svg" role="img" class="contained"></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">23<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Left-skewed<div class="autopermalink" aria-hidden="true" data-description="Figure 23"><a tabindex="-1" href="#fig-left-skew" title="Copy heading and permalink for Figure 23" aria-label="Copy heading and permalink for Figure 23">🔗</a></div></figcaption>
+</figure>
+<figure class="figure figure-like" id="fig-symmetric"><div class="image-box" style="width: 100%; margin-left: 0%; margin-right: 0%;"><img src="generated/latex-image/tikz-symmetric.svg" role="img" class="contained"></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">24<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Symmetric<div class="autopermalink" aria-hidden="true" data-description="Figure 24"><a tabindex="-1" href="#fig-symmetric" title="Copy heading and permalink for Figure 24" aria-label="Copy heading and permalink for Figure 24">🔗</a></div></figcaption>
+</figure>
+<figure class="figure figure-like" id="fig-right-skew"><div class="image-box" style="width: 100%; margin-left: 0%; margin-right: 0%;"><img src="generated/latex-image/tikz-right-skew.svg" role="img" class="contained"></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">25<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Right-skewed<div class="autopermalink" aria-hidden="true" data-description="Figure 25"><a tabindex="-1" href="#fig-right-skew" title="Copy heading and permalink for Figure 25" aria-label="Copy heading and permalink for Figure 25">🔗</a></div></figcaption>
+</figure>
+<details id="ex-skew" class="exercise exercise-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">26</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3></summary>
+<article class="exercise exercise-like knowl__content">
+<div class="introduction" id="ex-skew-1">
+<div class="para" id="ex-skew-1-1">How are the mean and median related to each other in each of the following frequency distribution shapes?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-skew-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="ex-skew-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="para" id="ex-skew-2-1-1">symmetric<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-skew-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-skew-2-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="ex-skew-2-2-1">the mean and median are approximately equal<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-skew-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Answer 26.a.1"><a tabindex="-1" href="#ex-skew-2-2" title="Copy heading and permalink for Answer 26.a.1" aria-label="Copy heading and permalink for Answer 26.a.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 26.a"><a tabindex="-1" href="#ex-skew-2" title="Copy heading and permalink for Task 26.a" aria-label="Copy heading and permalink for Task 26.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-skew-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="para" id="ex-skew-3-1-1">left-skewed<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-skew-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-skew-3-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="ex-skew-3-2-1">the median is greater than the mean; potential low outliers pull the mean left<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-skew-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Answer 26.b.1"><a tabindex="-1" href="#ex-skew-3-2" title="Copy heading and permalink for Answer 26.b.1" aria-label="Copy heading and permalink for Answer 26.b.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 26.b"><a tabindex="-1" href="#ex-skew-3" title="Copy heading and permalink for Task 26.b" aria-label="Copy heading and permalink for Task 26.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-skew-4"><h4 class="heading"><span class="codenumber">(c)</span></h4>
+<div class="para" id="ex-skew-4-1-1">right-skewed<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-skew-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ex-skew-4-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="ex-skew-4-2-1">the median is less than the mean; potential high outliers pull the mean right<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-skew-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Answer 26.c.1"><a tabindex="-1" href="#ex-skew-4-2" title="Copy heading and permalink for Answer 26.c.1" aria-label="Copy heading and permalink for Answer 26.c.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 26.c"><a tabindex="-1" href="#ex-skew-4" title="Copy heading and permalink for Task 26.c" aria-label="Copy heading and permalink for Task 26.c">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Example 26"><a tabindex="-1" href="#ex-skew" title="Copy heading and permalink for Example 26" aria-label="Copy heading and permalink for Example 26">🔗</a></div>
+</article></details>
+<details id="subsec-summarizing-numerical-17" class="question example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Question</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">27</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3></summary>
+<article class="question example-like knowl__content">
+<div class="para" id="subsec-summarizing-numerical-17-1">Statisticians generally use the median instead of the mean when reporting income.  Why do you think this is?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-17-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Question 27"><a tabindex="-1" href="#subsec-summarizing-numerical-17" title="Copy heading and permalink for Question 27" aria-label="Copy heading and permalink for Question 27">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection: Summarizing Numerical Variables"><a tabindex="-1" href="#subsec-summarizing-numerical" title="Copy heading and permalink for Subsection: Summarizing Numerical Variables" aria-label="Copy heading and permalink for Subsection: Summarizing Numerical Variables">🔗</a></div>
 </section>
 <section class="subsection" id="subsec-empirical-rule">
 <h2 class="heading hide-type">
-<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Empirical Rule</span>
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The Empirical Rule</span>
 </h2>
-<div class="autopermalink" aria-hidden="true" data-description="Subsection: Empirical Rule"><a tabindex="-1" href="#subsec-empirical-rule" title="Copy heading and permalink for Subsection: Empirical Rule" aria-label="Copy heading and permalink for Subsection: Empirical Rule">🔗</a></div>
+<div class="para logical" id="subsec-empirical-rule-2">
+<div class="para">The <em class="emphasis">Empirical Rule</em> says that if a distribution follows a bell-shaped, <em class="emphasis">symmetric</em> curve centered around the mean, then we should expect:</div>
+<ul class="disc" id="subsec-empirical-rule-2-3">
+<li id="subsec-empirical-rule-2-3-1">
+<div class="para" id="subsec-empirical-rule-2-3-1-1">approximately <span class="process-math">\(68\%\)</span> of the data to fall within <em class="emphasis">one</em> standard deviation of the mean,<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-empirical-rule-2-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-empirical-rule-2-3-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="subsec-empirical-rule-2-3-2">
+<div class="para" id="subsec-empirical-rule-2-3-2-1">approximately <span class="process-math">\(95\%\)</span> of the data to fall within <em class="emphasis">two</em> standard deviations of the mean, and<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-empirical-rule-2-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-empirical-rule-2-3-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="subsec-empirical-rule-2-3-3">
+<div class="para" id="subsec-empirical-rule-2-3-3-1">approximately <span class="process-math">\(99.7\%\)</span> of the data to fall within <em class="emphasis">three</em> standard deviations of the mean.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-empirical-rule-2-3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-empirical-rule-2-3-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-empirical-rule-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="figure-geogebra-empirical"><div class="interactive-iframe-container"><iframe id="figure-geogebra-empirical-2" style="width:600px; height:333px; display: block; " src="figure-geogebra-empirical-2-if.html"></iframe></div>
+<div class="interactive-iframe-container__opener"><a href="figure-geogebra-empirical-2.html" title="Open in new tab" aria-label="Open in new tab" target="_blank"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe89e;</span></a></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">28<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>
+<div class="para" id="figure-geogebra-empirical-1-1">The Empirical Rule (Made in GeoGebra by Kady Schneiter)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#figure-geogebra-empirical-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="figure-geogebra-empirical-1-2">Link to GeoGebra:  <a class="external" href="https://www.geogebra.org/m/vsznbtjh" target="_blank"><code class="code-inline tex2jax_ignore">https://www.geogebra.org/m/vsznbtjh</code></a><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#figure-geogebra-empirical-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Figure 28"><a tabindex="-1" href="#figure-geogebra-empirical" title="Copy heading and permalink for Figure 28" aria-label="Copy heading and permalink for Figure 28">🔗</a></div></figcaption>
+</figure>
+<details id="subsec-empirical-rule-4" class="exercise exercise-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">29</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Empirical Rule.</span>
+</h3></summary>
+<article class="exercise exercise-like knowl__content"><div id="momsubsec-empirical-rule-4-2wrap" style="width:100%;overflow:visible;position:relative"><iframe id="momsubsec-empirical-rule-4-2" style="position:absolute;z-index:1;object-fit: contain; width: 100%" frameborder="0" data-knowl-callback="sendResizeRequest" src="https://www.myopenmath.com/embedq2.php?id=7056&amp;frame_id=momsubsec-empirical-rule-4-2"></iframe></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 29: Empirical Rule"><a tabindex="-1" href="#subsec-empirical-rule-4" title="Copy heading and permalink for Example 29: Empirical Rule" aria-label="Copy heading and permalink for Example 29: Empirical Rule">🔗</a></div>
+</article></details>
+<details id="subsec-empirical-rule-5" class="exercise exercise-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">30</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Empirical Rule.</span>
+</h3></summary>
+<article class="exercise exercise-like knowl__content"><div id="momsubsec-empirical-rule-5-2wrap" style="width:100%;overflow:visible;position:relative"><iframe id="momsubsec-empirical-rule-5-2" style="position:absolute;z-index:1;object-fit: contain; width: 100%" frameborder="0" data-knowl-callback="sendResizeRequest" src="https://www.myopenmath.com/embedq2.php?id=25941&amp;frame_id=momsubsec-empirical-rule-5-2"></iframe></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 30: Empirical Rule"><a tabindex="-1" href="#subsec-empirical-rule-5" title="Copy heading and permalink for Example 30: Empirical Rule" aria-label="Copy heading and permalink for Example 30: Empirical Rule">🔗</a></div>
+</article></details>
+<details id="subsec-empirical-rule-6" class="exercise exercise-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">31</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Empirical Rule.</span>
+</h3></summary>
+<article class="exercise exercise-like knowl__content"><div id="momsubsec-empirical-rule-6-2wrap" style="width:100%;overflow:visible;position:relative"><iframe id="momsubsec-empirical-rule-6-2" style="position:absolute;z-index:1;object-fit: contain; width: 100%" frameborder="0" data-knowl-callback="sendResizeRequest" src="https://www.myopenmath.com/embedq2.php?id=25942&amp;frame_id=momsubsec-empirical-rule-6-2"></iframe></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 31: Empirical Rule"><a tabindex="-1" href="#subsec-empirical-rule-6" title="Copy heading and permalink for Example 31: Empirical Rule" aria-label="Copy heading and permalink for Example 31: Empirical Rule">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection: The Empirical Rule"><a tabindex="-1" href="#subsec-empirical-rule" title="Copy heading and permalink for Subsection: The Empirical Rule" aria-label="Copy heading and permalink for Subsection: The Empirical Rule">🔗</a></div>
 </section>
 <section class="subsection" id="subsec-charts-numeric">
 <h2 class="heading hide-type">
 <span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Charts for Numeric Variables</span>
 </h2>
+<div class="para logical" id="subsec-charts-numeric-2">
+<div class="para">There are many graphical ways to indicate the distribution of a numerical variable.</div>
+<ul class="disc" id="subsec-charts-numeric-2-1">
+<li id="subsec-charts-numeric-2-1-1">
+<div class="para logical" id="subsec-charts-numeric-2-1-1-1">
+<div class="para">For cross-sectional variables:</div>
+<ul class="circle" id="subsec-charts-numeric-2-1-1-1-1">
+<li id="subsec-charts-numeric-2-1-1-1-1-1">
+<div class="para" id="subsec-charts-numeric-2-1-1-1-1-1-1">Histograms<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-charts-numeric-2-1-1-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="interactive-iframe-container"><iframe id="interactive-histogram" style="width:600px; height:2400px; display: block; " src="interactive-histogram-if.html" data-doenet-coordinate="true"></iframe></div>
+<div class="interactive-iframe-container__opener"><a href="interactive-histogram.html" title="Open in new tab" aria-label="Open in new tab" target="_blank"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe89e;</span></a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-charts-numeric-2-1-1-1-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="subsec-charts-numeric-2-1-1-1-1-2">
+<div class="para" id="subsec-charts-numeric-2-1-1-1-1-2-1">Box plots (also called box-and-whisker plots)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-charts-numeric-2-1-1-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="interactive-iframe-container"><iframe id="interactive-boxplot" style="width:600px; height:2400px; display: block; " src="interactive-boxplot-if.html" data-doenet-coordinate="true"></iframe></div>
+<div class="interactive-iframe-container__opener"><a href="interactive-boxplot.html" title="Open in new tab" aria-label="Open in new tab" target="_blank"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe89e;</span></a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-charts-numeric-2-1-1-1-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-charts-numeric-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-charts-numeric-2-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="subsec-charts-numeric-2-1-2">
+<div class="para logical" id="subsec-charts-numeric-2-1-2-1">
+<div class="para">For time series variables:</div>
+<ul class="circle" id="subsec-charts-numeric-2-1-2-1-1">
+<li id="subsec-charts-numeric-2-1-2-1-1-1">
+<div class="para" id="subsec-charts-numeric-2-1-2-1-1-1-1">Time series graphs<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-charts-numeric-2-1-2-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-charts-numeric-2-1-2-1-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-charts-numeric-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-charts-numeric-2-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-charts-numeric-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
 <article class="definition definition-like" id="def-charts-numeric"><h3 class="heading">
-<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">10</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">32</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h3>
 <div class="para" id="def-charts-numeric-1-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-charts-numeric-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
-<div class="autopermalink" aria-hidden="true" data-description="Definition 10"><a tabindex="-1" href="#def-charts-numeric" title="Copy heading and permalink for Definition 10" aria-label="Copy heading and permalink for Definition 10">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 32"><a tabindex="-1" href="#def-charts-numeric" title="Copy heading and permalink for Definition 32" aria-label="Copy heading and permalink for Definition 32">🔗</a></div>
 </article>
-<details id="subsec-charts-numeric-3" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
-<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">11</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Histogram of 2022 Baseball Salaries.</span>
+<details id="subsec-charts-numeric-4" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">33</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Histogram of 2022 Baseball Salaries.</span>
 </h3></summary>
 <article class="example example-like knowl__content">
-<div class="para logical" id="subsec-charts-numeric-3-2">
+<div class="para logical" id="subsec-charts-numeric-4-2">
 <div class="para">Numerous tools have been developed for creating histograms quickly and easily. For Excel users, these include the following:</div>
-<ol class="decimal" id="subsec-charts-numeric-3-2-1">
-<li id="subsec-charts-numeric-3-2-1-1">
-<div class="para" id="subsec-charts-numeric-3-2-1-1-1">Histogram chart in the Statistics Chart group<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-charts-numeric-3-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<ol class="decimal" id="subsec-charts-numeric-4-2-1">
+<li id="subsec-charts-numeric-4-2-1-1">
+<div class="para" id="subsec-charts-numeric-4-2-1-1-1">Histogram chart in the Statistics Chart group<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-charts-numeric-4-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#subsec-charts-numeric-3-2-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#subsec-charts-numeric-4-2-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
 </li>
-<li id="subsec-charts-numeric-3-2-1-2">
-<div class="para" id="subsec-charts-numeric-3-2-1-2-1">Histogram tool in the Analysis ToolPak<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-charts-numeric-3-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<li id="subsec-charts-numeric-4-2-1-2">
+<div class="para" id="subsec-charts-numeric-4-2-1-2-1">Histogram tool in the Analysis ToolPak<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-charts-numeric-4-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#subsec-charts-numeric-3-2-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#subsec-charts-numeric-4-2-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
 </li>
 </ol>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-charts-numeric-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-charts-numeric-4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="subsec-charts-numeric-3-3">Create a histogram for <em class="emphasis">Salary</em> using the histogram chart type on the Insert ribbon.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-charts-numeric-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-charts-numeric-4-3">Create a histogram for <em class="emphasis">Salary</em> using the histogram chart type on the Insert ribbon.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-charts-numeric-4-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="subsec-charts-numeric-3-4">How is the distribution of baseball salaries skewed?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-charts-numeric-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-charts-numeric-4-4">How is the distribution of baseball salaries skewed?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-charts-numeric-4-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 11: Histogram of 2022 Baseball Salaries"><a tabindex="-1" href="#subsec-charts-numeric-3" title="Copy heading and permalink for Example 11: Histogram of 2022 Baseball Salaries" aria-label="Copy heading and permalink for Example 11: Histogram of 2022 Baseball Salaries">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 33: Histogram of 2022 Baseball Salaries"><a tabindex="-1" href="#subsec-charts-numeric-4" title="Copy heading and permalink for Example 33: Histogram of 2022 Baseball Salaries" aria-label="Copy heading and permalink for Example 33: Histogram of 2022 Baseball Salaries">🔗</a></div>
 </article></details>
 <article class="definition definition-like" id="def-boxplot"><h3 class="heading">
-<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">12</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">34</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h3>
 <div class="para" id="def-boxplot-1-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-boxplot-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
-<div class="autopermalink" aria-hidden="true" data-description="Definition 12"><a tabindex="-1" href="#def-boxplot" title="Copy heading and permalink for Definition 12" aria-label="Copy heading and permalink for Definition 12">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 34"><a tabindex="-1" href="#def-boxplot" title="Copy heading and permalink for Definition 34" aria-label="Copy heading and permalink for Definition 34">🔗</a></div>
 </article>
-<details id="subsec-charts-numeric-5" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
-<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">13</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Box Plot of 2022 Baseball Salaries.</span>
+<details id="subsec-charts-numeric-6" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">35</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Box Plot of 2022 Baseball Salaries.</span>
 </h3></summary>
 <article class="example example-like knowl__content">
-<div class="para logical" id="subsec-charts-numeric-5-2">
+<div class="para logical" id="subsec-charts-numeric-6-2">
 <div class="para">To create a box plot of the 2018 baseball salaries in Excel, follow these steps:</div>
-<ol class="decimal" id="subsec-charts-numeric-5-2-1">
-<li id="subsec-charts-numeric-5-2-1-1">
-<div class="para" id="subsec-charts-numeric-5-2-1-1-1">select the entire Salary column<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-charts-numeric-5-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<ol class="decimal" id="subsec-charts-numeric-6-2-1">
+<li id="subsec-charts-numeric-6-2-1-1">
+<div class="para" id="subsec-charts-numeric-6-2-1-1-1">select the entire Salary column<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-charts-numeric-6-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#subsec-charts-numeric-5-2-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#subsec-charts-numeric-6-2-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
 </li>
-<li id="subsec-charts-numeric-5-2-1-2">
-<div class="para" id="subsec-charts-numeric-5-2-1-2-1">click the histogram chart type on the Insert ribbon<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-charts-numeric-5-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<li id="subsec-charts-numeric-6-2-1-2">
+<div class="para" id="subsec-charts-numeric-6-2-1-2-1">click the histogram chart type on the Insert ribbon<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-charts-numeric-6-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#subsec-charts-numeric-5-2-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#subsec-charts-numeric-6-2-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
 </li>
-<li id="subsec-charts-numeric-5-2-1-3">
-<div class="para" id="subsec-charts-numeric-5-2-1-3-1">select the Box and Whisker chart.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-charts-numeric-5-2-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<li id="subsec-charts-numeric-6-2-1-3">
+<div class="para" id="subsec-charts-numeric-6-2-1-3-1">select the Box and Whisker chart.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-charts-numeric-6-2-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#subsec-charts-numeric-5-2-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#subsec-charts-numeric-6-2-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
 </li>
 </ol>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-charts-numeric-5-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-charts-numeric-6-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="subsec-charts-numeric-5-3">Once you’ve created the chart, use this chart to decide how the distribution is skewed.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-charts-numeric-5-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-charts-numeric-6-3">Once you’ve created the chart, use this chart to decide how the distribution is skewed.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-charts-numeric-6-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 13: Box Plot of 2022 Baseball Salaries"><a tabindex="-1" href="#subsec-charts-numeric-5" title="Copy heading and permalink for Example 13: Box Plot of 2022 Baseball Salaries" aria-label="Copy heading and permalink for Example 13: Box Plot of 2022 Baseball Salaries">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 35: Box Plot of 2022 Baseball Salaries"><a tabindex="-1" href="#subsec-charts-numeric-6" title="Copy heading and permalink for Example 35: Box Plot of 2022 Baseball Salaries" aria-label="Copy heading and permalink for Example 35: Box Plot of 2022 Baseball Salaries">🔗</a></div>
 </article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection: Charts for Numeric Variables"><a tabindex="-1" href="#subsec-charts-numeric" title="Copy heading and permalink for Subsection: Charts for Numeric Variables" aria-label="Copy heading and permalink for Subsection: Charts for Numeric Variables">🔗</a></div>
 </section><div class="autopermalink" aria-hidden="true" data-description="Section: Chapter 2:  Describing the Distribution of a Variable"><a tabindex="-1" href="#sec-chapter2" title="Copy heading and permalink for Section: Chapter 2:  Describing the Distribution of a Variable" aria-label="Copy heading and permalink for Section: Chapter 2:  Describing the Distribution of a Variable">🔗</a></div>
 </section>
