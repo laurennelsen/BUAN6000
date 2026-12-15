@@ -5,8 +5,83 @@
 
 <introduction>
   <p>
-   
+   Over the coming weeks, we're going to explore some of the core concepts of business statistics!  This week we will focus on describing the distribution of a variable and finding relationships between variables.
   </p>
+
+  <p>
+    <em>Chapter 2:  Describing the distribution of a variable</em>
+  </p>
+  <p>
+    We will begin by exploring how to describe and summarize data distributions.  Key topics include
+    <ul>
+      <li>
+        <p>
+          Basic concepts and definitions:  understanding populations, samples, datasets, variables, and observations
+        </p>
+      </li>
+      <li>
+        <p>
+          Data types:  distinguishing between categorical and numeric data
+        </p>
+      </li>
+      <li>
+        <p>
+          Summarizing variables:  learning to summarize categorical variables and numeric variables using summary measures and various charts
+        </p>
+      </li>
+      <li>
+        <p>
+          Excel tables:  using Excel to filter, sort, and summarize data effectively
+        </p>
+      </li>
+    </ul>
+  </p>
+
+<p>
+  <em>Chapter 3:  Finding relationships between variables</em>
+</p>
+
+<p>
+  We will also explore how to uncover and interpret relationships between different types of variables.  Key topics include
+  <ul>
+    <li>
+      <p>
+        Relationships among categorical variables:  understanding how categorical variables interact and the significance of these relationships
+      </p>
+    </li>
+    <li>
+      <p>
+        Categorical and numeric variable relationships:  analyzing the relationship between categorical variables and numeric variables using stacked and unstacked formats.
+      </p>
+    </li>
+    <li>
+      <p>
+        Relationships among numeric variables:  utilizing scatterplots, correlation, and covariance to explore and quantify relationships between numeric variables
+      </p>
+    </li>
+  </ul>
+</p>
+
+<p>
+<em>Learning Outcomes</em>
+  </p>
+
+  <p>
+    This week will help you achieve the following course-level learning outcomes:
+    <ul>
+      <li>
+        <p>
+          Compare and contrast different methods and models for summarizing and analyzing data distributions and relationships among variables.
+        </p>
+      </li>
+      <li>
+        <p>
+          Apply statistical techniques and tools to summarize and visualize data, supporting effective business decision-making.
+        </p>
+      </li>
+    </ul>
+  </p>
+
 </introduction>
 
   <!-- include sections -->

@@ -3,28 +3,174 @@
 <section xml:id="sec-chapter2" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Chapter 2:  Describing the Distribution of a Variable</title>
 
+  <introduction>
+    <p>
+        Our goal is to present data in a form that makes sense to people.  Tools that are used to do this include:
+        <ul>
+            <li>
+                <p>
+                    Graphs:  bar charts, pie charts, histograms, scatter charts, and time series graphs
+                </p>
+            </li>
+            <li>
+                <p>
+                    Numerical summary measures:  counts, percentages, averages, and measures of volatility
+                </p>
+            </li>
+            <li>
+                <p>
+                    Tables of summary measures:  totals, averages, and counts, grouped by categories
+                </p>
+            </li>
+        </ul>
+    </p>
+  </introduction>
+
 <subsection xml:id="subsec-importance-data-viz">
     <title>Importance of data Visualization</title>
+
+    <p>
+       <q>A picture is worth a thousand words</q>
+       <ul>
+        <li>
+            <p>
+                Research shows that the human brain can process visual images much faster than rows of numbers and text
+            </p>
+        </li>
+       </ul> 
+    </p>
+
+
+    <p>
+        <ul>
+            <li>
+                <p>
+                    Visual objects have more common (universal) meanings:
+                </p>
+                <p>
+                    <ul>
+                        <li>
+                            <p>
+                                In airports, many signs have symbols instead of words
+                            </p>
+                        </li>
+                    </ul>
+                </p>
+            </li>
+            <li>
+                <p>
+                    Data visualizations can be an effective way of conveying your ideas
+                </p>
+            </li>
+        </ul>
+    </p>
+    
+</subsection>
+
+<subsection xml:id="subsec-necessary-steps-data-analysis">
+    <title>There are four necessary steps in data analysis:</title>
+
+    <p>
+        <ul>
+            <li>
+                <p>
+                    Recognize a problem that needs to be solved.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Gather data to help understand and then solve the problem.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Analyze the data using the tools you will learn.  (The analysis can sometimes repeat steps.)
+                </p>
+            </li>
+            <li>
+                <p>
+                    Act on this analysis by changing policies, undertaking initiatives, publishing reports, and so on.
+                </p>
+            </li>
+        </ul>
+    </p>
     
 </subsection>
 
 <subsection xml:id="subsec-definitions">
     <title>Definitions</title>
 
+<definition xml:id="def-population-samples">
+    <statement>
+        <p>
+            A <em>population</em> includes all of the entities of interest in a study (people, households, machines, etc.).
+        </p>
+        <p>
+            Examples:
+            <ul>
+                <li>
+                    <p>
+                        All potential voters in a presidential election
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        All Netflix subscribers
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        All invoices submitted for Medicare reimbursement by nursing homes
+                    </p>
+                </li>
+            </ul>
+        </p>
+        <p>
+            A <em>sample</em> is a subset of the population, often randomly chosen, and preferably representative of the population as a whole.
+        </p>
+    </statement>
+</definition>
+
+<definition xml:id="def-datasets-variables-observations">
+    <statement>
+        <p>
+           A <em>data set</em> is usually a rectangular array of data, with variables in columns and observations in rows. 
+        </p>
+        <p>
+            A <em>variable</em> (or <em>field</em> or <em>attribute</em>) is a characteristic of members of a population, such as height, gender, or salary.
+        </p>
+        <p>
+            An <em>observation</em> (or <em>case</em> or <em>record</em>) is a list of all variable values for a single member of a population.
+        </p>
+    </statement>
+</definition>
 
     <example>
         <title>Survey Data</title>
         <p>
-            The dataset linked below shows a few of the 30
-responses from a
-questionnaire concerning certain environmental
-policies. (See the file
-Questionnaire Data.xlsx [insert link to dataset].)
+            The dataset linked below shows a few of the 30 responses from a questionnaire concerning certain environmental policies.
         </p>
-
+<p>
+     <url href="external/sheets/QuestionairreData.xlsx" />
+</p>
 
         <p>
-            put in a question.....
+            Variables include age, gender, state, number of children, salary, and opinion.
+        </p>
+
+        <p>
+            <ul>
+                <li>
+                    <p>
+                        Include a row that lists variable names
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Include a column that shows the index of the observation.
+                    </p>
+                </li>
+            </ul>
         </p>
         
     </example>
@@ -55,13 +201,466 @@ performed on it.
     </definition>
 
 
-    <definition xml:id="def-data-types-numerica">
+    <definition xml:id="def-data-types-numeric">
+    <title>Data Types</title>
+    
         <statement>
             <p>
-                
+                A variable is <em>numeric</em> if meaningful arithmetic can be performed on it.  A variable is <em>categorical</em> if descriptive terms, i.e. categories, are used to describe data.
+            </p>
+            <p>
+                There is also a third data type, a <em>date</em> variable.
+                <ul>
+                    <li>
+                        <p>
+                            Excel stores dates as numbers, but dates are treated differently from typical numbers.
+                        </p>
+                    </li>
+                </ul>
+            </p>
+            <p>
+                A categorical variable is <em>ordinal</em> if there is a natural ordering of its possible values.  If there is no natural ordering, it is <em>nominal</em>.
             </p>
         </statement>
     </definition>
+
+    <exercise>
+    <title>Numeric or Categorical</title>
+    
+    
+        <introduction>
+            <p>
+                Decide if the variable is numeric or categorical.
+            </p>
+           
+        </introduction>
+        <task>
+            <statement>
+                <p>
+                Age (in years)
+                </p>
+            </statement>
+        <choices>
+        <choice correct="yes">
+        <statement>
+            <p>
+                numeric
+            </p>
+            </statement>
+        </choice>
+        <choice correct="no">
+        <statement>
+            <p>
+                categorical
+            </p>
+            </statement>
+        </choice>
+        </choices>
+        </task>
+
+
+<task>
+            <statement>
+                <p>
+                Zip code
+                </p>
+            </statement>
+        <choices>
+        <choice correct="no">
+        <statement>
+            <p>
+                numeric
+            </p>
+            </statement>
+        </choice>
+        <choice correct="yes">
+        <statement>
+            <p>
+                categorical
+            </p>
+            </statement>
+        </choice>
+        </choices>
+        </task>
+
+        <task>
+            <statement>
+                <p>
+                State
+                </p>
+            </statement>
+        <choices>
+        <choice correct="no">
+        <statement>
+            <p>
+                numeric
+            </p>
+            </statement>
+        </choice>
+        <choice correct="yes">
+        <statement>
+            <p>
+                categorical
+            </p>
+            </statement>
+        </choice>
+        </choices>
+        </task>
+
+        <task>
+            <statement>
+                <p>
+                Salary
+                </p>
+            </statement>
+        <choices>
+        <choice correct="yes">
+        <statement>
+            <p>
+                numeric
+            </p>
+            </statement>
+        </choice>
+        <choice correct="no">
+        <statement>
+            <p>
+                categorical
+            </p>
+            </statement>
+        </choice>
+        </choices>
+        </task>
+
+    </exercise>
+
+
+
+
+<exercise>
+<title>Ordinal or Nominal</title>
+
+
+        <introduction>
+            <p>
+                The variables below are all categorical.  Decide if each of these categorical variables is ordinal or nominal.
+            </p>
+           
+        </introduction>
+        <task>
+            <statement>
+                <p>
+                the types of vehicles driven by people in an organization
+                </p>
+            </statement>
+        <choices>
+        <choice correct="no">
+        <statement>
+            <p>
+                ordinal
+            </p>
+            </statement>
+        </choice>
+        <choice correct="yes">
+        <statement>
+            <p>
+                nominal
+            </p>
+            </statement>
+        </choice>
+        </choices>
+        </task>
+
+
+<task>
+            <statement>
+                <p>
+                the letter grade earned in a course
+                </p>
+            </statement>
+        <choices>
+        <choice correct="yes">
+        <statement>
+            <p>
+                ordinal
+            </p>
+            </statement>
+        </choice>
+        <choice correct="no">
+        <statement>
+            <p>
+                nominal
+            </p>
+            </statement>
+        </choice>
+        </choices>
+        </task>
+
+        <task>
+            <statement>
+                <p>
+                marital status
+                </p>
+            </statement>
+        <choices>
+        <choice correct="no">
+        <statement>
+            <p>
+                ordinal
+            </p>
+            </statement>
+        </choice>
+        <choice correct="yes">
+        <statement>
+            <p>
+                nominal
+            </p>
+            </statement>
+        </choice>
+        </choices>
+        </task>
+
+        <task>
+            <statement>
+                <p>
+                responses to a survey asking how satisfied customers were on a scale to <q>not satisfied</q> to <q>very satisfied</q>
+                </p>
+            </statement>
+        <choices>
+        <choice correct="yes">
+        <statement>
+            <p>
+                ordinal
+            </p>
+            </statement>
+        </choice>
+        <choice correct="no">
+        <statement>
+            <p>
+                nominal
+            </p>
+            </statement>
+        </choice>
+        </choices>
+        </task>
+
+    </exercise>
+
+
+<definition xml:id="def-dummy-binned">
+    <statement>
+        <p>
+            Categorical variables can be coded numerically.  A <em>dummy variable</em> is a 0-1 coded variable for a specific category.
+            <ul>
+                <li>
+                    <p>
+                        It is coded as 1 for all observations in that category, and 0 for all observations not in that category.
+                    </p>
+                </li>
+            </ul>
+        </p>
+        <p>
+            A <em>binned</em> (or <em>discretized</em>) variable corresponds to a numerical variable that has been categorized into discrete categories.  (These categories are usually called <em>bins</em>.)
+        </p>
+    </statement>
+</definition>
+
+
+
+<definition xml:id="def-discrete-continuous">
+    <statement>
+        <p>
+            <ul>
+                <li>
+                    <p>
+                        A numeric variable is <em>discrete</em> if it results from a count, such as the number of children.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        <em>Continuous</em> variables are based on measured observations and can take on any (possibly positive) real number.  (Examples of continous variables are things like weight, height, and salary.)
+                    </p>
+                </li>
+            </ul>
+        </p>
+    </statement>
+</definition>
+
+<exercise>
+<title>Continuous variables</title>
+
+
+    <statement>
+      <p>
+        Which of the following are <em>continuous</em> values?
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="no">
+        <statement>
+          <p>
+            number of children someone has
+          </p>
+        </statement>
+      </choice>
+      <choice correct="yes">
+        <statement>
+          <p>
+            salary
+          </p>
+        </statement>
+      </choice>
+      <choice correct="yes">
+        <statement>
+          <p>
+            distance from work to home
+          </p>
+        </statement>
+      </choice>
+      <choice>
+        <statement>
+          <p>
+            number of vehicles owned
+          </p>
+        </statement>
+      </choice>
+      <choice correct="no">
+        <statement>
+          <p>
+            age
+          </p>
+        </statement>
+      </choice>
+      <choice>
+        <statement>
+          <p>
+            height
+          </p>
+        </statement>
+      </choice>
+    
+    </choices>
+  </exercise>
+
+<exercise>
+<title>Discrete variables</title>
+
+
+    <statement>
+      <p>
+        Which of the following are <em>discrete</em> values?
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p>
+            number of iPads sold
+          </p>
+        </statement>
+      </choice>
+      <choice correct="yes">
+        <statement>
+          <p>
+            number of light bulbs that burned for more than 1000 hours in a quality control program
+          </p>
+        </statement>
+      </choice>
+      <choice>
+        <statement>
+          <p>
+            weight
+          </p>
+        </statement>
+      </choice>
+      <choice>
+        <statement>
+          <p>
+            time
+          </p>
+        </statement>
+      </choice>
+      <choice>
+        <statement>
+          <p>
+            distance
+          </p>
+        </statement>
+      </choice>
+      <choice>
+        <statement>
+          <p>
+            number of hours a light bulb burned before going out
+          </p>
+        </statement>
+      </choice>
+    
+    </choices>
+  </exercise>
+
+<p>
+    Datasets can also be categorized as cross-sectional or time series:
+</p>
+
+<definition xml:id="def-cross-sectional-time-series">
+    <statement>
+        <p>
+            <ul>
+                <li>
+                    <p>
+                        <em>Cross-sectional</em> data are data on a cross-section of a population at a distinct point in time.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        <em>Time series</em> data are data collected over time.  (See the example of quarterly revenues below.)
+                    </p>
+                    <p>
+                        <tabular top="major" bottom="major" left="major" right="major">
+
+        <row>
+
+          <cell><em>Quarter</em></cell>
+
+          <cell><em>Revenue</em></cell>
+
+        </row>
+
+        <row>
+
+          <cell>Q1-2025</cell>
+
+          <cell><m>\$1,026,000</m></cell>
+
+        </row>
+        <row>
+
+          <cell>Q2-2025</cell>
+
+          <cell><m>\$1,473,000</m></cell>
+
+        </row>
+        <row>
+
+          <cell>Q3-2025</cell>
+
+          <cell><m>\$2,001,000</m></cell>
+
+        </row>
+        <row>
+
+          <cell>Q3-2025</cell>
+
+          <cell><m>\$1,885,000</m></cell>
+
+        </row>
+
+      </tabular>
+                    </p>
+                </li>
+            </ul>
+        </p>
+    </statement>
+</definition>
     
 </subsection>
 
@@ -70,22 +669,66 @@ performed on it.
 <subsection xml:id="subsec-summarizing-categorical">
     <title>Summarizing Categorical Variables</title>
     
+    <introduction>
+        <p>
+            There are only a few possibilites for describing a categorical variable, all based on counting:
+            <ul>
+                <li>
+                    <p>
+                        Count the number of categories.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Give the categories names.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Count the number of observations in each category.  (The resulting counts can be reported as <q>raw coutns</q> or as percentages of totals.)
+                        <ul>
+                            <li>
+                                <p>
+                                    Once you have the counts, you can display them graphically, usually in a column chart (or potentially something like a pie chart).
+                                </p>
+                            </li>
+                        </ul>
+                    </p>
+                </li>
+            </ul>
+        </p>
+    </introduction>
 
 <example>
     <title>Supermarket Sales</title>
-    
+    <statement>
     <p>
         The file Supermarket Transactions.xlsx contains over 14,000 transactions made
 by supermarket customers over a period of approximately two years.
     </p>
     <p>
-        [insert Excel file]
+       <url href="external/sheets/SupermarketTransactions.xlsx" />
+
     </p>
 
     <p>
-        We want to summarize categorical variables in a large dataset like this.
+        We want to summarize categorical variables in a large dataset like this and create tables and charts like the ones shown in the image below.
     </p>
-    
+    <p>
+        <image source="sheets/SummaryVariables.png" width="100%"></image>
+
+        </p>
+    </statement>
+    <answer>
+        <p>
+            Most of the variables in this dataset are categorical.  Purchase Date is a date variable, and Children, Units Sold, and Revenue are all numerical.  Transaction and Customer ID are only used to identify.  All of the other variables are categorical.
+        </p>
+
+        <p>
+         <url href="external/sheets/SupermarketTransactionsSolutions.xlsx" />
+        </p>
+        
+    </answer>
 </example>
 
 
@@ -94,17 +737,144 @@ by supermarket customers over a period of approximately two years.
 
 <subsection xml:id="subsec-summarizing-numerical">
     <title>Summarizing Numerical Variables</title>
+
+    <p>
+        Throughout this discussion of numeric summary measures, we will focus on a Salary variable in the file below.
+    </p>
+    <p>
+         <url href="external/sheets/BaseballSalaries2022.xlsx" />
+
+    </p>
+    <p>
+        Using this dataset, we will discuss the following:
+        <ul>
+            <li>
+                <p>
+                    Measures of Central Tendency
+                </p>
+            </li>
+            <li>
+                <p>
+                    Minimum, Maximum, Percentiles, and Quartiles
+                </p>
+            </li>
+            <li>
+                <p>
+                    Measures of Variability
+                </p>
+            </li>
+            <li>
+                <p>
+                    Empirical Rules for Interpreting Standard Deviation
+                </p>
+            </li>
+            <li>
+                <p>
+                    Measures of Shape
+                </p>
+            </li>
+            <li>
+                <p>
+                    Numerical Summary Measures in the Status Bar
+                </p>
+            </li>
+        </ul>
+    </p>
     
-<definition xml:id="def-measures-central">
-<title>Measures of Central Tendency</title>
+<definition xml:id="def-mean">
+    <statement>
+      <p>
+        The <em>mean</em> (<m>\mu</m> or <m>\overline{x}</m>) is the most common measure of central tendency and is calculated by summing all the data points and dividing by the size of the data set.
+      </p>
+      <p>
+        <me>\boxed{ \text{Excel formula:  AVERAGE} }</me>
+      </p>
+      <p>
+        The mean is the sum of the data items divided by the number of items:
+        <me>\text{Mean}=\frac{\sum x}{n},</me>
+        where <m>\sum x</m> represents the sum of all the data items and <m>n</m> represents the numbef of items.
+      </p>
 
+      <p>
+        <ul>
+          <li>
+            <p>
+              The mean of a sample is symbolized by <m>\overline{x}</m>.
+            </p>
+          </li>
+          <li>
+            <p>
+              The mean of an entire population is symbolized by <m>\mu</m>.
+            </p>
+          </li>
+        </ul>
+      </p>
+    </statement>
+  </definition>
 
+  <example>
+    <title>Mean/Average Salary</title>
     <statement>
         <p>
-            
+Find the mean (or average) salary in the dataset below.
         </p>
+        <p>
+         <url href="external/sheets/BaseballSalaries2022.xlsx" />
+    </p>
     </statement>
-</definition>
+    <answer>
+        <p>
+            =AVERAGE('Salaries 2022'!D2:D842)=\$3,940,579
+        </p>
+    </answer>
+  </example>
+
+
+
+<definition xml:id="def-median">
+    <statement>
+      <p>
+        The <em>median</em> is the value in the data set for which half of the observations are higher and half are lower.
+      </p>
+      <p>
+        <me>\boxed{ \text{Excel formula:  MEDIAN} }</me>
+      </p>
+
+      <p>
+    To find the median of a group of data items without using Excel,
+    <ol>
+      <li>
+        <p>
+          Arrange the data items in order, from smallest to largest.
+        </p>
+      </li>
+      <li>
+        <p>
+          If the number of data items is odd, the median is the data item in the middle of the list.
+        </p>
+      </li>
+      <li>
+        <p>
+          If the number of data items is even, the median is the mean of the two middle data items.
+        </p>
+      </li>
+    </ol>
+  </p>
+
+    </statement>
+  </definition>
+
+   <definition xml:id="def-mode">
+    <statement>
+      <p>
+        The <em>mode</em> is the data value that occurs most often in a data set.  If more than one data value has the highest frequency, then each of these data values is a mode.  If there is no data value that occurs most often, then the data set has no mode.
+      </p>
+      <p>
+        (In many cases where a variable is essentially continuous, the mode might not be very interesting.  However, sometimes it may reveal interesting information about our dataset.)
+      </p>
+    </statement>
+  </definition>
+
 
 <example>
     <title>Baseball Salaries</title>
@@ -135,9 +905,29 @@ players in the 2022 season.
 
     <statement>
         <p>
-            
+            If <m>n\%</m> of the items in a distribution are less than a particular data item, we say that the data item is in the <em><m>n</m>th percentile</em> of the distribution.
+        </p>
+        <p>
+         <em>Quartiles</em> are commonly encountered percentiles.  Quartiles divide data sets into four equal parts.
         </p>
     </statement>
+
+    <figure>
+        <caption>Quartiles Example powered by Desmos</caption>
+        <interactive xml:id="desmos-quartiles" desmos="vvwn57gsoa" aspect="4:3" />
+      </figure>
+
+      <p>
+        The first, second, and third quartiles in a data set are the values for the <m>25</m>th, <m>50</m>th, and <m>75</m>th percentiles, respectively.  They are denoted by <m>Q_1</m>, <m>Q_2</m>, and <m>Q_3</m>.
+      </p>
+
+      <p>Note:  By definition, the second quartile (50th percentile) is equal to the median.</p>
+
+    <p>
+        <image source="sheets/percentiles.png" width="100%"></image>
+
+        </p>
+
 </definition>
 
 
@@ -146,48 +936,354 @@ players in the 2022 season.
 
     <statement>
         <p>
-            
+            <ul>
+                <li>
+                    <p>
+                        The <em>range</em> is the maximimum value minus the minimum value.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        The <em>interquartile range</em> (IQR) is <m>Q3-Q1</m>.
+                        <ul>
+                            <li>
+                                <p>
+                                    The IQR is the range of the middle <m>50\%</m> of the data.
+                                </p>
+                            </li>
+                            <li>
+                                <p>
+                                    It is less sensitive to extreme values than the range.
+                                </p>
+                            </li>
+                        </ul>
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        The <em>variance</em> is approximately the average of the squared deviations from the mean.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        The <em>sample variance</em> is denoted by <m>s^2</m>, and the population variance by <m>\sigma^2</m>.
+                        <ul>
+                            <li>
+                                <p>
+                                    <m>s^2=\sum_{i=1}{n} \frac{(x_i-\bar{x})^2}{n-1}</m>
+                                </p>
+                            </li>
+                            <li>
+                                <p>
+                                    <m>\sigma^2=\sum_{i=1}{n} \frac{(x_i-\mu)^2}{n}</m>
+                                </p>
+                            </li>
+                            <li>
+                                <p>
+                                    In Excel, use VAR.S to obtain the sample variance and VAR.P to obtain the population variance.
+                                </p>
+                            </li>
+                            <li>
+                                <p>
+                                    A funcamental problem with variance is that it is in squared units. (For example, if our variable is <m>\$</m>, then variance would be in <m>\$^2</m>.)
+                                </p>
+                            </li>
+                        </ul>
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        The square root of the variance is the <em>standard deviation</em>, which is the square root of the variance.
+                        <ul>
+                            <li>
+                                <p>
+                                    The <em>sample standard deviation</em>, denoted by <m>s</m>, is the square root of the sample variance.
+                                </p>
+                            </li>
+                            <li>
+                                <p>
+                                    The <em>population standard deviation</em>, denoted by <m>\sigma</m>, is the square root of the population variance.
+                                </p>
+                            </li>
+                            <li>
+                                <p>
+                                    In Excel, use STDEV.S to find <m>s</m> and use STDEV.P to find <m>\sigma</m>.
+                                </p>
+                            </li>
+                        </ul>
+                    </p>
+                </li>
+            </ul>
         </p>
     </statement>
 </definition>
 
 
-<definition xml:id="def-skewness">
-<title>Measures of Shape</title>
 
 
+<definition xml:id="def-skew">
     <statement>
         <p>
-            
+            <em>Skewness</em> occurs when there is a lack of symmetry.
+            <ul>
+                <li>
+                    <p>
+                        A variable can be <em>skewed to the right</em> (or <em>positively skewed</em>) because of some really <em>large</em> values (e.g., really large baseball salaries)
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Or it can be <em>skewed to the left</em> (or <em>negatively skewed</em>) because of some really small values (e.g. temperature lows in Antarctica).
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        In Excel, a measure of skewness can be calculated with the SKEW function.
+                    </p>
+                </li>
+            </ul>
         </p>
     </statement>
 </definition>
 
+  <figure xml:id="fig-left-skew">
+    <caption>Left-skewed</caption>
+  <image xml:id="tikz-left-skew">
+    <latex-image>
+      \begin{tikzpicture}
+      \begin{axis}[axis lines=left, ticks=none,xmax=0.5,ymax=0.5]
+      \addplot[thick,black, no markers, samples=200, domain=-5:0] {-x*exp(x)};
+      \draw[dashed] (axis cs:-1.68,0) -- (axis cs:-1.68,0.31) node [above, anchor=south east] {Median};
+      \draw[dashed] (axis cs:-2,0) -- (axis cs:-2,0.27) node [above, anchor=east] {Mean};
+      \draw[dashed] (axis cs:-1,0) -- (axis cs:-1,0.37) node [above] {Mode};
+      \end{axis}
+      \end{tikzpicture}
+    </latex-image>
+  </image>
+</figure>
+
+  <figure xml:id="fig-symmetric">
+    <caption>Symmetric</caption>
+  <image xml:id="tikz-symmetric">
+    <latex-image>
+        \begin{tikzpicture}
+        \begin{axis}[axis lines=left, ticks=none,xmax=3, xmin=-3,ymax=1.5]
+        \addplot[thick,black, no markers,samples=200] {exp(-x^2)};
+        \draw[dashed] (axis cs:0,0) -- (axis cs:0,1) node [above] {Mean, Median, Mode};;
+        \end{axis}
+\end{tikzpicture}
+    </latex-image>
+  </image>
+</figure>
+
+<figure xml:id="fig-right-skew">
+  <caption>Right-skewed</caption>
+<image xml:id="tikz-right-skew">
+  <latex-image>
+    \begin{tikzpicture}
+\begin{axis}[axis lines=left, ticks=none,xmin=0,ymax=0.5]
+\addplot[thick,black, no markers, samples=200, domain=0:5] {abs(x)*exp(-x)};
+\draw[dashed] (axis cs:1.68,0) -- (axis cs:1.68,0.31) node [above, anchor=south west] {Median};
+\draw[dashed] (axis cs:2,0) -- (axis cs:2,0.27) node [above, anchor=west] {Mean};
+\draw[dashed] (axis cs:1,0) -- (axis cs:1,0.37) node [above] {Mode};
+\end{axis}
+\end{tikzpicture}
+  </latex-image>
+</image>
+</figure>
+
+  <exercise xml:id="ex-skew">
+    <introduction>
+      <p>
+      How are the mean and median related to each other in each of the following frequency distribution shapes?
+      </p>
+    </introduction>
+    <task>
+      <statement>
+        <p>
+          symmetric
+        </p>
+      </statement>
+      <answer>
+        <p>
+          the mean and median are approximately equal
+        </p>
+      </answer>
+    </task>
+    <task>
+      <statement>
+        <p>
+          left-skewed
+        </p>
+      </statement>
+      <answer>
+        <p>
+          the median is greater than the mean; potential low outliers pull the mean left
+        </p>
+      </answer>
+    </task>
+    <task>
+      <statement>
+        <p>
+          right-skewed
+        </p>
+      </statement>
+      <answer>
+        <p>
+          the median is less than the mean; potential high outliers pull the mean right
+        </p>
+      </answer>
+    </task>
+  </exercise>
+
+  <question>
+    <p>
+    Statisticians generally use the median instead of the mean when reporting income.  Why do you think this is?
+    </p>
+  </question>
+
+
 
 
 </subsection>
-
 
 <subsection xml:id="subsec-empirical-rule">
-    <title>Empirical Rule</title>
+    <title>The Empirical Rule</title>
+
+    <p>
+        The <em>Empirical Rule</em> says that if a distribution follows a bell-shaped, <em>symmetric</em> curve centered around the mean, then we should expect:
+        <ul>
+            <li>
+                <p>
+                    approximately <m>68\%</m> of the data to fall within <em>one</em> standard deviation of the mean,
+                </p>
+            </li>
+            <li>
+                <p>
+                    approximately <m>95\%</m> of the data to fall within <em>two</em> standard deviations of the mean, and
+                </p>
+            </li>
+            <li>
+                <p>
+                    approximately <m>99.7\%</m> of the data to fall within <em>three</em> standard deviations of the mean.
+                </p>
+            </li>
+        </ul>
+    </p>
     
+<figure xml:id="figure-geogebra-empirical">
+    <caption>
+        <p>The Empirical Rule (Made in GeoGebra by Kady Schneiter)
+            </p>
+            <p>
+                Link to GeoGebra:  <url href="https://www.geogebra.org/m/vsznbtjh"></url>
+            </p>
+        </caption>
+
+    <interactive platform="geogebra" aspect="9:5">
+        <slate xml:id="geogebra-empirical" surface="geogebra" material="vsznbtjh" material-width="1100" material-height="500"/>
+        </interactive>
+  </figure>
+
+
+  <exercise>
+    <title>Empirical Rule</title>
+    <myopenmath problem="7056" />
+  </exercise>
+
+
+  <exercise>
+    <title>Empirical Rule</title>
+    <myopenmath problem="25941" />
+  </exercise>
+
+
+  <exercise>
+    <title>Empirical Rule</title>
+    <myopenmath problem="25942" />
+  </exercise>
+
 </subsection>
+
+
 
 
 <subsection xml:id="subsec-charts-numeric">
     <title>Charts for Numeric Variables</title>
+
+    <p>
+        There are many graphical ways to indicate the distribution of a numerical variable.
+        <ul>
+            <li>
+                <p>
+                    For cross-sectional variables:
+                    <ul>
+                        <li>
+                            <p>
+                                Histograms
+                            </p>
+                            <interactive label="interactive-histogram" platform="doenetml" width="100%" aspect="2:8">
+  <slate surface="doenetml">
+    <xi:include parse="text" href="histogram.doenetml"/> 
+  </slate>
+</interactive>
+                        </li>
+                        <li>
+                            <p>
+                                Box plots (also called box-and-whisker plots)
+                            </p>
+                            <interactive label="interactive-boxplot" platform="doenetml" width="100%" aspect="2:8">
+  <slate surface="doenetml">
+    <xi:include parse="text" href="boxplots.doenetml"/> 
+  </slate>
+</interactive>
+                        </li>
+                    </ul>
+                </p>
+            </li>
+            <li>
+                <p>
+                    For time series variables:
+                    <ul>
+                        <li>
+                            <p>
+                                Time series graphs
+                            </p>
+                            <image source="sheets/TimeSeries.png" width="100%"></image>
+                        </li>
+                    </ul>
+                </p>
+            </li>
+        </ul>
+    </p>
     
-<definition xml:id="def-charts-numeric">
+<definition xml:id="def-histogram">
     <statement>
         <p>
-            
+            A <em>histogram</em> is a chart for showing the distribution of a numerical variable.
+            <ul>
+                <li>
+                    <p>
+                        It is based on binning the variable <ndash/> that is, dividing it up into discrete categories.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        It is a column chart of the counts in the various categories.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        A histogram is great for showing the shape of a distribution <ndash/> whether the distribution is symetric or skewed in one direction.
+                    </p>
+                </li>
+            </ul>
         </p>
     </statement>
 </definition>
 
 
-<example>
-    <title>Histogram of 2022 Baseball Salaries</title>
+
     <p>
         Numerous tools have been developed for creating histograms quickly and easily.
 For Excel users, these include the following:
@@ -205,29 +1301,114 @@ For Excel users, these include the following:
 </ol>
     </p>
 
+    <example>
+    <statement>
+    <title>Histogram of 2022 Baseball Salaries</title>
+
     <p>
-        Create a histogram for <em>Salary</em> using the histogram chart type on the Insert ribbon.
+        Create a histogram for <em>Salary</em> in the Excel file below using the histogram chart type on the Insert ribbon.
+    </p>
+
+    <p>
+         <url href="external/sheets/BaseballSalaries2022.xlsx" />
     </p>
 
     <p>
         How is the distribution of baseball salaries skewed?
     </p>
-    
+    </statement>
+    <answer>
+        <p>
+            We should get a histogram that looks like the one below.  This shows that the baseball salaries are heavily skewed to the right.
+        </p>
+        <p>
+                        <image source="sheets/HistogramOfSalaries.png" width="100%"></image>
+        </p>
+    </answer>
 </example>
 
 
 <definition xml:id="def-boxplot">
     <statement>
         <p>
-            
+            A <em>box plot</em> (or <em>box-and-whisker</em> plot) is an alternative type of chart for showing the distribution of a numeric variable.
         </p>
     </statement>
 </definition>
 
+<p>
+   Side-by-side box plots are very useful for comparing distributions.
+</p>
+
+<p>
+    Box plots and histograms are complementary ways of displaying the distribution of a numeric variable.
+</p>
+
+<p>
+    As with histograms, box plots are <q>big picture</q> charts.
+</p>
+
+<example>
+<title>Average Rents Boxplot</title>
+
+
+    <statement>
+        <p>
+            The Excel file below includes average rent prices in a number of places in Colorado in quarter 3 of 2015.  Create a box-and-whisker plot for the average rent prices and identify any outliers.
+        </p>
+        <p>
+            <url href="external/sheets/AverageRentsQ32015.xlsx" />
+        </p>
+    </statement>
+    <answer>
+        <p>
+            <image source="sheets/AverageRentsQ32015.png">
+            </image>
+        </p>
+        <p>
+            The only outlier is the value that is approximately <m>\$ 2008.62</m>, which is the average rent for Boulder/Broomfield.
+        </p>
+        <p>
+            Looking at the chart, we can see that:
+            <ul>
+                <li>
+                    <p>
+                        <m>Q_1\approx\$584.64</m>
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        <m>Q_2=\text{median}\approx\$852.07</m>
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        <m>Q_3\approx\$1,099.64</m>
+                    </p>
+                </li>
+            </ul>
+        </p>
+        <p>
+            The <q>bars</q>/<q>whiskers</q> go up/down to the biggest/smallest data values that are NOT outliers.
+        </p>
+        <p>
+            The mean is shown in the middle of the <q>box</q>.  (It might be hard to see the label.)  Here, the mean is approximately <m>\$915.84</m>.
+        </p>
+        <p>
+            Since the mean is bigger than the median, this is <em>right-skewed</em>.
+        </p>
+    </answer>
+</example>
 
 <example>
     <title>Box Plot of 2022 Baseball Salaries</title>
-    
+    <p>
+        Let's use the 2022 baseball salaries Excel file again:
+
+    </p>
+        <p>
+         <url href="external/sheets/BaseballSalaries2022.xlsx" />
+    </p>
     <p>
         To create a box plot of the 2018 baseball salaries in
 Excel, follow these steps:
@@ -253,6 +1434,33 @@ Excel, follow these steps:
     <p>
         Once you've created the chart, use this chart to decide how the distribution is skewed.
     </p>
+
+    <answer>
+        <p>
+            The chart should look like this:
+            <image source="sheets/BoxplotSalaries.png" width="100%"></image>
+
+        </p>
+        <p>
+            <ul>
+                <li>
+                    <p>
+                        The mean is much larger than the median, and so this distribution is right-skewed.  (This is the same conclusion we came to from the histogram of this variable.)
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        There are many outliers on the high side.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        There is virtually no whisker extending from the low side of the box.
+                    </p>
+                </li>
+            </ul>
+        </p>
+    </answer>
     
 </example>
 

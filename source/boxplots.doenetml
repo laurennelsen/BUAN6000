@@ -1,0 +1,24 @@
+<setup>
+  <sampleRandomNumbers name="a" type="gaussian" mean="70" variance="25"
+    numSamples="40" />
+  <sampleRandomNumbers name="b" type="gaussian" mean="75" variance="25"
+    numSamples="40" />
+</setup>
+
+<chart type="box">
+  <title>Two samples</title>
+  <shortDescription>Forty draws from each of two normal distributions</shortDescription>
+  <yLabel>score</yLabel>
+  <series name="control"><label>control</label>$a</series>
+  <series name="treated"><label>treated</label>$b</series>
+</chart>
+
+<p>Medians: $control.median and $treated.median. The treated sample's middle half ran from
+$treated.quartile1 to $treated.quartile3.</p>
+
+<callAction actionName="resample" target="$a">
+  <label>Draw the first again</label>
+</callAction>
+<callAction actionName="resample" target="$b">
+  <label>Draw the second again</label>
+</callAction>

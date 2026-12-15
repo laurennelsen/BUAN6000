@@ -1,0 +1,16 @@
+<setup>
+  <sampleRandomNumbers name="z" type="gaussian" mean="0" variance="1"
+    numSamples="200" />
+</setup>
+
+<chart name="h" type="histogram" bins="-4 -3 -2 -1 0 1 2 3 4">
+  <shortDescription>200 draws from a standard normal distribution</shortDescription>
+  <yLabel>count</yLabel>
+  $z
+</chart>
+
+<p>Counts: $h.binCounts</p>
+
+<callAction actionName="resample" target="$z">
+  <label>Draw again</label>
+</callAction>
