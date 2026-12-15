@@ -25,7 +25,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "",
   "title": "Chapter 2:  Describing the Distribution of a Variable",
-  "body": " Chapter 2: Describing the Distribution of a Variable   Our goal is to present data in a form that makes sense to people. Tools that are used to do this include:   Graphs: bar charts, pie charts, histograms, scatter charts, and time series graphs    Numerical summary measures: counts, percentages, averages, and measures of volatility    Tables of summary measures: totals, averages, and counts, grouped by categories       Importance of data Visualization   A picture is worth a thousand words    Research shows that the human brain can process visual images much faster than rows of numbers and text        Visual objects have more common (universal) meanings:     In airports, many signs have symbols instead of words       Data visualizations can be an effective way of conveying your ideas       There are four necessary steps in data analysis:     Recognize a problem that needs to be solved.    Gather data to help understand and then solve the problem.    Analyze the data using the tools you will learn. (The analysis can sometimes repeat steps.)    Act on this analysis by changing policies, undertaking initiatives, publishing reports, and so on.       Definitions    A population includes all of the entities of interest in a study (people, households, machines, etc.).  Examples:   All potential voters in a presidential election    All Netflix subscribers    All invoices submitted for Medicare reimbursement by nursing homes     A sample is a subset of the population, often randomly chosen, and preferably representative of the population as a whole.      A data set is usually a rectangular array of data, with variables in columns and observations in rows.  A variable (or field or attribute ) is a characteristic of members of a population, such as height, gender, or salary.  An observation (or case or record ) is a list of all variable values for a single member of a population.     Survey Data  The dataset linked below shows a few of the 30 responses from a questionnaire concerning certain environmental policies.     Variables include age, gender, state, number of children, salary, and opinion.     Include a row that lists variable names    Include a column that shows the index of the observation.           A variable is numeric (or quantitative ) if meaningful arithmetic can be performed on it.  Otherwise, the variable is categorial (or qualitative ).            Data Types   A variable is numeric if meaningful arithmetic can be performed on it. A variable is categorical if descriptive terms, i.e. categories, are used to describe data.  There is also a third data type, a date variable.   Excel stores dates as numbers, but dates are treated differently from typical numbers.     A categorical variable is ordinal if there is a natural ordering of its possible values. If there is no natural ordering, it is nominal .     Numeric or Categorical   Decide if the variable is numeric or categorical.     Age (in years)      numeric      categorical        Zip code      numeric      categorical        State      numeric      categorical        Salary      numeric      categorical        Ordinal or Nominal   The variables below are all categorical. Decide if each of these categorical variables is ordinal or nominal.     the types of vehicles driven by people in an organization      ordinal      nominal        the letter grade earned in a course      ordinal      nominal        marital status      ordinal      nominal        responses to a survey asking how satisfied customers were on a scale to not satisfied to very satisfied       ordinal      nominal         Categorical variables can be coded numerically. A dummy variable is a 0-1 coded variable for a specific category.   It is coded as 1 for all observations in that category, and 0 for all observations not in that category.     A binned (or discretized ) variable corresponds to a numerical variable that has been categorized into discrete categories. (These categories are usually called bins .)         A numeric variable is discrete if it results from a count, such as the number of children.     Continuous variables are based on measured observations and can take on any (possibly positive) real number. (Examples of continous variables are things like weight, height, and salary.)        Continuous variables   Which of the following are continuous values?      number of children someone has      salary      distance from work to home      number of vehicles owned      age      height       Discrete variables   Which of the following are discrete values?      number of iPads sold      number of light bulbs that burned for more than 1000 hours in a quality control program      weight      time      distance      number of hours a light bulb burned before going out      Datasets can also be categorized as cross-sectional or time series:        Cross-sectional data are data on a cross-section of a population at a distinct point in time.     Time series data are data collected over time. (See the example of quarterly revenues below.)     Quarter  Revenue    Q1-2025     Q2-2025     Q3-2025     Q3-2025             Summarizing Categorical Variables   There are only a few possibilites for describing a categorical variable, all based on counting:   Count the number of categories.    Give the categories names.    Count the number of observations in each category. (The resulting counts can be reported as raw coutns or as percentages of totals.)   Once you have the counts, you can display them graphically, usually in a column chart (or potentially something like a pie chart).          Supermarket Sales   The file Supermarket Transactions.xlsx contains over 14,000 transactions made by supermarket customers over a period of approximately two years.     We want to summarize categorical variables in a large dataset like this and create tables and charts like the ones shown in the image below.       Most of the variables in this dataset are categorical. Purchase Date is a date variable, and Children, Units Sold, and Revenue are all numerical. Transaction and Customer ID are only used to identify. All of the other variables are categorical.         Summarizing Numerical Variables  Throughout this discussion of numeric summary measures, we will focus on a Salary variable in the file below.     Using this dataset, we will discuss the following:   Measures of Central Tendency    Minimum, Maximum, Percentiles, and Quartiles    Measures of Variability    Empirical Rules for Interpreting Standard Deviation    Measures of Shape    Numerical Summary Measures in the Status Bar       The mean ( or ) is the most common measure of central tendency and is calculated by summing all the data points and dividing by the size of the data set.     The mean is the sum of the data items divided by the number of items: where represents the sum of all the data items and represents the numbef of items.     The mean of a sample is symbolized by .    The mean of an entire population is symbolized by .        Mean\/Average Salary   Find the mean (or average) salary in the dataset below.       =AVERAGE('Salaries 2022'!D2:D842)=\\$3,940,579      The median is the value in the data set for which half of the observations are higher and half are lower.     To find the median of a group of data items without using Excel,   Arrange the data items in order, from smallest to largest.    If the number of data items is odd, the median is the data item in the middle of the list.    If the number of data items is even, the median is the mean of the two middle data items.         The mode is the data value that occurs most often in a data set. If more than one data value has the highest frequency, then each of these data values is a mode. If there is no data value that occurs most often, then the data set has no mode.  (In many cases where a variable is essentially continuous, the mode might not be very interesting. However, sometimes it may reveal interesting information about our dataset.)     Baseball Salaries  The file Baseball Salaries.xlsx contains data on 841 Major League Baseball (MLB) players in the 2022 season.  [insert file]  There are four variables: the player’s team, name, position, and salary.   Objective: To learn how salaries are distributed across all 2022 MLB players.    Percentiles and Quartiles   If of the items in a distribution are less than a particular data item, we say that the data item is in the th percentile of the distribution.   Quartiles are commonly encountered percentiles. Quartiles divide data sets into four equal parts.    Quartiles Example powered by Desmos    The first, second, and third quartiles in a data set are the values for the th, th, and th percentiles, respectively. They are denoted by , , and .  Note: By definition, the second quartile (50th percentile) is equal to the median.       Measures of Variability      The range is the maximimum value minus the minimum value.    The interquartile range (IQR) is .   The IQR is the range of the middle of the data.    It is less sensitive to extreme values than the range.       The variance is approximately the average of the squared deviations from the mean.    The sample variance is denoted by , and the population variance by .             In Excel, use VAR.S to obtain the sample variance and VAR.P to obtain the population variance.    A funcamental problem with variance is that it is in squared units. (For example, if our variable is , then variance would be in .)       The square root of the variance is the standard deviation , which is the square root of the variance.   The sample standard deviation , denoted by , is the square root of the sample variance.    The population standard deviation , denoted by , is the square root of the population variance.    In Excel, use STDEV.S to find and use STDEV.P to find .             Skewness occurs when there is a lack of symmetry.   A variable can be skewed to the right (or positively skewed ) because of some really large values (e.g., really large baseball salaries)    Or it can be skewed to the left (or negatively skewed ) because of some really small values (e.g. temperature lows in Antarctica).    In Excel, a measure of skewness can be calculated with the SKEW function.        Left-skewed       Symmetric       Right-skewed        How are the mean and median related to each other in each of the following frequency distribution shapes?     symmetric    the mean and median are approximately equal      left-skewed    the median is greater than the mean; potential low outliers pull the mean left      right-skewed    the median is less than the mean; potential high outliers pull the mean right      Statisticians generally use the median instead of the mean when reporting income. Why do you think this is?     The Empirical Rule  The Empirical Rule says that if a distribution follows a bell-shaped, symmetric curve centered around the mean, then we should expect:   approximately of the data to fall within one standard deviation of the mean,    approximately of the data to fall within two standard deviations of the mean, and    approximately of the data to fall within three standard deviations of the mean.       The Empirical Rule (Made in GeoGebra by Kady Schneiter)  Link to GeoGebra:       Empirical Rule     Empirical Rule     Empirical Rule      Charts for Numeric Variables  There are many graphical ways to indicate the distribution of a numerical variable.   For cross-sectional variables:   Histograms     Box plots (also called box-and-whisker plots)        For time series variables:   Time series graphs               Histogram of 2022 Baseball Salaries  Numerous tools have been developed for creating histograms quickly and easily. For Excel users, these include the following:   Histogram chart in the Statistics Chart group    Histogram tool in the Analysis ToolPak     Create a histogram for Salary using the histogram chart type on the Insert ribbon.  How is the distribution of baseball salaries skewed?          Box Plot of 2022 Baseball Salaries  To create a box plot of the 2018 baseball salaries in Excel, follow these steps:   select the entire Salary column    click the histogram chart type on the Insert ribbon    select the Box and Whisker chart.     Once you've created the chart, use this chart to decide how the distribution is skewed.    "
+  "body": " Chapter 2: Describing the Distribution of a Variable   Our goal is to present data in a form that makes sense to people. Tools that are used to do this include:   Graphs: bar charts, pie charts, histograms, scatter charts, and time series graphs    Numerical summary measures: counts, percentages, averages, and measures of volatility    Tables of summary measures: totals, averages, and counts, grouped by categories       Importance of data Visualization   A picture is worth a thousand words    Research shows that the human brain can process visual images much faster than rows of numbers and text        Visual objects have more common (universal) meanings:     In airports, many signs have symbols instead of words       Data visualizations can be an effective way of conveying your ideas       There are four necessary steps in data analysis:     Recognize a problem that needs to be solved.    Gather data to help understand and then solve the problem.    Analyze the data using the tools you will learn. (The analysis can sometimes repeat steps.)    Act on this analysis by changing policies, undertaking initiatives, publishing reports, and so on.       Definitions    A population includes all of the entities of interest in a study (people, households, machines, etc.).  Examples:   All potential voters in a presidential election    All Netflix subscribers    All invoices submitted for Medicare reimbursement by nursing homes     A sample is a subset of the population, often randomly chosen, and preferably representative of the population as a whole.      A data set is usually a rectangular array of data, with variables in columns and observations in rows.  A variable (or field or attribute ) is a characteristic of members of a population, such as height, gender, or salary.  An observation (or case or record ) is a list of all variable values for a single member of a population.     Survey Data  The dataset linked below shows a few of the 30 responses from a questionnaire concerning certain environmental policies.     Variables include age, gender, state, number of children, salary, and opinion.     Include a row that lists variable names    Include a column that shows the index of the observation.           A variable is numeric (or quantitative ) if meaningful arithmetic can be performed on it.  Otherwise, the variable is categorial (or qualitative ).            Data Types   A variable is numeric if meaningful arithmetic can be performed on it. A variable is categorical if descriptive terms, i.e. categories, are used to describe data.  There is also a third data type, a date variable.   Excel stores dates as numbers, but dates are treated differently from typical numbers.     A categorical variable is ordinal if there is a natural ordering of its possible values. If there is no natural ordering, it is nominal .     Numeric or Categorical   Decide if the variable is numeric or categorical.     Age (in years)      numeric      categorical        Zip code      numeric      categorical        State      numeric      categorical        Salary      numeric      categorical        Ordinal or Nominal   The variables below are all categorical. Decide if each of these categorical variables is ordinal or nominal.     the types of vehicles driven by people in an organization      ordinal      nominal        the letter grade earned in a course      ordinal      nominal        marital status      ordinal      nominal        responses to a survey asking how satisfied customers were on a scale to not satisfied to very satisfied       ordinal      nominal         Categorical variables can be coded numerically. A dummy variable is a 0-1 coded variable for a specific category.   It is coded as 1 for all observations in that category, and 0 for all observations not in that category.     A binned (or discretized ) variable corresponds to a numerical variable that has been categorized into discrete categories. (These categories are usually called bins .)         A numeric variable is discrete if it results from a count, such as the number of children.     Continuous variables are based on measured observations and can take on any (possibly positive) real number. (Examples of continous variables are things like weight, height, and salary.)        Continuous variables   Which of the following are continuous values?      number of children someone has      salary      distance from work to home      number of vehicles owned      age      height       Discrete variables   Which of the following are discrete values?      number of iPads sold      number of light bulbs that burned for more than 1000 hours in a quality control program      weight      time      distance      number of hours a light bulb burned before going out      Datasets can also be categorized as cross-sectional or time series:        Cross-sectional data are data on a cross-section of a population at a distinct point in time.     Time series data are data collected over time. (See the example of quarterly revenues below.)     Quarter  Revenue    Q1-2025     Q2-2025     Q3-2025     Q3-2025             Summarizing Categorical Variables   There are only a few possibilites for describing a categorical variable, all based on counting:   Count the number of categories.    Give the categories names.    Count the number of observations in each category. (The resulting counts can be reported as raw coutns or as percentages of totals.)   Once you have the counts, you can display them graphically, usually in a column chart (or potentially something like a pie chart).          Supermarket Sales   The file Supermarket Transactions.xlsx contains over 14,000 transactions made by supermarket customers over a period of approximately two years.     We want to summarize categorical variables in a large dataset like this and create tables and charts like the ones shown in the image below.       Most of the variables in this dataset are categorical. Purchase Date is a date variable, and Children, Units Sold, and Revenue are all numerical. Transaction and Customer ID are only used to identify. All of the other variables are categorical.         Summarizing Numerical Variables  Throughout this discussion of numeric summary measures, we will focus on a Salary variable in the file below.     Using this dataset, we will discuss the following:   Measures of Central Tendency    Minimum, Maximum, Percentiles, and Quartiles    Measures of Variability    Empirical Rules for Interpreting Standard Deviation    Measures of Shape    Numerical Summary Measures in the Status Bar       The mean ( or ) is the most common measure of central tendency and is calculated by summing all the data points and dividing by the size of the data set.     The mean is the sum of the data items divided by the number of items: where represents the sum of all the data items and represents the numbef of items.     The mean of a sample is symbolized by .    The mean of an entire population is symbolized by .        Mean\/Average Salary   Find the mean (or average) salary in the dataset below.       =AVERAGE('Salaries 2022'!D2:D842)=\\$3,940,579      The median is the value in the data set for which half of the observations are higher and half are lower.     To find the median of a group of data items without using Excel,   Arrange the data items in order, from smallest to largest.    If the number of data items is odd, the median is the data item in the middle of the list.    If the number of data items is even, the median is the mean of the two middle data items.         The mode is the data value that occurs most often in a data set. If more than one data value has the highest frequency, then each of these data values is a mode. If there is no data value that occurs most often, then the data set has no mode.  (In many cases where a variable is essentially continuous, the mode might not be very interesting. However, sometimes it may reveal interesting information about our dataset.)     Baseball Salaries  The file Baseball Salaries.xlsx contains data on 841 Major League Baseball (MLB) players in the 2022 season.  [insert file]  There are four variables: the player’s team, name, position, and salary.   Objective: To learn how salaries are distributed across all 2022 MLB players.    Percentiles and Quartiles   If of the items in a distribution are less than a particular data item, we say that the data item is in the th percentile of the distribution.   Quartiles are commonly encountered percentiles. Quartiles divide data sets into four equal parts.    Quartiles Example powered by Desmos    The first, second, and third quartiles in a data set are the values for the th, th, and th percentiles, respectively. They are denoted by , , and .  Note: By definition, the second quartile (50th percentile) is equal to the median.       Measures of Variability      The range is the maximimum value minus the minimum value.    The interquartile range (IQR) is .   The IQR is the range of the middle of the data.    It is less sensitive to extreme values than the range.       The variance is approximately the average of the squared deviations from the mean.    The sample variance is denoted by , and the population variance by .             In Excel, use VAR.S to obtain the sample variance and VAR.P to obtain the population variance.    A funcamental problem with variance is that it is in squared units. (For example, if our variable is , then variance would be in .)       The square root of the variance is the standard deviation , which is the square root of the variance.   The sample standard deviation , denoted by , is the square root of the sample variance.    The population standard deviation , denoted by , is the square root of the population variance.    In Excel, use STDEV.S to find and use STDEV.P to find .             Skewness occurs when there is a lack of symmetry.   A variable can be skewed to the right (or positively skewed ) because of some really large values (e.g., really large baseball salaries)    Or it can be skewed to the left (or negatively skewed ) because of some really small values (e.g. temperature lows in Antarctica).    In Excel, a measure of skewness can be calculated with the SKEW function.        Left-skewed       Symmetric       Right-skewed        How are the mean and median related to each other in each of the following frequency distribution shapes?     symmetric    the mean and median are approximately equal      left-skewed    the median is greater than the mean; potential low outliers pull the mean left      right-skewed    the median is less than the mean; potential high outliers pull the mean right      Statisticians generally use the median instead of the mean when reporting income. Why do you think this is?     The Empirical Rule  The Empirical Rule says that if a distribution follows a bell-shaped, symmetric curve centered around the mean, then we should expect:   approximately of the data to fall within one standard deviation of the mean,    approximately of the data to fall within two standard deviations of the mean, and    approximately of the data to fall within three standard deviations of the mean.       The Empirical Rule (Made in GeoGebra by Kady Schneiter)  Link to GeoGebra:       Empirical Rule     Empirical Rule     Empirical Rule      Charts for Numeric Variables  There are many graphical ways to indicate the distribution of a numerical variable.   For cross-sectional variables:   Histograms     Box plots (also called box-and-whisker plots)        For time series variables:   Time series graphs           A histogram is a chart for showing the distribution of a numerical variable.   It is based on binning the variable that is, dividing it up into discrete categories.    It is a column chart of the counts in the various categories.    A histogram is great for showing the shape of a distribution whether the distribution is symetric or skewed in one direction.       Numerous tools have been developed for creating histograms quickly and easily. For Excel users, these include the following:   Histogram chart in the Statistics Chart group    Histogram tool in the Analysis ToolPak       Histogram of 2022 Baseball Salaries  Create a histogram for Salary in the Excel file below using the histogram chart type on the Insert ribbon.     How is the distribution of baseball salaries skewed?    We should get a histogram that looks like the one below. This shows that the baseball salaries are heavily skewed to the right.         A box plot (or box-and-whisker plot) is an alternative type of chart for showing the distribution of a numeric variable.    Side-by-side box plots are very useful for comparing distributions.  Box plots and histograms are complementary ways of displaying the distribution of a numeric variable.  As with histograms, box plots are big picture charts.   Average Rents Boxplot   The Excel file below includes average rent prices in a number of places in Colorado in quarter 3 of 2015. Create a box-and-whisker plot for the average rent prices and identify any outliers.           The only outlier is the value that is approximately , which is the average rent for Boulder\/Broomfield.  Looking at the chart, we can see that:                   The bars \/ whiskers go up\/down to the biggest\/smallest data values that are NOT outliers.  The mean is shown in the middle of the box . (It might be hard to see the label.) Here, the mean is approximately .  Since the mean is bigger than the median, this is right-skewed .     Box Plot of 2022 Baseball Salaries  Let's use the 2022 baseball salaries Excel file again:     To create a box plot of the 2018 baseball salaries in Excel, follow these steps:   select the entire Salary column    click the histogram chart type on the Insert ribbon    select the Box and Whisker chart.     Once you've created the chart, use this chart to decide how the distribution is skewed.   The chart should look like this:      The mean is much larger than the median, and so this distribution is right-skewed. (This is the same conclusion we came to from the histogram of this variable.)    There are many outliers on the high side.    There is virtually no whisker extending from the low side of the box.        "
 },
 {
   "id": "def-population-samples",
@@ -298,22 +298,22 @@ var ptx_lunr_docs = [
   "body": " Empirical Rule   "
 },
 {
-  "id": "def-charts-numeric",
+  "id": "def-histogram",
   "level": "2",
-  "url": "sec-chapter2.html#def-charts-numeric",
+  "url": "sec-chapter2.html#def-histogram",
   "type": "Definition",
   "number": "32",
   "title": "",
-  "body": "     "
+  "body": "  A histogram is a chart for showing the distribution of a numerical variable.   It is based on binning the variable that is, dividing it up into discrete categories.    It is a column chart of the counts in the various categories.    A histogram is great for showing the shape of a distribution whether the distribution is symetric or skewed in one direction.      "
 },
 {
-  "id": "subsec-charts-numeric-4",
+  "id": "subsec-charts-numeric-5",
   "level": "2",
-  "url": "sec-chapter2.html#subsec-charts-numeric-4",
+  "url": "sec-chapter2.html#subsec-charts-numeric-5",
   "type": "Example",
   "number": "33",
-  "title": "Histogram of 2022 Baseball Salaries.",
-  "body": " Histogram of 2022 Baseball Salaries  Numerous tools have been developed for creating histograms quickly and easily. For Excel users, these include the following:   Histogram chart in the Statistics Chart group    Histogram tool in the Analysis ToolPak     Create a histogram for Salary using the histogram chart type on the Insert ribbon.  How is the distribution of baseball salaries skewed?  "
+  "title": "",
+  "body": "  Histogram of 2022 Baseball Salaries  Create a histogram for Salary in the Excel file below using the histogram chart type on the Insert ribbon.     How is the distribution of baseball salaries skewed?    We should get a histogram that looks like the one below. This shows that the baseball salaries are heavily skewed to the right.      "
 },
 {
   "id": "def-boxplot",
@@ -322,16 +322,25 @@ var ptx_lunr_docs = [
   "type": "Definition",
   "number": "34",
   "title": "",
-  "body": "     "
+  "body": "  A box plot (or box-and-whisker plot) is an alternative type of chart for showing the distribution of a numeric variable.   "
 },
 {
-  "id": "subsec-charts-numeric-6",
+  "id": "subsec-charts-numeric-10",
   "level": "2",
-  "url": "sec-chapter2.html#subsec-charts-numeric-6",
+  "url": "sec-chapter2.html#subsec-charts-numeric-10",
   "type": "Example",
   "number": "35",
+  "title": "Average Rents Boxplot.",
+  "body": " Average Rents Boxplot   The Excel file below includes average rent prices in a number of places in Colorado in quarter 3 of 2015. Create a box-and-whisker plot for the average rent prices and identify any outliers.           The only outlier is the value that is approximately , which is the average rent for Boulder\/Broomfield.  Looking at the chart, we can see that:                   The bars \/ whiskers go up\/down to the biggest\/smallest data values that are NOT outliers.  The mean is shown in the middle of the box . (It might be hard to see the label.) Here, the mean is approximately .  Since the mean is bigger than the median, this is right-skewed .   "
+},
+{
+  "id": "subsec-charts-numeric-11",
+  "level": "2",
+  "url": "sec-chapter2.html#subsec-charts-numeric-11",
+  "type": "Example",
+  "number": "36",
   "title": "Box Plot of 2022 Baseball Salaries.",
-  "body": " Box Plot of 2022 Baseball Salaries  To create a box plot of the 2018 baseball salaries in Excel, follow these steps:   select the entire Salary column    click the histogram chart type on the Insert ribbon    select the Box and Whisker chart.     Once you've created the chart, use this chart to decide how the distribution is skewed.  "
+  "body": " Box Plot of 2022 Baseball Salaries  Let's use the 2022 baseball salaries Excel file again:     To create a box plot of the 2018 baseball salaries in Excel, follow these steps:   select the entire Salary column    click the histogram chart type on the Insert ribbon    select the Box and Whisker chart.     Once you've created the chart, use this chart to decide how the distribution is skewed.   The chart should look like this:      The mean is much larger than the median, and so this distribution is right-skewed. (This is the same conclusion we came to from the histogram of this variable.)    There are many outliers on the high side.    There is virtually no whisker extending from the low side of the box.      "
 },
 {
   "id": "sec-chapter3",
@@ -347,7 +356,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-chapter3.html#def-crosstabs",
   "type": "Definition",
-  "number": "36",
+  "number": "37",
   "title": "",
   "body": "  definition of crosstabs\/contingency table....   "
 },
@@ -356,7 +365,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-chapter3.html#subsec-relationships-categorical-3",
   "type": "Example",
-  "number": "37",
+  "number": "38",
   "title": "Relationship between [insert and insert].",
   "body": " Relationship between [insert and insert]  Insert an Excel example creating a contingency table.  "
 },
@@ -365,7 +374,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-chapter3.html#subsec-relationships-categorical-numerical-3",
   "type": "Example",
-  "number": "38",
+  "number": "39",
   "title": "Baseball Salaries.",
   "body": " Baseball Salaries  The file Baseball Salaries 2022 Extra.xlsx contains several extra categorical variables in addition to the salary data examined in the previous chapter.   Position (Pitcher, Catcher, 1st-3rd Baseman, Des. Hitter, Shortstop or Outfielder)    Pitcher    League (American or National)    Division (National West, American East, etc.)    Yankees (if the team is the New York Yankees)    Playoff 2021 Team (if the team made it to the 2021 playoffs)    World Series 2021 Team (if the team made it to the 2021 World Series)      Objective: To break down baseball salaries by various categorical variables.  "
 },
@@ -374,7 +383,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-chapter3.html#def-scatterplot",
   "type": "Definition",
-  "number": "39",
+  "number": "40",
   "title": "",
   "body": "     "
 },
@@ -383,7 +392,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-chapter3.html#subsec-relationships-numeric-3",
   "type": "Example",
-  "number": "40",
+  "number": "41",
   "title": "Golf Statistics on the PGA tour.",
   "body": " Golf Statistics on the PGA tour  We imported 2003–2017 yearly statistics on the top 200 Professional Golf Association (PGA) Tour golf players into the file Golf Stats.xlsx.  The file includes yearly observations including age, earnings, events played, rounds played, 36-hole cuts made, top 10s, wins, statistics about efficiency in the various parts of the game (driving, putting, greens in regulation (GIR), and sand saves), as well as about hole scores (eagles, birdies, pars, and bogies.)   Objective: To use scatterplots in search of relationships in the golf data.  We want to explore possible relationships in the data by answering these questions:   Do younger players play more events?    Are earnings related to age?    Which is most strongly related to earnings: driving, putting, or greens in regulation?    Do the answers to these questions remain the same from year to year?     "
 },
@@ -392,7 +401,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-chapter3.html#def-trend-lines",
   "type": "Definition",
-  "number": "41",
+  "number": "42",
   "title": "",
   "body": "     "
 },
@@ -401,7 +410,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-chapter3.html#subsec-relationships-numeric-5",
   "type": "Example",
-  "number": "42",
+  "number": "43",
   "title": "",
   "body": "....insert example of adding trend line to scatterplot..... "
 },
@@ -410,7 +419,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-chapter3.html#def-correlation-covariance",
   "type": "Definition",
-  "number": "43",
+  "number": "44",
   "title": "",
   "body": "     "
 },
@@ -419,7 +428,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-chapter3.html#subsec-relationships-numeric-7",
   "type": "Example",
-  "number": "44",
+  "number": "45",
   "title": "Golf Statistics (Continued).",
   "body": " Golf Statistics (Continued)  In the previous subsection, you saw how relationships between several of the golf variables can be detected with scatterplots.  Build a correlation table of each pair of golf variables using Excel's functions CORREL and INDIRECT. Follow these steps:   Select all columns of variables to be correlated, including their variable names in the top row, and create range names with the Create from Selection button on the Formulas ribbon.    Copy variable names to the top row and left column of your correlation table.    Create a copyable formula involving the CORREL and INDIRECT functions to calculate all correlations in the table.     "
 },
@@ -437,7 +446,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-week1-additional-examples.html#sec-week1-additional-examples-2",
   "type": "Example",
-  "number": "45",
+  "number": "46",
   "title": "Gasoline Prices.",
   "body": " Gasoline Prices  The file P02_50.xlsx contains the average price of gasoline in each of the 50 states for each of several years. (Note: You will need to manipulate the data to some extent before performing the analyses requested below.)  [insert Excel file]    Compare the distributions of gasoline price data (one for each year) across states. Specifically, did the mean and standard deviation of these distributions change over time? If so, how do you explain the trends?      In which regions of the country did gasoline prices change the most?      In which regions of the country did gasoline prices remain relatively stable?    "
 },
@@ -446,7 +455,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-week1-additional-examples.html#sec-week1-additional-examples-3",
   "type": "Example",
-  "number": "46",
+  "number": "47",
   "title": "Alcohol Sales.",
   "body": " Alcohol Sales  The file P03_14.xlsx contains monthly sales (in millions of dollars) of beer, wine, and liquor. The data have not been seasonally adjusted, so there might be seasonal patterns that can be discovered.  [insert Excel file]    reate a new Month Name variable with values Jan, Feb, and so on. (Use Excel’s MONTH function and then a lookup table.)      Create side-by-side box plots of Total Sales broken down by Month Name. Is there any evidence of differences across months for either the level of sales or the variability of sales?    "
 },
@@ -464,7 +473,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-chapter6.html#subsec-probability-2",
   "type": "Example",
-  "number": "47",
+  "number": "48",
   "title": "Market Return.",
   "body": " Market Return  An investor believes there are five possible outcomes for the national economy in the coming year.     Economic outcome  Probability  Market return    Rapid Expansion  0.12     Moderate Expansion  0.40     No Growth  0.25     Moderate Contraction  0.15     Serious Contraction  0.08      For each outcome, the investor has estimated the market return and assessed the related probability.  Compute the mean, variance, and standard deviation of the probability distribution of the market return for the coming year.  (We'll compute the summary measures using the function SUMPRODUCT in Excel.)  [insert Excel file]  "
 },
@@ -473,7 +482,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-chapter6.html#subsec-normal-dist-2",
   "type": "Example",
-  "number": "48",
+  "number": "49",
   "title": "Standardizing Returns from Mutual Funds.",
   "body": " Standardizing Returns from Mutual Funds  The annual returns for 30 mutual funds are included in the file Standardizing.xlsx. [insert Excel file]  Calculate the mean and standard deviation of each annual return and then use the standardizing formula to calculate the corresponding Z-value.  Objective: To use Excel® to standardize annual returns of various mutual funds.  "
 },
@@ -482,7 +491,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-chapter6.html#subsec-normal-dist-3",
   "type": "Example",
-  "number": "49",
+  "number": "50",
   "title": "Using NORM.DIST to Compute Normal Probabilities.",
   "body": " Using NORM.DIST to Compute Normal Probabilities  The distribution for customer demand (units per month) is normal with mean ( ) = 750 and standard deviation ( ) = 100    Find the probability that demand will be at most 900 units\/month.           Find the probability that demand will exceed 700 units\/month.           Find the probability that demand will be between 700 and 900 units\/month.           What level of demand would be exceeded at most of the time?    This question is asking us to find the such that the probability . (That is, we want to find the point that has an area of 0.9 to the left.)       "
 },
@@ -491,7 +500,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-chapter6.html#subsec-binomial-2",
   "type": "Example",
-  "number": "50",
+  "number": "51",
   "title": "Computing Binomial Probabilities.",
   "body": " Computing Binomial Probabilities   Suppose 10 individuals receive a telemarking promotion. Each individual has a 0.2 probability of making a purchase. Find the probability that exactly 3 of the 10 individuals make a purchase.    Let .      "
 },
@@ -500,7 +509,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-chapter6.html#subsec-binomial-3",
   "type": "Example",
-  "number": "51",
+  "number": "52",
   "title": "Daily Sales at a Supermarket.",
   "body": " Daily Sales at a Supermarket  Historical data indicate that the amount spent per customer at a supermarket is normally distributed with mean and standard deviation is . If 500 customers shop daily, calculate and for the number of customers who spend at least . Then calculate the probability that at least of all customers spend at least .  [insert Excel file]  "
 },
@@ -509,7 +518,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-chapter6.html#subsec-poisson-exponential-2",
   "type": "Example",
-  "number": "52",
+  "number": "53",
   "title": "Managin TV Inventory.",
   "body": " Managin TV Inventory  A department store needs to decide on an inventory policy for stocking TVs.  Monthly demand varies randomly, with a historical average of 17 TVs sold per month.   Objective: To model the probability distribution of monthly demand for plasma screen TVs with a Poisson distribution.  Let be the demand in a given month, with the historical average demand per month being .  [insert Excel file]  "
 },
@@ -527,7 +536,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-week2-additional-examples.html#sec-week2-additional-examples-2",
   "type": "Example",
-  "number": "53",
+  "number": "54",
   "title": "Personnel Testing.",
   "body": " Personnel Testing  Applicants at a certain company take an assessment as part of the application process. The scores of job applicants are normally distributed with and .  The personnel manager wants to change the existing hiring policy that automatically accepts scores greater than 600 and automatically rejects scores less than 425.  The manager wants to replace the old policy with a new hiring policy that automatically accepts the highest and automatically rejects the lowest of applicants.  Determine test scores that would be used to accept or reject job applicants under this proposed new policy.  "
 },
@@ -536,7 +545,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-week2-additional-examples.html#sec-week2-additional-examples-3",
   "type": "Example",
-  "number": "54",
+  "number": "55",
   "title": "Quality Control at PaperStock.",
   "body": " Quality Control at PaperStock  The fiber content of a typical 1000-square-foot roll produced at the PaperStock Company manufacturing facility varies according to a distribution.  At this facility, a given roll of paper must be rejected if its actual fiber content is less than 19.8 pounds or greater than 20.3 pounds.  The variability in fiber content is 0.10 pounds when the process is good but increases to 0.15 pounds when the machine goes bad .   Objective: To determine the machine settings that produce paper of acceptable quality at PaperStock Company.  Calculate the probability that a given roll is rejected for a setting of when the machine is good and when it is bad .  "
 },
@@ -545,7 +554,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-week2-additional-examples.html#sec-week2-additional-examples-4",
   "type": "Example",
-  "number": "55",
+  "number": "56",
   "title": "Overbooking by Airlines.",
   "body": " Overbooking by Airlines  We want to assess the benefits and drawbacks of airline overbooking.  For a flight with 200 seats, calculate the probability that:   more than 205 passengers show up    more than 200 passengers show up    at least 195 seats are filled    at least 190 seats are filled   Assume that the no-show rate is . (That is, assume that each ticketed passenger shows up with probability 0.90.)  Use the BINOM.DIST function and a data table to determine the probabilities.  "
 },
@@ -563,7 +572,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-chapter8.html#def-sampling",
   "type": "Definition",
-  "number": "56",
+  "number": "57",
   "title": "",
   "body": "  ...simple random sampling and stratified random sampling....   "
 },
@@ -572,7 +581,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-chapter8.html#thm-central-limit",
   "type": "Theorem",
-  "number": "57",
+  "number": "58",
   "title": "The Central Limit Theorem.",
   "body": " The Central Limit Theorem   For any population distribution with mean and standard deviation , the sampling distribution of the sample mean is approximately normal (for ) with mean and standard deviation , and the approximation improves as increases.   "
 },
@@ -581,7 +590,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-chapter8.html#def-types-error",
   "type": "Definition",
-  "number": "58",
+  "number": "59",
   "title": "Type I and Type II Errors.",
   "body": " Type I and Type II Errors   We might incorrectly reject the null hypothesis when it is true, or we might incorrectly fail to reject the null hypothesis when it is false. These are called Type I and Type II errors.     A Type I error occurs when you incorrectly reject a null hypothesis that is true.    A Type II error occurs when you incorrectly fail to reject a null hypothesis that is false.     ....insert video or image......   "
 },
@@ -590,7 +599,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-chapter8.html#subsec-statistical-inference-9",
   "type": "Example",
-  "number": "59",
+  "number": "60",
   "title": "Errors in Hypothesis Testing.",
   "body": " Errors in Hypothesis Testing  ....insert an example to decide if it's a type I or type II error....  "
 },
@@ -608,7 +617,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-week6-additional-examples.html#subsec-inference-mean-3",
   "type": "Example",
-  "number": "60",
+  "number": "61",
   "title": "Testing a new drug.",
   "body": " Testing a new drug  The times to recover for 50 randomly selected patients using drug B are listed in column B of the file Drug Comparison.xlsx.   Objective: To test whether patients recover, on average, more quickly when using drug B than when using the existing drug A.  ....insert Excel file....  "
 },
@@ -617,7 +626,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-week6-additional-examples.html#subsec-inference-two-means-3",
   "type": "Example",
-  "number": "61",
+  "number": "62",
   "title": "Productivity and Exercise.",
   "body": " Productivity and Exercise  Informatrix Software Company installed exercise equipment on site a year ago and wants to know if it has had an effect on productivity.  The company gathered data on a sample of 80 randomly chosen employees: 23 used the exercise facility regularly, 6 exercised regularly elsewhere, and 51 admitted to being nonexercisers.  Test to see if the mean productivity rating for the exerciser population ( ) is greater than the mean productivity rating for the nonexerciser population ( ).  "
 },
@@ -626,7 +635,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-week6-additional-examples.html#subsec-inference-two-means-4",
   "type": "Example",
-  "number": "62",
+  "number": "63",
   "title": "Sales Presentation Reactions.",
   "body": " Sales Presentation Reactions  ....change this to not have husbands and wives....  A sample of 10 husbands' and wives' sales presentation ratings are included in the file Sales Presentation Ratings.xlsx.  Objective: To use a paired-sample procedure to test whether there is any difference between husbands' and wives' mean presentation ratings.  "
 },
@@ -635,7 +644,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-week6-additional-examples.html#subsec-inference-proportions-6",
   "type": "Note",
-  "number": "63",
+  "number": "64",
   "title": "",
   "body": " We don't want to confuse the unknown proportion with the -value of the test. They are logically difference concepts, and just happen to both share the letter .  "
 },
@@ -644,7 +653,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-week6-additional-examples.html#subsec-inference-proportions-7",
   "type": "Example",
-  "number": "64",
+  "number": "65",
   "title": "Customer Complaints.",
   "body": " Customer Complaints  The manager of a customer service department estimates that of written complaints have not obtained a satisfactory response within 30 days of the time the letters were first received.  To meet the goal of halving this value to or less, the manager introduces a new process where the complaining customers receive a prompt and courteous form letter that responds to their problem.  With this new process in place, the manager observes a sample proportion of unsatisfied customers of    Objective: To use a test for a proportion to see if the new process of responding to complaint letters results in an acceptably low proportion of unsatisfied customers.  We want to test the hypotheses below, where is the proportion of all complaints that are still unsatisfied after 30 days.   "
 },
@@ -653,7 +662,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-week6-additional-examples.html#subsec-inference-difference-proportions-3",
   "type": "Example",
-  "number": "65",
+  "number": "66",
   "title": "Employee Empowerment.",
   "body": " Employee Empowerment  ArmCo management at the Midwest plant decided to initiate a number of policies to respond to suggestions from employees who felt ignored by upper management.  To check the policies' effectiveness, they randomly selected 100 employees from their Midwest plant and 300 employees from other plants and asked them to fill out a questionnaire six months after implementing the new policies at the Midwest plant.  The Yes\/No survey contained two questions:   Management at Midwest plant is responsive to employee suggestions for improvements.    Management at Midwest plant is more responsive to suggestions than it used to be.      Objective: To use a test for the difference between proportions to see whether employees appreciate the new suggestions program.  "
 },
@@ -671,7 +680,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-chapter9.html#def-cross-sec-time-series",
   "type": "Definition",
-  "number": "66",
+  "number": "67",
   "title": "",
   "body": "  We're going to deal with\/analyze two types of data:    Cross-sectional data are usually data gathered from approximately the same period of time from a population     Time series data involve one or more variables that are observed at several, usually equally-spaced, points in time.   Time series variables are usually related to their own past values a property called autocorrelation  which adds complications to the analysis.         "
 },
@@ -680,7 +689,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-chapter9.html#def-single-multiple-regression",
   "type": "Definition",
-  "number": "67",
+  "number": "68",
   "title": "",
   "body": "     "
 },
@@ -689,7 +698,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-chapter9.html#subsec-scatterplots-graphing-relationships-5",
   "type": "Example",
-  "number": "68",
+  "number": "69",
   "title": "Sales versus Promotions at Pharmex.",
   "body": " Sales versus Promotions at Pharmex  Pharmex has collected data from 50 randomly selected metropolitan regions to see how effective its advertising and other promotional activities are.  [insert Excel file]  There are two variables: Pharmex’s promotional expenditures as a percentage of those of the leading competitor (“Promote”) and Pharmex’s sales as a percentage of those of the leading competitor (“Sales”).  Use a scatterplot to examine the relationship between promotional expenditures and sales at Pharmex.  "
 },
@@ -698,7 +707,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-chapter9.html#subsec-scatterplots-graphing-relationships-6",
   "type": "Example",
-  "number": "69",
+  "number": "70",
   "title": "Explaining Overhead Costs at Bendrix.",
   "body": " Explaining Overhead Costs at Bendrix  A company manufactures various types of parts for automobiles. The manager of the company wants to get a better understanding of overhead costs.  The data file below contains observations of overhead costs, machine hours, and the number of production runs at the company.  [insert Excel file]  We want to use scatterplots to examine the relationships among overhead, machine hours, and production runs at Bendrix.  (Each observation\/row corresponds to a single month.)  "
 },
@@ -707,7 +716,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-chapter9.html#subsec-simple-regression-6",
   "type": "Example",
-  "number": "70",
+  "number": "71",
   "title": "Sales vs. Promotions (continued).",
   "body": " Sales vs. Promotions (continued)  Find the least squares line for sales as a function of promotional expenses at Pharmex using both of the following approaches:   Superimpose a trend line on a scatterplot and display the equation of the line on the chart.    Use Excel's built-in INTERCEPT and SLOPE functions.     [insert Excel file]  "
 },
@@ -716,7 +725,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-chapter9.html#subsec-simple-regression-7",
   "type": "Note",
-  "number": "71",
+  "number": "72",
   "title": "",
   "body": " The methods in the example above apply only  "
 },
@@ -725,7 +734,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-chapter9.html#subsec-simple-regression-8",
   "type": "Example",
-  "number": "72",
+  "number": "73",
   "title": "Sales vs. Promotions (continued) using LINEST function.",
   "body": " Sales vs. Promotions (continued) using LINEST function  We can also use Excel's LINEST function to find the regression model. (It is a strange function, and we generally don't recommend it, but it is available for simple or multiple regression.)  [insert Excel file]  "
 },
@@ -734,7 +743,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-chapter9.html#subsec-multiple-regression-3",
   "type": "Example",
-  "number": "73",
+  "number": "74",
   "title": "Multiple Regression of Overhead Data.",
   "body": " Multiple Regression of Overhead Data  Use the dataset below to estimate and interpret the equation for Overhead when both explanatory variables, Machine Hours and Production Runs, are included in the regression equation. (Use the Regression tool in Excel's built-in Analysis ToolPak add-in.)  ...insert data....  "
 },
@@ -743,7 +752,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-chapter9.html#def-adjusted-r2",
   "type": "Definition",
-  "number": "74",
+  "number": "75",
   "title": "",
   "body": "  The adjusted is an alternative measure that adjusts for the number of explanatory variables in the equation.  It is used primarily to monitor whether extra explanatory variables really belong in the equation.   where k is the number of independent variables in the model.   "
 },
