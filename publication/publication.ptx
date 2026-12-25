@@ -54,10 +54,10 @@
     <!-- The next elements say how the levels deep to break up the    -->
     <!-- numbering of the respective elements. Can't be more than the -->
     <!-- @level on divisions above.                                   -->
-    <blocks level="1" />
-    <projects level="1" />
-    <equations level="1" />
-    <footnotes level="1" />
+    <blocks part-structure="decorative" level="0" />
+    <projects level="0" />
+    <equations level="0" />
+    <footnotes level="0" />
   </numbering>
 
   <!-- LaTeX specific options: set @print="yes" to get pdf set up   -->
@@ -76,7 +76,7 @@
     <worksheets formatted="yes" />
   </latex>
 
-  <html>
+  <html embed-button="yes">
     <!--<analytics google-gst="G-PPQ70P783P"/>-->
 
 

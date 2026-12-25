@@ -151,7 +151,7 @@
             The dataset linked below shows a few of the 30 responses from a questionnaire concerning certain environmental policies.
         </p>
 <p>
-     <url href="external/sheets/QuestionairreData.xlsx" />
+     <url href="external/sheets/QuestionnaireData.xlsx" />
 </p>
 
         <p>
@@ -185,14 +185,12 @@
                             A variable is <em>numeric</em> (or <em>quantitative</em>) if meaningful arithmetic can be
 performed on it.
                         </p>
-                        <p>
-                            Otherwise, the variable is <em>categorial</em> (or <em>qualitative</em>).
-                        </p>
+                        
                     </li>
 
                     <li>
                         <p>
-                            
+                            Otherwise, the variable is <em>categorial</em> (or <em>qualitative</em>).
                         </p>
                     </li>
                 </ul>
@@ -824,7 +822,7 @@ Find the mean (or average) salary in the dataset below.
     </statement>
     <answer>
         <p>
-            =AVERAGE('Salaries 2022'!D2:D842)=\$3,940,579
+            <m>=AVERAGE('Salaries 2022'!D2:D842)=\$3,940,579</m>
         </p>
     </answer>
   </example>
@@ -878,14 +876,14 @@ Find the mean (or average) salary in the dataset below.
 
 <example>
     <title>Baseball Salaries</title>
-    
+    <introduction>
     <p>
         The file Baseball Salaries.xlsx contains data on 841 Major League Baseball (MLB)
 players in the 2022 season.
     </p>
 
     <p>
-        [insert file]
+         <url href="external/sheets/BaseballSalaries2022.xlsx" />
     </p>
 
     <p>
@@ -895,6 +893,13 @@ players in the 2022 season.
     <p>
         <em>Objective:</em> To learn how salaries are distributed across all 2022 MLB players.
     </p>
+    </introduction>
+
+    <answer>
+        <p>
+            [insert solutions...]
+        </p>
+    </answer>
     
 </example>
 
@@ -970,12 +975,12 @@ players in the 2022 season.
                         <ul>
                             <li>
                                 <p>
-                                    <m>s^2=\sum_{i=1}{n} \frac{(x_i-\bar{x})^2}{n-1}</m>
+                                    <m>s^2=\sum_{i=1}^n \frac{(x_i-\bar{x})^2}{n-1}</m>
                                 </p>
                             </li>
                             <li>
                                 <p>
-                                    <m>\sigma^2=\sum_{i=1}{n} \frac{(x_i-\mu)^2}{n}</m>
+                                    <m>\sigma^2=\sum_{i=1}^n \frac{(x_i-\mu)^2}{n}</m>
                                 </p>
                             </li>
                             <li>
