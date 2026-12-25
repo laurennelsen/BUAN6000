@@ -84,7 +84,13 @@ eBookConfig.enable_chatcodes =  false;
 <div id="ptx-search-empty" class="ptx-search-empty"><span>No results.</span></div>
 <ol id="ptx-search-results" class="ptx-search-results"></ol></dialog>
 </div>
-<span class="nav-other-controls"><button id="ptx-read-aloud-button" class="ptx-read-aloud-button button" title="Read aloud" aria-expanded="false"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf1bc;</span><span class="name">Read aloud</span></button><div id="ptx-read-aloud-player" class="ptx-read-aloud-player" hidden="hidden" role="group" aria-label="Read aloud">
+<span class="nav-other-controls"><button id="ptx-embed-button" class="ptx-embed-button button" title="Embed this page"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe86f;</span><span class="name">Embed</span></button><dialog class="ptx-dialog ptx-embed-popup" id="ptx-embed-popup"><div class="ptx-embed-popup-controls">
+<p>Copy the code below to embed this page in your own website or LMS page.</p>
+<button class="ptx-embed-close-button button" id="ptx-embed-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-embed-code-container">
+<textarea class="ptx-embed-code-textbox" id="ptx-embed-code-textbox" readonly aria-label="Embed"><iframe src="https://example.com/embed" width="100%" height="1000"></iframe></textarea><button autofocus="autofocus" class="ptx-embed-copy-button button" id="ptx-embed-copy-button" title="Copy"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe14d;</span><span class="name">Copy</span></button>
+</div></dialog><button id="ptx-read-aloud-button" class="ptx-read-aloud-button button" title="Read aloud" aria-expanded="false"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf1bc;</span><span class="name">Read aloud</span></button><div id="ptx-read-aloud-player" class="ptx-read-aloud-player" hidden="hidden" role="group" aria-label="Read aloud">
 <button id="ptx-read-aloud-prev" class="button" title="Previous sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe045;</span></button><button id="ptx-read-aloud-toggle" class="ptx-read-aloud-toggle button" title="Play"><span class="ptx-read-aloud-icon-play"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></span><span class="ptx-read-aloud-icon-pause"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe034;</span></span></button><button id="ptx-read-aloud-next" class="button" title="Next sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe044;</span></button><a id="ptx-read-aloud-continue" class="ptx-read-aloud-continue button" hidden="hidden">Continue<span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></a><button id="ptx-read-aloud-settings-button" class="ptx-read-aloud-settings-button button" title="Reading settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe429;</span></button>
 </div>
 <dialog class="ptx-dialog ptx-read-aloud-settings-popup" id="ptx-read-aloud-settings-popup"><div class="ptx-readability-options-popup-controls">
@@ -391,7 +397,7 @@ eBookConfig.enable_chatcodes =  false;
 <div class="para" id="subsec-definitions-4-2">The dataset linked below shows a few of the 30 responses from a questionnaire concerning certain environmental policies.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-definitions-4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para" id="subsec-definitions-4-3">
-<a class="external" href="external/sheets/QuestionairreData.xlsx" target="_blank"><code class="code-inline tex2jax_ignore">external/sheets/QuestionairreData.xlsx</code></a><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-definitions-4-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<a class="external" href="external/sheets/QuestionnaireData.xlsx" target="_blank"><code class="code-inline tex2jax_ignore">external/sheets/QuestionnaireData.xlsx</code></a><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-definitions-4-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para" id="subsec-definitions-4-4">Variables include age, gender, state, number of children, salary, and opinion.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-definitions-4-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
@@ -420,12 +426,11 @@ eBookConfig.enable_chatcodes =  false;
 <li id="def-data-types-1-1-1-1">
 <div class="para" id="def-data-types-1-1-1-1-1">A variable is <em class="emphasis">numeric</em> (or <em class="emphasis">quantitative</em>) if meaningful arithmetic can be performed on it.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-data-types-1-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="def-data-types-1-1-1-1-2">Otherwise, the variable is <em class="emphasis">categorial</em> (or <em class="emphasis">qualitative</em>).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-data-types-1-1-1-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
 <div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-data-types-1-1-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 <li id="def-data-types-1-1-1-2">
-<div class="para" id="def-data-types-1-1-1-2-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-data-types-1-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
+<div class="para" id="def-data-types-1-1-1-2-1">Otherwise, the variable is <em class="emphasis">categorial</em> (or <em class="emphasis">qualitative</em>).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-data-types-1-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
 <div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-data-types-1-1-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 </ul>
@@ -947,7 +952,8 @@ eBookConfig.enable_chatcodes =  false;
 <div class="solutions">
 <details id="subsec-summarizing-numerical-6-3" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="answer solution-like knowl__content">
-<div class="para" id="subsec-summarizing-numerical-6-3-1">=AVERAGE(’Salaries 2022’!D2:D842)=\$3,940,579<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-6-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-summarizing-numerical-6-3-1">
+<span class="process-math">\(=AVERAGE('Salaries 2022'!D2:D842)=\$3,940,579\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-6-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Answer 15.1"><a tabindex="-1" href="#subsec-summarizing-numerical-6-3" title="Copy heading and permalink for Answer 15.1" aria-label="Copy heading and permalink for Answer 15.1">🔗</a></div>
 </div></details>
@@ -1003,16 +1009,24 @@ eBookConfig.enable_chatcodes =  false;
 <span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">18</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Baseball Salaries.</span>
 </h3></summary>
 <article class="example example-like knowl__content">
-<div class="para" id="subsec-summarizing-numerical-9-2">The file Baseball Salaries.xlsx contains data on 841 Major League Baseball (MLB) players in the 2022 season.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-9-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="introduction" id="subsec-summarizing-numerical-9-2">
+<div class="para" id="subsec-summarizing-numerical-9-2-1">The file Baseball Salaries.xlsx contains data on 841 Major League Baseball (MLB) players in the 2022 season.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-9-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="subsec-summarizing-numerical-9-3">[insert file]<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-9-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-summarizing-numerical-9-2-2">
+<a class="external" href="external/sheets/BaseballSalaries2022.xlsx" target="_blank"><code class="code-inline tex2jax_ignore">external/sheets/BaseballSalaries2022.xlsx</code></a><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-9-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="subsec-summarizing-numerical-9-4">There are four variables: the player’s team, name, position, and salary.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-9-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-summarizing-numerical-9-2-3">There are four variables: the player’s team, name, position, and salary.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-9-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="subsec-summarizing-numerical-9-5">
-<em class="emphasis">Objective:</em> To learn how salaries are distributed across all 2022 MLB players.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-9-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-summarizing-numerical-9-2-4">
+<em class="emphasis">Objective:</em> To learn how salaries are distributed across all 2022 MLB players.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-9-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 18: Baseball Salaries"><a tabindex="-1" href="#subsec-summarizing-numerical-9" title="Copy heading and permalink for Example 18: Baseball Salaries" aria-label="Copy heading and permalink for Example 18: Baseball Salaries">🔗</a></div>
+</div>
+<details id="subsec-summarizing-numerical-9-3" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="subsec-summarizing-numerical-9-3-1">[insert solutions...]<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-summarizing-numerical-9-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Answer 18.1"><a tabindex="-1" href="#subsec-summarizing-numerical-9-3" title="Copy heading and permalink for Answer 18.1" aria-label="Copy heading and permalink for Answer 18.1">🔗</a></div>
+</div></details><div class="autopermalink" aria-hidden="true" data-description="Example 18: Baseball Salaries"><a tabindex="-1" href="#subsec-summarizing-numerical-9" title="Copy heading and permalink for Example 18: Baseball Salaries" aria-label="Copy heading and permalink for Example 18: Baseball Salaries">🔗</a></div>
 </article></details>
 <article class="definition definition-like" id="def-percentiles-quartiles"><h3 class="heading">
 <span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">19</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Percentiles and Quartiles.</span>
@@ -1078,13 +1092,13 @@ eBookConfig.enable_chatcodes =  false;
 <ul class="circle" id="def-measures-variability-2-1-1-4-1-4">
 <li id="def-measures-variability-2-1-1-4-1-4-1">
 <div class="para" id="def-measures-variability-2-1-1-4-1-4-1-1">
-<span class="process-math">\(\displaystyle s^2=\sum_{i=1}{n} \frac{(x_i-\bar{x})^2}{n-1}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-measures-variability-2-1-1-4-1-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<span class="process-math">\(\displaystyle s^2=\sum_{i=1}^n \frac{(x_i-\bar{x})^2}{n-1}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-measures-variability-2-1-1-4-1-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-measures-variability-2-1-1-4-1-4-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 <li id="def-measures-variability-2-1-1-4-1-4-2">
 <div class="para" id="def-measures-variability-2-1-1-4-1-4-2-1">
-<span class="process-math">\(\displaystyle \sigma^2=\sum_{i=1}{n} \frac{(x_i-\mu)^2}{n}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-measures-variability-2-1-1-4-1-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<span class="process-math">\(\displaystyle \sigma^2=\sum_{i=1}^n \frac{(x_i-\mu)^2}{n}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-measures-variability-2-1-1-4-1-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-measures-variability-2-1-1-4-1-4-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
