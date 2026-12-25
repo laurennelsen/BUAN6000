@@ -14,7 +14,7 @@
 <!--******************************************-->
 <head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-<title>Additional Examples</title>
+<title>Hypothesis Test Examples</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
@@ -58,14 +58,14 @@ eBookConfig.allow_pairs = false;
 eBookConfig.enableScratchAC = false;
 eBookConfig.build_info = "";
 eBookConfig.python3 = null;
-eBookConfig.runestone_version = '8.4.6';
+eBookConfig.runestone_version = '8.4.8';
 eBookConfig.jobehost = '';
 eBookConfig.proxyuri_runs = '';
 eBookConfig.proxyuri_files = '';
 eBookConfig.enable_chatcodes =  false;
 </script>
 <!--*** Runestone Services ***-->
-<script src="_static/prefix-runtime.1efc9cb8a1f8a2d7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.aca9c30d77eb9bbd.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/prefix-runtime.192da8b8aa8af17e.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.e435badf01969432.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.7bf230f34dbe9689.css">
 <script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script defer src="https://cdn.jsdelivr.net/npm/@doenet/standalone@latest/coordinator.js" data-iframe-selector="iframe[data-doenet-coordinate]" data-max-live-viewers="3" data-max-concurrent-boots="2" data-shared-core-workers="true"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
 </script>
 </head>
@@ -146,7 +146,7 @@ eBookConfig.enable_chatcodes =  false;
 </ul>
 </li>
 <li class="toc-item toc-section">
-<div class="toc-title-box"><a href="sec-chapter3.html" class="internal"><span class="title">Chapter 3:  Finding Relationships among Variables</span></a></div>
+<div class="toc-title-box"><a href="sec-chapter3.html" class="internal"><span class="title">Chapter 3:  Finding Relationships between Variables</span></a></div>
 <ul id="ptx-toc-group-sec-chapter3" class="structural toc-item-list">
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter3.html#subsec-relationships-categorical" class="internal"><span class="title">Relationships between Categorical Variables</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter3.html#subsec-relationships-categorical-numerical" class="internal"><span class="title">Relationships between Categorical Variables and a Numerical Variable</span></a></div></li>
@@ -167,9 +167,12 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter6.html#subsec-discrete-continuous" class="internal"><span class="title">Discrete and Continuous Random Variables</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter6.html#subsec-cont-dist" class="internal"><span class="title">Continuous Distributions and Density Functions</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter6.html#subsec-normal-dist" class="internal"><span class="title">The Normal Distribution</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter6.html#subsec-central-limit-theorem" class="internal"><span class="title">Central Limit Theorem</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter6.html#subsec-random-variable" class="internal"><span class="title">The Probability Distribution of a Random Variable</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter6.html#subsec-binomial" class="internal"><span class="title">The Binomial Distribution</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter6.html#subsec-poisson-exponential" class="internal"><span class="title">The Poisson and Exponential Distributions</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter6.html#subsec-exponential-distribution" class="internal"><span class="title">Exponential Distribution</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter6.html#subsec-conclusion" class="internal"><span class="title">Conclusion</span></a></div></li>
 </ul>
 </li>
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-week2-additional-examples.html" class="internal"><span class="title">Additional Examples</span></a></div></li>
@@ -182,20 +185,25 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec-chapter8.html" class="internal"><span class="title">Chapter 8:  Statistical Inference</span></a></div>
 <ul id="ptx-toc-group-sec-chapter8" class="structural toc-item-list">
-<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter8.html#subsec-sampling" class="internal"><span class="title">Sampling</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter8.html#subsec-sampling" class="internal"><span class="title">Random Sampling</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter8.html#subsec-sampling-distributions" class="internal"><span class="title">Sampling Distributions</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter8.html#subsec-Students-t-distribution" class="internal"><span class="title">T-Distribution</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter8.html#subsec-statistical-inference" class="internal"><span class="title">Statistical Inference</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter8.html#subsec-logic-hyp-testing" class="internal"><span class="title">The Logic of Hypothesis Testing</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter8.html#subsec-hyp-test-error" class="internal"><span class="title"></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter8.html#subsec-Sigificance-Level-and-Rejection-Region" class="internal"><span class="title">Sigificance Level and Rejection Region</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter8.html#subsec-significance-from-p-values" class="internal"><span class="title">Significance from p-values</span></a></div></li>
 </ul>
 </li>
 <li class="toc-item toc-section contains-active">
-<div class="toc-title-box"><a href="sec-week6-additional-examples.html" class="internal"><span class="title">Additional Examples</span></a></div>
+<div class="toc-title-box"><a href="sec-week6-additional-examples.html" class="internal"><span class="title">Hypothesis Test Examples</span></a></div>
 <ul class="structural toc-item-list active" id="ptx-toc-group-sec-week6-additional-examples">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-week6-additional-examples.html#subsec-steps-hypothesis" class="internal"><span class="title">Steps in a Statistical Hypothesis Test</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-week6-additional-examples.html#subsec-tails" class="internal"><span class="title">Tails of a hypothesis test</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-week6-additional-examples.html#subsec-inference-mean" class="internal"><span class="title">Inference about a Population Mean</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-week6-additional-examples.html#subsec-inference-two-means" class="internal"><span class="title">Inference about the Difference of Two Means</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-week6-additional-examples.html#subsec-inference-proportions" class="internal"><span class="title">Inference for Proportions</span></a></div></li>
-<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-week6-additional-examples.html#subsec-inference-difference-proportions" class="internal"><span class="title">Inference about the Difference in Proportions Between two Populations</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-week6-additional-examples.html#subsec-inference-difference-proportions" class="internal"><span class="title">Inference about the Difference in Proportions between Two Populations</span></a></div></li>
 </ul>
 </li>
 </ul>
@@ -214,8 +222,12 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter9.html#subsec-scatterplots-unequal-variance" class="internal"><span class="title">Scatterplots:  Unequal Variance</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter9.html#subsec-scatterplots-no-relationship" class="internal"><span class="title">Scatterplots:  No Relationship</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter9.html#subsec-simple-regression" class="internal"><span class="title">Linear Regression</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter9.html#subsec-standard-error" class="internal"><span class="title">Standard Error of Estimate</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter9.html#subsec-R-Square" class="internal"><span class="title">The Percentage of Variation:  R-Square</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter9.html#subsec-multiple-regression" class="internal"><span class="title">Multiple Regression</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter9.html#subsec-modeling-possibilities" class="internal"><span class="title">Modeling Possibilities</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter9.html#subsec-dummy-variables" class="internal"><span class="title">Dummy Variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter9.html#subsec-nonlinear-transformations" class="internal"><span class="title">Nonlinear Transformations</span></a></div></li>
 </ul>
 </li>
 <li class="toc-item toc-section">
@@ -230,7 +242,7 @@ eBookConfig.enable_chatcodes =  false;
 <main class="ptx-main"><div id="ptx-content" class="ptx-content">
 <section class="section" id="sec-week6-additional-examples">
 <h1 class="heading hide-type">
-<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Additional Examples</span>
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Hypothesis Test Examples</span>
 </h1>
 <section class="introduction" id="sec-week6-additional-examples-2">
 <div class="para logical" id="sec-week6-additional-examples-2-1">
@@ -259,38 +271,70 @@ eBookConfig.enable_chatcodes =  false;
 </ul>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-week6-additional-examples-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="sec-week6-additional-examples-2-2">....stuff about templates....?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-week6-additional-examples-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="sec-week6-additional-examples-2-2">The details of the calculations follow a typical pattern described below.  However, because the calculations vary depending on the estimated parameter, we have created the following templates:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-week6-additional-examples-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-week6-additional-examples-2-3">
+<a class="external" href="external/sheets/Hypothesis_Test_Template.xlsx" target="_blank"><code class="code-inline tex2jax_ignore">external/sheets/Hypothesis_Test_Template.xlsx</code></a><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-week6-additional-examples-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-week6-additional-examples-2-4">
+<a class="external" href="external/sheets/Confidence_Interval_Template.xlsx" target="_blank"><code class="code-inline tex2jax_ignore">external/sheets/Confidence_Interval_Template.xlsx</code></a><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-week6-additional-examples-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div></section>
+<section class="subsection" id="subsec-steps-hypothesis">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Steps in a Statistical Hypothesis Test</span>
+</h2>
+<div class="para logical" id="subsec-steps-hypothesis-2">
+<ol class="decimal" id="subsec-steps-hypothesis-2-1">
+<li id="subsec-steps-hypothesis-2-1-1">
+<div class="para" id="subsec-steps-hypothesis-2-1-1-1">Define the parameter of interest.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-steps-hypothesis-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#subsec-steps-hypothesis-2-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="subsec-steps-hypothesis-2-1-2">
+<div class="para" id="subsec-steps-hypothesis-2-1-2-1">Specify the null hypothesis (<span class="process-math">\(H_0\)</span>) and alternative hypothesis (<span class="process-math">\(H_a\)</span>).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-steps-hypothesis-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#subsec-steps-hypothesis-2-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="subsec-steps-hypothesis-2-1-3">
+<div class="para" id="subsec-steps-hypothesis-2-1-3-1">Specify a sampling experiment and a test statistic that will be used as evidence.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-steps-hypothesis-2-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#subsec-steps-hypothesis-2-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+<li id="subsec-steps-hypothesis-2-1-4">
+<div class="para" id="subsec-steps-hypothesis-2-1-4-1">Set an upper limit (<span class="process-math">\(\alpha\)</span> level) on the probability of a Type I error.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-steps-hypothesis-2-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 4"><a tabindex="-1" href="#subsec-steps-hypothesis-2-1-4" title="Copy heading and permalink for Item 4" aria-label="Copy heading and permalink for Item 4">🔗</a></div>
+</li>
+<li id="subsec-steps-hypothesis-2-1-5">
+<div class="para" id="subsec-steps-hypothesis-2-1-5-1">Run the experiment and calculate the value of the test statistic.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-steps-hypothesis-2-1-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 5"><a tabindex="-1" href="#subsec-steps-hypothesis-2-1-5" title="Copy heading and permalink for Item 5" aria-label="Copy heading and permalink for Item 5">🔗</a></div>
+</li>
+<li id="subsec-steps-hypothesis-2-1-6">
+<div class="para" id="subsec-steps-hypothesis-2-1-6-1">Calculate the p-value.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-steps-hypothesis-2-1-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 6"><a tabindex="-1" href="#subsec-steps-hypothesis-2-1-6" title="Copy heading and permalink for Item 6" aria-label="Copy heading and permalink for Item 6">🔗</a></div>
+</li>
+<li id="subsec-steps-hypothesis-2-1-7">
+<div class="para" id="subsec-steps-hypothesis-2-1-7-1">State the decision of the test (reject <span class="process-math">\(H_0\)</span> or fail to reject <span class="process-math">\(H_0\)</span>) and what you can conclude about the population parameter (if anything).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-steps-hypothesis-2-1-7-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 7"><a tabindex="-1" href="#subsec-steps-hypothesis-2-1-7" title="Copy heading and permalink for Item 7" aria-label="Copy heading and permalink for Item 7">🔗</a></div>
+</li>
+<li id="subsec-steps-hypothesis-2-1-8">
+<div class="para" id="subsec-steps-hypothesis-2-1-8-1">State any necessary assumptions needed for the test results to be valid.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-steps-hypothesis-2-1-8-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 8"><a tabindex="-1" href="#subsec-steps-hypothesis-2-1-8" title="Copy heading and permalink for Item 8" aria-label="Copy heading and permalink for Item 8">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-steps-hypothesis-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsection: Steps in a Statistical Hypothesis Test"><a tabindex="-1" href="#subsec-steps-hypothesis" title="Copy heading and permalink for Subsection: Steps in a Statistical Hypothesis Test" aria-label="Copy heading and permalink for Subsection: Steps in a Statistical Hypothesis Test">🔗</a></div>
+</section>
 <section class="subsection" id="subsec-tails">
 <h2 class="heading hide-type">
 <span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Tails of a hypothesis test</span>
 </h2>
-<div class="tabular-box natural-width"><table class="tabular">
-<tr>
-<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(H_a\)</span></td>
-<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(H_0\)</span></td>
-<td class="l m b0 r0 l0 t0 lines">Tails of the test</td>
-<td class="l m b0 r0 l0 t0 lines">Picture</td>
-</tr>
-<tr>
-<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\neq \)</span></td>
-<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(= \)</span></td>
-<td class="l m b0 r0 l0 t0 lines">2-tailed</td>
-<td class="l m b0 r0 l0 t0 lines">insert image</td>
-</tr>
-<tr>
-<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\lt \)</span></td>
-<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\ge \)</span></td>
-<td class="l m b0 r0 l0 t0 lines">left-tailed</td>
-<td class="l m b0 r0 l0 t0 lines">insert image</td>
-</tr>
-<tr>
-<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\gt \)</span></td>
-<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\le \)</span></td>
-<td class="l m b0 r0 l0 t0 lines">right-tailed</td>
-<td class="l m b0 r0 l0 t0 lines">insert image</td>
-</tr>
-</table></div>
+<div class="image-box" style="width: 100%; margin-left: 0%; margin-right: 0%;"><img src="external/sheets/tails.png" class="contained"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Subsection: Tails of a hypothesis test"><a tabindex="-1" href="#subsec-tails" title="Copy heading and permalink for Subsection: Tails of a hypothesis test" aria-label="Copy heading and permalink for Subsection: Tails of a hypothesis test">🔗</a></div>
 </section>
 <section class="subsection" id="subsec-inference-mean">
@@ -308,7 +352,7 @@ eBookConfig.enable_chatcodes =  false;
 </li>
 <li id="subsec-inference-mean-2-2-2">
 <div class="para" id="subsec-inference-mean-2-2-2-1">
-<span class="process-math">\(s/sqrt{n}\)</span> is the standard error estimate, and<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-mean-2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<span class="process-math">\(s/\sqrt{n}\)</span> is the standard error estimate, and<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-mean-2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-inference-mean-2-2-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
@@ -321,48 +365,166 @@ eBookConfig.enable_chatcodes =  false;
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-mean-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <details id="subsec-inference-mean-3" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
-<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">61</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Testing a new drug.</span>
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">106</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Testing a new drug.</span>
 </h3></summary>
 <article class="example example-like knowl__content">
-<div class="para" id="subsec-inference-mean-3-2">The times to recover for 50 randomly selected patients using drug B are listed in column B of the file Drug Comparison.xlsx.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-mean-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="introduction" id="subsec-inference-mean-3-2">
+<div class="para" id="subsec-inference-mean-3-2-1">There is an existing drug that we will call “drug A”, and the average recovery time for patients taking drug A is 15 days.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-mean-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="subsec-inference-mean-3-3">
-<em class="emphasis">Objective:</em> To test whether patients recover, on average, more quickly when using drug B than when using the existing drug A.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-mean-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-inference-mean-3-2-2">There is a new drug called “drug B”, and we want to investigate patients’ recovery time when they take drug B.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-mean-3-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="subsec-inference-mean-3-4">....insert Excel file....<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-mean-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-inference-mean-3-2-3">The times to recover for 50 randomly selected patients using drug B are listed in column B of the file Drug Comparison.xlsx.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-mean-3-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 61: Testing a new drug"><a tabindex="-1" href="#subsec-inference-mean-3" title="Copy heading and permalink for Example 61: Testing a new drug" aria-label="Copy heading and permalink for Example 61: Testing a new drug">🔗</a></div>
+<div class="para" id="subsec-inference-mean-3-2-4">
+<a class="external" href="external/sheets/Drug_Comparison.xlsx" target="_blank"><code class="code-inline tex2jax_ignore">external/sheets/Drug_Comparison.xlsx</code></a><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-mean-3-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-inference-mean-3-2-5">
+<em class="emphasis">Objective:</em> To test whether patients recover, on average, more quickly when using drug B than when using the existing drug A.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-mean-3-2-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<details id="subsec-inference-mean-3-3" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para logical" id="subsec-inference-mean-3-3-1">
+<div class="para">We want to test the hypotheses below, where <span class="process-math">\(\mu\)</span> is the average recovery time for patients taking drug B:</div>
+<div class="displaymath process-math" id="subsec-inference-mean-3-3-1-2">
+\begin{equation*}
+H_0:\;\;\mu\geq 15\\ 
+H_a:\;\; mu\lt 15
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-mean-3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-inference-mean-3-3-2">
+<a class="external" href="external/sheets/Drug_Comparison_Solutions.xlsx" target="_blank"><code class="code-inline tex2jax_ignore">external/sheets/Drug_Comparison_Solutions.xlsx</code></a><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-mean-3-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-inference-mean-3-3-3">Since the p-value is less than <span class="process-math">\(\alpha\text{,}\)</span> we reject the null hypothesis and have enough evidence to conclude that the average recovery time for patients taking drug B is less than 15 days.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-mean-3-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Answer 106.1"><a tabindex="-1" href="#subsec-inference-mean-3-3" title="Copy heading and permalink for Answer 106.1" aria-label="Copy heading and permalink for Answer 106.1">🔗</a></div>
+</div></details><div class="autopermalink" aria-hidden="true" data-description="Example 106: Testing a new drug"><a tabindex="-1" href="#subsec-inference-mean-3" title="Copy heading and permalink for Example 106: Testing a new drug" aria-label="Copy heading and permalink for Example 106: Testing a new drug">🔗</a></div>
 </article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection: Inference about a Population Mean"><a tabindex="-1" href="#subsec-inference-mean" title="Copy heading and permalink for Subsection: Inference about a Population Mean" aria-label="Copy heading and permalink for Subsection: Inference about a Population Mean">🔗</a></div>
 </section>
 <section class="subsection" id="subsec-inference-two-means">
 <h2 class="heading hide-type">
 <span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Inference about the Difference of Two Means</span>
 </h2>
-<div class="para" id="subsec-inference-two-means-2">.....put stuff about this.....<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-two-means-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-inference-two-means-2">One of the most important applications of statistical inference is the comparison of two population means.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-two-means-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<details id="subsec-inference-two-means-3" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
-<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">62</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Productivity and Exercise.</span>
+<div class="para logical" id="subsec-inference-two-means-3">
+<div class="para">Statisticians call these general types of problems “comparison problems”.</div>
+<ul class="disc" id="subsec-inference-two-means-3-2">
+<li id="subsec-inference-two-means-3-2-1">
+<div class="para" id="subsec-inference-two-means-3-2-1-1">Comparison problems are among the most important types of problems tackled with statistical methods.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-two-means-3-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-inference-two-means-3-2-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-two-means-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-inference-two-means-4">
+<div class="para">The two main procedures for the comparison of two population means depend upon how the samples have been collected.</div>
+<ol class="decimal" id="subsec-inference-two-means-4-1">
+<li id="subsec-inference-two-means-4-1-1">
+<div class="para" id="subsec-inference-two-means-4-1-1-1">In the <em class="emphasis">independent samples</em> case, the samples are collected <em class="emphasis">independently</em> of one another.  In this case, we do a <em class="emphasis">two-sample t-test</em>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-two-means-4-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#subsec-inference-two-means-4-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="subsec-inference-two-means-4-1-2">
+<div class="para" id="subsec-inference-two-means-4-1-2-1">In the <em class="emphasis">paired sample</em> (or <em class="emphasis">dependent sample</em> case), the two samples are naturally paired <em class="emphasis">and</em> there is a reasonably large positive correlation between them.  In this case we do a <em class="emphasis">paired t-test</em>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-two-means-4-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#subsec-inference-two-means-4-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-two-means-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="subsec-inference-two-means-5" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">107</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Productivity and Exercise Two-Sample t-Test.</span>
 </h3></summary>
 <article class="example example-like knowl__content">
-<div class="para" id="subsec-inference-two-means-3-2">Informatrix Software Company installed exercise equipment on site a year ago and wants to know if it has had an effect on productivity.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-two-means-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="introduction" id="subsec-inference-two-means-5-2">
+<div class="para" id="subsec-inference-two-means-5-2-1">Informatrix Software Company installed exercise equipment on site a year ago and wants to know if it has had an effect on productivity.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-two-means-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="subsec-inference-two-means-3-3">The company gathered data on a sample of 80 randomly chosen employees: 23 used the exercise facility regularly, 6 exercised regularly elsewhere, and 51 admitted to being nonexercisers.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-two-means-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-inference-two-means-5-2-2">The company gathered data on a sample of 80 randomly chosen employees: 23 used the exercise facility regularly, 6 exercised regularly elsewhere, and 51 admitted to being nonexercisers.  (Data is included in the file below.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-two-means-5-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="subsec-inference-two-means-3-4">Test to see if the mean productivity rating for the exerciser population (<span class="process-math">\(\mu_1\)</span>) is greater than the mean productivity rating for the nonexerciser population (<span class="process-math">\(\mu_2\)</span>).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-two-means-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-inference-two-means-5-2-3">
+<a class="external" href="external/sheets/Exercise_and_Productivity.xlsx" target="_blank"><code class="code-inline tex2jax_ignore">external/sheets/Exercise_and_Productivity.xlsx</code></a><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-two-means-5-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 62: Productivity and Exercise"><a tabindex="-1" href="#subsec-inference-two-means-3" title="Copy heading and permalink for Example 62: Productivity and Exercise" aria-label="Copy heading and permalink for Example 62: Productivity and Exercise">🔗</a></div>
+<div class="para" id="subsec-inference-two-means-5-2-4">Test to see if the mean productivity rating for the exerciser population (<span class="process-math">\(\mu_1\)</span>) is greater than the mean productivity rating for the nonexerciser population (<span class="process-math">\(\mu_2\)</span>).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-two-means-5-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<details id="subsec-inference-two-means-5-3" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para logical" id="subsec-inference-two-means-5-3-1">
+<div class="para">We want to do the hypothesis test below:</div>
+<div class="displaymath process-math" id="subsec-inference-two-means-5-3-1-1">
+\begin{equation*}
+\mu_1\leq \mu_2\\
+\mu_1\gt \mu_2
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-two-means-5-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-inference-two-means-5-3-2">
+<div class="para">These hypotheses are equivalent to the ones shown below.  (To see that, you can subtract <span class="process-math">\(\mu_2\)</span> from both sides in the inequalities above.)</div>
+<div class="displaymath process-math" id="subsec-inference-two-means-5-3-2-2">
+\begin{equation*}
+\mu_1- \mu_2\leq 0\\
+\mu_1- \mu_2\gt 0
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-two-means-5-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-inference-two-means-5-3-3">
+<a class="external" href="external/sheets/Exercise_and_Productivity_Solutions.xlsx" target="_blank"><code class="code-inline tex2jax_ignore">external/sheets/Exercise_and_Productivity_Solutions.xlsx</code></a><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-two-means-5-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-inference-two-means-5-3-4">Since the p-value is less than <span class="process-math">\(\alpha\text{,}\)</span> we reject the null hypothesis.  So that means that we have enough evidence to conclude that <span class="process-math">\(\mu_1\gt \mu_2\text{.}\)</span>  That is, we have enough evidence to conclude that the mean productivity rating for the exerciser population (<span class="process-math">\(\mu_1\)</span>) is greater than the mean productivity rating for the nonexerciser population (<span class="process-math">\(\mu_2\)</span>).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-two-means-5-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Answer 107.1"><a tabindex="-1" href="#subsec-inference-two-means-5-3" title="Copy heading and permalink for Answer 107.1" aria-label="Copy heading and permalink for Answer 107.1">🔗</a></div>
+</div></details><div class="autopermalink" aria-hidden="true" data-description="Example 107: Productivity and Exercise Two-Sample t-Test"><a tabindex="-1" href="#subsec-inference-two-means-5" title="Copy heading and permalink for Example 107: Productivity and Exercise Two-Sample t-Test" aria-label="Copy heading and permalink for Example 107: Productivity and Exercise Two-Sample t-Test">🔗</a></div>
 </article></details>
-<details id="subsec-inference-two-means-4" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
-<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">63</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Sales Presentation Reactions.</span>
+<details id="subsec-inference-two-means-6" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">108</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Sales Presentation Reactions Paired t-Test.</span>
 </h3></summary>
 <article class="example example-like knowl__content">
-<div class="para" id="subsec-inference-two-means-4-2">....change this to not have husbands and wives....<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-two-means-4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="introduction" id="subsec-inference-two-means-6-2">
+<div class="para" id="subsec-inference-two-means-6-2-1">Customers rate a sales presentation before receiving additional product information and then the same customers rate the presentation again after receiving the information. The sales presentation ratings are included in the file Sales Presentation Ratings.xlsx:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-two-means-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="subsec-inference-two-means-4-3">A sample of 10 husbands’ and wives’ sales presentation ratings are included in the file Sales Presentation Ratings.xlsx.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-two-means-4-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-inference-two-means-6-2-2">
+<a class="external" href="external/sheets/Sales_Presentation_Ratings.xlsx" target="_blank"><code class="code-inline tex2jax_ignore">external/sheets/Sales_Presentation_Ratings.xlsx</code></a><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-two-means-6-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="subsec-inference-two-means-4-4">Objective: To use a paired-sample procedure to test whether there is any difference between husbands’ and wives’ mean presentation ratings.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-two-means-4-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-inference-two-means-6-2-3">Objective: To use a paired-sample procedure to test whether there is any difference between the before and after mean presentation ratings.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-two-means-6-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 63: Sales Presentation Reactions"><a tabindex="-1" href="#subsec-inference-two-means-4" title="Copy heading and permalink for Example 63: Sales Presentation Reactions" aria-label="Copy heading and permalink for Example 63: Sales Presentation Reactions">🔗</a></div>
+</div>
+<details id="subsec-inference-two-means-6-3" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="subsec-inference-two-means-6-3-1">Let <span class="process-math">\(\mu_1\)</span> be the average rating of the sales presentations before receiving additional product information, and let <span class="process-math">\(\mu_2\)</span> be the average rating of the sales presentations after receiving additional product information.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-two-means-6-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-inference-two-means-6-3-2">
+<div class="para">We want to see if there is a difference between <span class="process-math">\(\mu_1\)</span> and <span class="process-math">\(\mu_2\text{,}\)</span> so we want to do the hypothesis test below:</div>
+<div class="displaymath process-math" id="subsec-inference-two-means-6-3-2-3">
+\begin{equation*}
+\mu_1=\mu_2\\
+\mu_1\neq\mu_2
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-two-means-6-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-inference-two-means-6-3-3">
+<div class="para">If we re-write these inequalities as differences, we get the hypotheses below:</div>
+<div class="displaymath process-math" id="subsec-inference-two-means-6-3-3-1">
+\begin{equation*}
+\mu_1-\mu_2=0\\
+\mu_1-\mu_2\neq 0
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-two-means-6-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-inference-two-means-6-3-4">
+<a class="external" href="external/sheets/Sales_Presentation_Ratings_Solutions.xlsx" target="_blank"><code class="code-inline tex2jax_ignore">external/sheets/Sales_Presentation_Ratings_Solutions.xlsx</code></a><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-two-means-6-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-inference-two-means-6-3-5">We reject the null hypothesis and conclude that sales presentation ratings are, on average, different after receiving the additional product information. We are <span class="process-math">\(95\%\)</span> confident that the mean rating difference is between 1.057 and 2.200.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-two-means-6-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Answer 108.1"><a tabindex="-1" href="#subsec-inference-two-means-6-3" title="Copy heading and permalink for Answer 108.1" aria-label="Copy heading and permalink for Answer 108.1">🔗</a></div>
+</div></details><div class="autopermalink" aria-hidden="true" data-description="Example 108: Sales Presentation Reactions Paired t-Test"><a tabindex="-1" href="#subsec-inference-two-means-6" title="Copy heading and permalink for Example 108: Sales Presentation Reactions Paired t-Test" aria-label="Copy heading and permalink for Example 108: Sales Presentation Reactions Paired t-Test">🔗</a></div>
 </article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection: Inference about the Difference of Two Means"><a tabindex="-1" href="#subsec-inference-two-means" title="Copy heading and permalink for Subsection: Inference about the Difference of Two Means" aria-label="Copy heading and permalink for Subsection: Inference about the Difference of Two Means">🔗</a></div>
 </section>
 <section class="subsection" id="subsec-inference-proportions">
@@ -397,71 +559,157 @@ eBookConfig.enable_chatcodes =  false;
 <div class="para" id="subsec-inference-proportions-5">The following example illustrates a <em class="emphasis">z-test for a population proportion <span class="process-math">\(p\)</span></em>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-proportions-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <article class="note remark-like" id="subsec-inference-proportions-6"><h3 class="heading">
-<span class="type">Note</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">64</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+<span class="type">Note</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">109</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h3>
 <div class="para" id="subsec-inference-proportions-6-1">We don’t want to confuse the unknown proportion <span class="process-math">\(p\)</span> with the <span class="process-math">\(p\)</span>-value of the test.  They are logically difference concepts, and just happen to both share the letter <span class="process-math">\(p\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-proportions-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Note 64"><a tabindex="-1" href="#subsec-inference-proportions-6" title="Copy heading and permalink for Note 64" aria-label="Copy heading and permalink for Note 64">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Note 109"><a tabindex="-1" href="#subsec-inference-proportions-6" title="Copy heading and permalink for Note 109" aria-label="Copy heading and permalink for Note 109">🔗</a></div>
 </article>
 <details id="subsec-inference-proportions-7" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
-<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">65</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Customer Complaints.</span>
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">110</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Customer Complaints.</span>
 </h3></summary>
 <article class="example example-like knowl__content">
-<div class="para" id="subsec-inference-proportions-7-2">The manager of a customer service department estimates that <span class="process-math">\(15\%\)</span> of written complaints have not obtained a satisfactory response within 30 days of the time the letters were first received.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-proportions-7-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="introduction" id="subsec-inference-proportions-7-2">
+<div class="para" id="subsec-inference-proportions-7-2-1">The manager of a customer service department estimates that <span class="process-math">\(15\%\)</span> of written complaints have not obtained a satisfactory response within 30 days of the time the letters were first received.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-proportions-7-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="subsec-inference-proportions-7-3">To meet the goal of halving this value to <span class="process-math">\(7.5\%\)</span> or less, the manager introduces a new process where the complaining customers receive a prompt and courteous form letter that responds to their problem.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-proportions-7-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-inference-proportions-7-2-2">To meet the goal of halving this value to <span class="process-math">\(7.5\%\)</span> or less, the manager introduces a new process where the complaining customers receive a prompt and courteous form letter that responds to their problem.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-proportions-7-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="subsec-inference-proportions-7-4">With this new process in place, the manager observes a sample proportion of unsatisfied customers of <span class="process-math">\(\frac{23}{400}=0.0575\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-proportions-7-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-inference-proportions-7-2-3">
+<a class="external" href="external/sheets/Customer_Complaints.xlsx" target="_blank"><code class="code-inline tex2jax_ignore">external/sheets/Customer_Complaints.xlsx</code></a><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-proportions-7-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="subsec-inference-proportions-7-5">
-<em class="emphasis">Objective:</em>  To use a test for a proportion to see if the new process of responding to complaint letters results in an acceptably low proportion of unsatisfied customers.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-proportions-7-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-inference-proportions-7-2-4">With this new process in place, the manager observes a sample proportion of unsatisfied customers of <span class="process-math">\(\frac{23}{400}=0.0575\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-proportions-7-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="subsec-inference-proportions-7-6">We want to test the hypotheses below, where <span class="process-math">\(p\)</span> is the proportion of all complaints that are still unsatisfied after 30 days.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-proportions-7-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-inference-proportions-7-2-5">
+<em class="emphasis">Objective:</em>  To use a test for a proportion to see if the new process of responding to complaint letters results in an acceptably low proportion of unsatisfied customers.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-proportions-7-2-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="displaymath process-math" id="subsec-inference-proportions-7-7">
+<div class="para" id="subsec-inference-proportions-7-2-6">We want to test the hypotheses below, where <span class="process-math">\(p\)</span> is the proportion of all complaints that are still unsatisfied after 30 days.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-proportions-7-2-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="displaymath process-math" id="subsec-inference-proportions-7-2-7">
 \begin{equation*}
 H_0:\;\; p\geq 0.075 \\ H_a:\;\; p\lt 0.075 
 \end{equation*}
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 65: Customer Complaints"><a tabindex="-1" href="#subsec-inference-proportions-7" title="Copy heading and permalink for Example 65: Customer Complaints" aria-label="Copy heading and permalink for Example 65: Customer Complaints">🔗</a></div>
+</div>
+<details id="subsec-inference-proportions-7-3" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="subsec-inference-proportions-7-3-1">
+<a class="external" href="external/sheets/Customer_Complaints_Solutions.xlsx" target="_blank"><code class="code-inline tex2jax_ignore">external/sheets/Customer_Complaints_Solutions.xlsx</code></a><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-proportions-7-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-inference-proportions-7-3-2">Since the p-value is bigger than <span class="process-math">\(\alpha\text{,}\)</span> we fail to reject the null hypothesis.  That means that we do not have enough evidence to conclude that the proportion of all complaints that are still unsatisfied after 30 days is less than <span class="process-math">\(7.5\%\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-proportions-7-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Answer 110.1"><a tabindex="-1" href="#subsec-inference-proportions-7-3" title="Copy heading and permalink for Answer 110.1" aria-label="Copy heading and permalink for Answer 110.1">🔗</a></div>
+</div></details><div class="autopermalink" aria-hidden="true" data-description="Example 110: Customer Complaints"><a tabindex="-1" href="#subsec-inference-proportions-7" title="Copy heading and permalink for Example 110: Customer Complaints" aria-label="Copy heading and permalink for Example 110: Customer Complaints">🔗</a></div>
 </article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection: Inference for Proportions"><a tabindex="-1" href="#subsec-inference-proportions" title="Copy heading and permalink for Subsection: Inference for Proportions" aria-label="Copy heading and permalink for Subsection: Inference for Proportions">🔗</a></div>
 </section>
 <section class="subsection" id="subsec-inference-difference-proportions">
 <h2 class="heading hide-type">
-<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Inference about the Difference in Proportions Between two Populations</span>
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Inference about the Difference in Proportions between Two Populations</span>
 </h2>
-<div class="para" id="subsec-inference-difference-proportions-2">....say stuff about this.....<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-difference-proportions-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-inference-difference-proportions-2">One of the most common uses of hypothesis testing is to test whether two population proportions are equal.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-difference-proportions-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<details id="subsec-inference-difference-proportions-3" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
-<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">66</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Employee Empowerment.</span>
+<div class="para" id="subsec-inference-difference-proportions-3">The following example illustrates a <span class="process-math">\(z\)</span>-test for the equality of two population proportions.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-difference-proportions-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="subsec-inference-difference-proportions-4" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">111</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Employee Empowerment.</span>
 </h3></summary>
 <article class="example example-like knowl__content">
-<div class="para" id="subsec-inference-difference-proportions-3-2">ArmCo management at the Midwest plant decided to initiate a number of policies to respond to suggestions from employees who felt ignored by upper management.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-difference-proportions-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="introduction" id="subsec-inference-difference-proportions-4-2">
+<div class="para" id="subsec-inference-difference-proportions-4-2-1">ArmCo management at the Midwest plant decided to initiate a number of policies to respond to suggestions from employees who felt ignored by upper management.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-difference-proportions-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="subsec-inference-difference-proportions-3-3">To check the policies’ effectiveness, they randomly selected 100 employees from their Midwest plant and 300 employees from other plants and asked them to fill out a questionnaire six months after implementing the new policies at the Midwest plant.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-difference-proportions-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-inference-difference-proportions-4-2-2">To check the policies’ effectiveness, they randomly selected 100 employees from their Midwest plant and 300 employees from other plants and asked them to fill out a questionnaire six months after implementing the new policies at the Midwest plant.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-difference-proportions-4-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para logical" id="subsec-inference-difference-proportions-3-4">
+<div class="para logical" id="subsec-inference-difference-proportions-4-2-3">
 <div class="para">The Yes/No survey contained two questions:</div>
-<ol class="decimal" id="subsec-inference-difference-proportions-3-4-1">
-<li id="subsec-inference-difference-proportions-3-4-1-1">
-<div class="para" id="subsec-inference-difference-proportions-3-4-1-1-1">Management at Midwest plant is responsive to employee suggestions for improvements.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-difference-proportions-3-4-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<ol class="decimal" id="subsec-inference-difference-proportions-4-2-3-1">
+<li id="subsec-inference-difference-proportions-4-2-3-1-1">
+<div class="para" id="subsec-inference-difference-proportions-4-2-3-1-1-1">Management at your plant is responsive to employee suggestions for improvements.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-difference-proportions-4-2-3-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#subsec-inference-difference-proportions-3-4-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#subsec-inference-difference-proportions-4-2-3-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
 </li>
-<li id="subsec-inference-difference-proportions-3-4-1-2">
-<div class="para" id="subsec-inference-difference-proportions-3-4-1-2-1">Management at Midwest plant is more responsive to suggestions than it used to be.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-difference-proportions-3-4-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<li id="subsec-inference-difference-proportions-4-2-3-1-2">
+<div class="para" id="subsec-inference-difference-proportions-4-2-3-1-2-1">Management at your plant is more responsive to suggestions than it used to be.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-difference-proportions-4-2-3-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#subsec-inference-difference-proportions-3-4-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#subsec-inference-difference-proportions-4-2-3-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
 </li>
 </ol>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-difference-proportions-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-difference-proportions-4-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="subsec-inference-difference-proportions-3-5">
-<em class="emphasis">Objective:</em> To use a test for the difference between proportions to see whether employees appreciate the new suggestions program.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-difference-proportions-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-inference-difference-proportions-4-2-4">
+<a class="external" href="external/sheets/Employee_Empowerment.xlsx" target="_blank"><code class="code-inline tex2jax_ignore">external/sheets/Employee_Empowerment.xlsx</code></a><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-difference-proportions-4-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 66: Employee Empowerment"><a tabindex="-1" href="#subsec-inference-difference-proportions-3" title="Copy heading and permalink for Example 66: Employee Empowerment" aria-label="Copy heading and permalink for Example 66: Employee Empowerment">🔗</a></div>
-</article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection: Inference about the Difference in Proportions Between two Populations"><a tabindex="-1" href="#subsec-inference-difference-proportions" title="Copy heading and permalink for Subsection: Inference about the Difference in Proportions Between two Populations" aria-label="Copy heading and permalink for Subsection: Inference about the Difference in Proportions Between two Populations">🔗</a></div>
-</section><div class="autopermalink" aria-hidden="true" data-description="Section: Additional Examples"><a tabindex="-1" href="#sec-week6-additional-examples" title="Copy heading and permalink for Section: Additional Examples" aria-label="Copy heading and permalink for Section: Additional Examples">🔗</a></div>
+<div class="para" id="subsec-inference-difference-proportions-4-2-5">
+<em class="emphasis">Objective:</em> For each of the two survey items, test the hypothesis that the proportion of employees at the Midwest plant’s who responded Yes to the question is greater than the corresponding proportion of employees from other plants.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-difference-proportions-4-2-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<details id="subsec-inference-difference-proportions-4-3" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="subsec-inference-difference-proportions-4-3-1">
+<a class="external" href="external/sheets/Employee_Empowerment_Solutions.xlsx" target="_blank"><code class="code-inline tex2jax_ignore">external/sheets/Employee_Empowerment_Solutions.xlsx</code></a><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-difference-proportions-4-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-inference-difference-proportions-4-3-2">
+<div class="para">Let the Midwest plant be population 1, and the other plants be population 2.</div>
+<ul class="disc" id="subsec-inference-difference-proportions-4-3-2-1">
+<li id="subsec-inference-difference-proportions-4-3-2-1-1">
+<div class="para" id="subsec-inference-difference-proportions-4-3-2-1-1-1">Item 1:  In our sample, <span class="process-math">\(39\%\)</span> from the Midwest plant answered “Yes” on the first question, and <span class="process-math">\(31\%\)</span> from the other plants answered “Yes” on the first question.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-difference-proportions-4-3-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-inference-difference-proportions-4-3-2-1-1-2">
+<div class="para">So we want to do the hypothesis test below:</div>
+<div class="displaymath process-math" id="subsec-inference-difference-proportions-4-3-2-1-1-2-1">
+\begin{equation*}
+H_0:\;\; p_1\leq p_2\\
+H_a:\;\; p_1\gt p_2
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-difference-proportions-4-3-2-1-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-inference-difference-proportions-4-3-2-1-1-3">
+<div class="para">This is equivalent to:</div>
+<div class="displaymath process-math" id="subsec-inference-difference-proportions-4-3-2-1-1-3-1">
+\begin{equation*}
+H_0:\;\; p_1-p_2\leq 0\\
+H_a:\;\; p_1-p_2\gt 0
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-difference-proportions-4-3-2-1-1-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-inference-difference-proportions-4-3-2-1-1-4">In the Excel file with the solutions linked above, we can see that the p-value for this test is approximately <span class="process-math">\(0.07\text{.}\)</span>  Since this <span class="process-math">\(\text{p-value}\gt\alpha\text{,}\)</span> we fail to reject the null hypothesis.  So we do not have enough evidence to conclude that a higher percentage of employees at the Midwest plant think that management is responsive to employee suggestions for improvements compared to the percentage of employees at other plants.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-difference-proportions-4-3-2-1-1-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-inference-difference-proportions-4-3-2-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="subsec-inference-difference-proportions-4-3-2-1-2">
+<div class="para" id="subsec-inference-difference-proportions-4-3-2-1-2-1">Item 2:  In our sample, <span class="process-math">\(68\%\)</span> from the Midwest plant answered “Yes” on the second question, and <span class="process-math">\(53\%\)</span> from the other plants answered “Yes” on the second question.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-difference-proportions-4-3-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-inference-difference-proportions-4-3-2-1-2-2">
+<div class="para">So we want to do the hypothesis test below:</div>
+<div class="displaymath process-math" id="subsec-inference-difference-proportions-4-3-2-1-2-2-1">
+\begin{equation*}
+H_0:\;\; p_1\leq p_2\\
+H_a:\;\; p_1\gt p_2
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-difference-proportions-4-3-2-1-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-inference-difference-proportions-4-3-2-1-2-3">
+<div class="para">This is equivalent to:</div>
+<div class="displaymath process-math" id="subsec-inference-difference-proportions-4-3-2-1-2-3-1">
+\begin{equation*}
+H_0:\;\; p_1-p_2\leq 0\\
+H_a:\;\; p_1-p_2\gt 0
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-difference-proportions-4-3-2-1-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-inference-difference-proportions-4-3-2-1-2-4">In the Excel file with the solutions linked above, we can see that the p-value for this test is approximately <span class="process-math">\(0.009\text{.}\)</span>  Since this <span class="process-math">\(\text{p-value}\lt\alpha\text{,}\)</span> we reject the null hypothesis.  So we do have enough evidence to conclude that a higher percentage of employees at the Midwest plant think that management is more responsive to suggestions than it used to be compared to the percentage of employees at other plants.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-difference-proportions-4-3-2-1-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-inference-difference-proportions-4-3-2-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-inference-difference-proportions-4-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Answer 111.1"><a tabindex="-1" href="#subsec-inference-difference-proportions-4-3" title="Copy heading and permalink for Answer 111.1" aria-label="Copy heading and permalink for Answer 111.1">🔗</a></div>
+</div></details><div class="autopermalink" aria-hidden="true" data-description="Example 111: Employee Empowerment"><a tabindex="-1" href="#subsec-inference-difference-proportions-4" title="Copy heading and permalink for Example 111: Employee Empowerment" aria-label="Copy heading and permalink for Example 111: Employee Empowerment">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection: Inference about the Difference in Proportions between Two Populations"><a tabindex="-1" href="#subsec-inference-difference-proportions" title="Copy heading and permalink for Subsection: Inference about the Difference in Proportions between Two Populations" aria-label="Copy heading and permalink for Subsection: Inference about the Difference in Proportions between Two Populations">🔗</a></div>
+</section><div class="autopermalink" aria-hidden="true" data-description="Section: Hypothesis Test Examples"><a tabindex="-1" href="#sec-week6-additional-examples" title="Copy heading and permalink for Section: Hypothesis Test Examples" aria-label="Copy heading and permalink for Section: Hypothesis Test Examples">🔗</a></div>
 </section>
 </div>
 <div id="ptx-content-footer" class="ptx-content-footer">

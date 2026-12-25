@@ -14,7 +14,7 @@
 <!--******************************************-->
 <head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-<title>Chapter 3:  Finding Relationships among Variables</title>
+<title>Chapter 3:  Finding Relationships between Variables</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
@@ -58,14 +58,14 @@ eBookConfig.allow_pairs = false;
 eBookConfig.enableScratchAC = false;
 eBookConfig.build_info = "";
 eBookConfig.python3 = null;
-eBookConfig.runestone_version = '8.4.6';
+eBookConfig.runestone_version = '8.4.8';
 eBookConfig.jobehost = '';
 eBookConfig.proxyuri_runs = '';
 eBookConfig.proxyuri_files = '';
 eBookConfig.enable_chatcodes =  false;
 </script>
 <!--*** Runestone Services ***-->
-<script src="_static/prefix-runtime.1efc9cb8a1f8a2d7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.aca9c30d77eb9bbd.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/prefix-runtime.192da8b8aa8af17e.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.e435badf01969432.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.7bf230f34dbe9689.css">
 <script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script defer src="https://cdn.jsdelivr.net/npm/@doenet/standalone@latest/coordinator.js" data-iframe-selector="iframe[data-doenet-coordinate]" data-max-live-viewers="3" data-max-concurrent-boots="2" data-shared-core-workers="true"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
 </script>
 </head>
@@ -146,7 +146,7 @@ eBookConfig.enable_chatcodes =  false;
 </ul>
 </li>
 <li class="toc-item toc-section contains-active">
-<div class="toc-title-box"><a href="sec-chapter3.html" class="internal"><span class="title">Chapter 3:  Finding Relationships among Variables</span></a></div>
+<div class="toc-title-box"><a href="sec-chapter3.html" class="internal"><span class="title">Chapter 3:  Finding Relationships between Variables</span></a></div>
 <ul class="structural toc-item-list active" id="ptx-toc-group-sec-chapter3">
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter3.html#subsec-relationships-categorical" class="internal"><span class="title">Relationships between Categorical Variables</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter3.html#subsec-relationships-categorical-numerical" class="internal"><span class="title">Relationships between Categorical Variables and a Numerical Variable</span></a></div></li>
@@ -167,9 +167,12 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter6.html#subsec-discrete-continuous" class="internal"><span class="title">Discrete and Continuous Random Variables</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter6.html#subsec-cont-dist" class="internal"><span class="title">Continuous Distributions and Density Functions</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter6.html#subsec-normal-dist" class="internal"><span class="title">The Normal Distribution</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter6.html#subsec-central-limit-theorem" class="internal"><span class="title">Central Limit Theorem</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter6.html#subsec-random-variable" class="internal"><span class="title">The Probability Distribution of a Random Variable</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter6.html#subsec-binomial" class="internal"><span class="title">The Binomial Distribution</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter6.html#subsec-poisson-exponential" class="internal"><span class="title">The Poisson and Exponential Distributions</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter6.html#subsec-exponential-distribution" class="internal"><span class="title">Exponential Distribution</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter6.html#subsec-conclusion" class="internal"><span class="title">Conclusion</span></a></div></li>
 </ul>
 </li>
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-week2-additional-examples.html" class="internal"><span class="title">Additional Examples</span></a></div></li>
@@ -182,20 +185,25 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec-chapter8.html" class="internal"><span class="title">Chapter 8:  Statistical Inference</span></a></div>
 <ul id="ptx-toc-group-sec-chapter8" class="structural toc-item-list">
-<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter8.html#subsec-sampling" class="internal"><span class="title">Sampling</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter8.html#subsec-sampling" class="internal"><span class="title">Random Sampling</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter8.html#subsec-sampling-distributions" class="internal"><span class="title">Sampling Distributions</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter8.html#subsec-Students-t-distribution" class="internal"><span class="title">T-Distribution</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter8.html#subsec-statistical-inference" class="internal"><span class="title">Statistical Inference</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter8.html#subsec-logic-hyp-testing" class="internal"><span class="title">The Logic of Hypothesis Testing</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter8.html#subsec-hyp-test-error" class="internal"><span class="title"></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter8.html#subsec-Sigificance-Level-and-Rejection-Region" class="internal"><span class="title">Sigificance Level and Rejection Region</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter8.html#subsec-significance-from-p-values" class="internal"><span class="title">Significance from p-values</span></a></div></li>
 </ul>
 </li>
 <li class="toc-item toc-section">
-<div class="toc-title-box"><a href="sec-week6-additional-examples.html" class="internal"><span class="title">Additional Examples</span></a></div>
+<div class="toc-title-box"><a href="sec-week6-additional-examples.html" class="internal"><span class="title">Hypothesis Test Examples</span></a></div>
 <ul id="ptx-toc-group-sec-week6-additional-examples" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-week6-additional-examples.html#subsec-steps-hypothesis" class="internal"><span class="title">Steps in a Statistical Hypothesis Test</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-week6-additional-examples.html#subsec-tails" class="internal"><span class="title">Tails of a hypothesis test</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-week6-additional-examples.html#subsec-inference-mean" class="internal"><span class="title">Inference about a Population Mean</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-week6-additional-examples.html#subsec-inference-two-means" class="internal"><span class="title">Inference about the Difference of Two Means</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-week6-additional-examples.html#subsec-inference-proportions" class="internal"><span class="title">Inference for Proportions</span></a></div></li>
-<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-week6-additional-examples.html#subsec-inference-difference-proportions" class="internal"><span class="title">Inference about the Difference in Proportions Between two Populations</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-week6-additional-examples.html#subsec-inference-difference-proportions" class="internal"><span class="title">Inference about the Difference in Proportions between Two Populations</span></a></div></li>
 </ul>
 </li>
 </ul>
@@ -214,8 +222,12 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter9.html#subsec-scatterplots-unequal-variance" class="internal"><span class="title">Scatterplots:  Unequal Variance</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter9.html#subsec-scatterplots-no-relationship" class="internal"><span class="title">Scatterplots:  No Relationship</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter9.html#subsec-simple-regression" class="internal"><span class="title">Linear Regression</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter9.html#subsec-standard-error" class="internal"><span class="title">Standard Error of Estimate</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter9.html#subsec-R-Square" class="internal"><span class="title">The Percentage of Variation:  R-Square</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter9.html#subsec-multiple-regression" class="internal"><span class="title">Multiple Regression</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter9.html#subsec-modeling-possibilities" class="internal"><span class="title">Modeling Possibilities</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter9.html#subsec-dummy-variables" class="internal"><span class="title">Dummy Variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-chapter9.html#subsec-nonlinear-transformations" class="internal"><span class="title">Nonlinear Transformations</span></a></div></li>
 </ul>
 </li>
 <li class="toc-item toc-section">
@@ -230,181 +242,388 @@ eBookConfig.enable_chatcodes =  false;
 <main class="ptx-main"><div id="ptx-content" class="ptx-content">
 <section class="section" id="sec-chapter3">
 <h1 class="heading hide-type">
-<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Chapter 3:  Finding Relationships among Variables</span>
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Chapter 3:  Finding Relationships between Variables</span>
 </h1>
 <section class="subsection" id="subsec-relationships-categorical">
 <h2 class="heading hide-type">
 <span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Relationships between Categorical Variables</span>
 </h2>
-<article class="definition definition-like" id="def-crosstabs"><h3 class="heading">
-<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">37</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
-</h3>
-<div class="para" id="def-crosstabs-1-1">definition of crosstabs/contingency table....<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-crosstabs-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para logical" id="subsec-relationships-categorical-2">
+<div class="para">The most meaningful way to examine relationships between two categorical variables is with counts and corresponding charts of the counts.</div>
+<ul class="disc" id="subsec-relationships-categorical-2-1">
+<li id="subsec-relationships-categorical-2-1-1">
+<div class="para" id="subsec-relationships-categorical-2-1-1-1">You can find counts of the categories of either variable separately, as well as counts of the joint categories of the two variables<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Definition 37"><a tabindex="-1" href="#def-crosstabs" title="Copy heading and permalink for Definition 37" aria-label="Copy heading and permalink for Definition 37">🔗</a></div>
-</article>
-<details id="subsec-relationships-categorical-3" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-categorical-2-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="subsec-relationships-categorical-2-1-2">
+<div class="para" id="subsec-relationships-categorical-2-1-2-1">Corresponding percentages of totals and charts help tell the story.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-categorical-2-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-relationships-categorical-3">It is customary to display all such counts in a table called a <em class="emphasis">crosstabs</em> (for crosstabulations).  This is also sometimes called a <em class="emphasis">contingency table</em> (or a <em class="emphasis">pivot table</em> in Excel).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="subsec-relationships-categorical-4" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
 <span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">38</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Relationship between [insert and insert].</span>
 </h3></summary>
 <article class="example example-like knowl__content">
-<div class="para" id="subsec-relationships-categorical-3-2">Insert an Excel example creating a contingency table.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="introduction" id="subsec-relationships-categorical-4-2">
+<div class="para" id="subsec-relationships-categorical-4-2-1">The file linked below lists the smoking and drinking habits of 8761 adults.  (This is fictional data.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 38: Relationship between [insert and insert]"><a tabindex="-1" href="#subsec-relationships-categorical-3" title="Copy heading and permalink for Example 38: Relationship between [insert and insert]" aria-label="Copy heading and permalink for Example 38: Relationship between [insert and insert]">🔗</a></div>
+<div class="para" id="subsec-relationships-categorical-4-2-2">[insert Excel file!]<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-4-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-relationships-categorical-4-2-3">
+<div class="para">We code each person in this dataset into one of three smoking and drinking categories:</div>
+<ul class="disc" id="subsec-relationships-categorical-4-2-3-1">
+<li id="subsec-relationships-categorical-4-2-3-1-1">
+<div class="para" id="subsec-relationships-categorical-4-2-3-1-1-1">Smoking:  nonsmoker (NS), occasional smoker (OS), and heavy smoker (HS)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-4-2-3-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-categorical-4-2-3-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="subsec-relationships-categorical-4-2-3-1-2">
+<div class="para" id="subsec-relationships-categorical-4-2-3-1-2-1">Drinking:  nondrinker (ND), occasional drinker (OD), and heavy drinker (HD)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-4-2-3-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-categorical-4-2-3-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-4-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-relationships-categorical-4-2-4">Use a crosstabs to explore the relationship between smoking and drinking.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-4-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<details id="subsec-relationships-categorical-4-3" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="subsec-relationships-categorical-4-3-1">[include solutions....]<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-4-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Answer 38.1"><a tabindex="-1" href="#subsec-relationships-categorical-4-3" title="Copy heading and permalink for Answer 38.1" aria-label="Copy heading and permalink for Answer 38.1">🔗</a></div>
+</div></details><div class="autopermalink" aria-hidden="true" data-description="Example 38: Relationship between [insert and insert]"><a tabindex="-1" href="#subsec-relationships-categorical-4" title="Copy heading and permalink for Example 38: Relationship between [insert and insert]" aria-label="Copy heading and permalink for Example 38: Relationship between [insert and insert]">🔗</a></div>
 </article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection: Relationships between Categorical Variables"><a tabindex="-1" href="#subsec-relationships-categorical" title="Copy heading and permalink for Subsection: Relationships between Categorical Variables" aria-label="Copy heading and permalink for Subsection: Relationships between Categorical Variables">🔗</a></div>
 </section>
 <section class="subsection" id="subsec-relationships-categorical-numerical">
 <h2 class="heading hide-type">
 <span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Relationships between Categorical Variables and a Numerical Variable</span>
 </h2>
-<div class="para" id="subsec-relationships-categorical-numerical-2">...comparison problem....<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-relationships-categorical-numerical-2">The <em class="emphasis">comparison problem</em> is one of the most important problems in statistical analysis.  It occurs whenever you want to compare a numerical measure across two or more subpopulations.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<details id="subsec-relationships-categorical-numerical-3" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<div class="para logical" id="subsec-relationships-categorical-numerical-3">
+<div class="para">Examples:</div>
+<ul class="disc" id="subsec-relationships-categorical-numerical-3-1">
+<li id="subsec-relationships-categorical-numerical-3-1-1">
+<div class="para" id="subsec-relationships-categorical-numerical-3-1-1-1">The subpopulations are males and females, and the numerical measure is salary.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-3-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-3-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="subsec-relationships-categorical-numerical-3-1-2">
+<div class="para" id="subsec-relationships-categorical-numerical-3-1-2-1">The subpopulations are different regions of the country, and the numerical measure is the cost of living.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-3-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-3-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="subsec-relationships-categorical-numerical-3-1-3">
+<div class="para" id="subsec-relationships-categorical-numerical-3-1-3-1">The subpopulations are different days of the week, and the numerical measure is the number of customers going to a particular fast-food chain.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-3-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-3-1-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="subsec-relationships-categorical-numerical-4" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
 <span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">39</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Baseball Salaries.</span>
 </h3></summary>
 <article class="example example-like knowl__content">
-<div class="para logical" id="subsec-relationships-categorical-numerical-3-2">
+<div class="introduction" id="subsec-relationships-categorical-numerical-4-2">
+<div class="para logical" id="subsec-relationships-categorical-numerical-4-2-1">
 <div class="para">The file Baseball Salaries 2022 Extra.xlsx contains several extra categorical variables in addition to the salary data examined in the previous chapter.</div>
-<ul class="disc" id="subsec-relationships-categorical-numerical-3-2-1">
-<li id="subsec-relationships-categorical-numerical-3-2-1-1">
-<div class="para" id="subsec-relationships-categorical-numerical-3-2-1-1-1">Position (Pitcher, Catcher, 1st-3rd Baseman, Des. Hitter, Shortstop or Outfielder)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-3-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<ul class="disc" id="subsec-relationships-categorical-numerical-4-2-1-1">
+<li id="subsec-relationships-categorical-numerical-4-2-1-1-1">
+<div class="para" id="subsec-relationships-categorical-numerical-4-2-1-1-1-1">Position (Pitcher, Catcher, 1st-3rd Baseman, Des. Hitter, Shortstop or Outfielder)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-4-2-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-3-2-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-4-2-1-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
-<li id="subsec-relationships-categorical-numerical-3-2-1-2">
-<div class="para" id="subsec-relationships-categorical-numerical-3-2-1-2-1">Pitcher<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-3-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<li id="subsec-relationships-categorical-numerical-4-2-1-1-2">
+<div class="para" id="subsec-relationships-categorical-numerical-4-2-1-1-2-1">Pitcher<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-4-2-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-3-2-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-4-2-1-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
-<li id="subsec-relationships-categorical-numerical-3-2-1-3">
-<div class="para" id="subsec-relationships-categorical-numerical-3-2-1-3-1">League (American or National)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-3-2-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<li id="subsec-relationships-categorical-numerical-4-2-1-1-3">
+<div class="para" id="subsec-relationships-categorical-numerical-4-2-1-1-3-1">League (American or National)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-4-2-1-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-3-2-1-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-4-2-1-1-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
-<li id="subsec-relationships-categorical-numerical-3-2-1-4">
-<div class="para" id="subsec-relationships-categorical-numerical-3-2-1-4-1">Division (National West, American East, etc.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-3-2-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<li id="subsec-relationships-categorical-numerical-4-2-1-1-4">
+<div class="para" id="subsec-relationships-categorical-numerical-4-2-1-1-4-1">Division (National West, American East, etc.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-4-2-1-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-3-2-1-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-4-2-1-1-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
-<li id="subsec-relationships-categorical-numerical-3-2-1-5">
-<div class="para" id="subsec-relationships-categorical-numerical-3-2-1-5-1">Yankees (if the team is the New York Yankees)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-3-2-1-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<li id="subsec-relationships-categorical-numerical-4-2-1-1-5">
+<div class="para" id="subsec-relationships-categorical-numerical-4-2-1-1-5-1">Yankees (if the team is the New York Yankees)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-4-2-1-1-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-3-2-1-5" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-4-2-1-1-5" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
-<li id="subsec-relationships-categorical-numerical-3-2-1-6">
-<div class="para" id="subsec-relationships-categorical-numerical-3-2-1-6-1">Playoff 2021 Team (if the team made it to the 2021 playoffs)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-3-2-1-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<li id="subsec-relationships-categorical-numerical-4-2-1-1-6">
+<div class="para" id="subsec-relationships-categorical-numerical-4-2-1-1-6-1">Playoff 2021 Team (if the team made it to the 2021 playoffs)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-4-2-1-1-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-3-2-1-6" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-4-2-1-1-6" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
-<li id="subsec-relationships-categorical-numerical-3-2-1-7">
-<div class="para" id="subsec-relationships-categorical-numerical-3-2-1-7-1">World Series 2021 Team (if the team made it to the 2021 World Series)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-3-2-1-7-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<li id="subsec-relationships-categorical-numerical-4-2-1-1-7">
+<div class="para" id="subsec-relationships-categorical-numerical-4-2-1-1-7-1">World Series 2021 Team (if the team made it to the 2021 World Series)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-4-2-1-1-7-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-3-2-1-7" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-4-2-1-1-7" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 </ul>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="subsec-relationships-categorical-numerical-3-3">
-<em class="emphasis">Objective:</em> To break down baseball salaries by various categorical variables.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-relationships-categorical-numerical-4-2-2">
+<em class="emphasis">Objective:</em> To break down baseball salaries by various categorical variables.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-4-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 39: Baseball Salaries"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-3" title="Copy heading and permalink for Example 39: Baseball Salaries" aria-label="Copy heading and permalink for Example 39: Baseball Salaries">🔗</a></div>
+</div>
+<details id="subsec-relationships-categorical-numerical-4-3" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="subsec-relationships-categorical-numerical-4-3-1">[insert solutions............]<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-4-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Answer 39.1"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-4-3" title="Copy heading and permalink for Answer 39.1" aria-label="Copy heading and permalink for Answer 39.1">🔗</a></div>
+</div></details><div class="autopermalink" aria-hidden="true" data-description="Example 39: Baseball Salaries"><a tabindex="-1" href="#subsec-relationships-categorical-numerical-4" title="Copy heading and permalink for Example 39: Baseball Salaries" aria-label="Copy heading and permalink for Example 39: Baseball Salaries">🔗</a></div>
 </article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection: Relationships between Categorical Variables and a Numerical Variable"><a tabindex="-1" href="#subsec-relationships-categorical-numerical" title="Copy heading and permalink for Subsection: Relationships between Categorical Variables and a Numerical Variable" aria-label="Copy heading and permalink for Subsection: Relationships between Categorical Variables and a Numerical Variable">🔗</a></div>
 </section>
 <section class="subsection" id="subsec-relationships-numeric">
 <h2 class="heading hide-type">
 <span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Relationships between Numeric Variables</span>
 </h2>
+<div class="para" id="subsec-relationships-numeric-2">To study relationships among numeric variables, a new type of chart, called a <em class="emphasis">scatterplot</em>, and two new summary measures, <em class="emphasis">correlation</em>, and <em class="emphasis">covariance</em>, are used.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-relationships-numeric-3">These measures can be applied to any variables that are displayed numerically.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-relationships-numeric-4">However, they are appropriate only for truly numerical variables, not for categorical variables that have been coded numerically.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
 <article class="definition definition-like" id="def-scatterplot"><h3 class="heading">
 <span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">40</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h3>
-<div class="para" id="def-scatterplot-1-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-scatterplot-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
+<div class="para logical" id="def-scatterplot-1-1">
+<div class="para">A <em class="emphasis">scatterplot</em> is a scatter of points, where each point denotes the values of an observation for two selected variables.</div>
+<ul class="disc" id="def-scatterplot-1-1-2">
+<li id="def-scatterplot-1-1-2-1">
+<div class="para" id="def-scatterplot-1-1-2-1-1">It is a graphical method for detecting relationships between two numerical variables.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-scatterplot-1-1-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-scatterplot-1-1-2-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="def-scatterplot-1-1-2-2">
+<div class="para" id="def-scatterplot-1-1-2-2-1">The two variables are often labeled generically as <span class="process-math">\(X\)</span> and <span class="process-math">\(Y\text{,}\)</span> so a scatterplot is sometimes called an <em class="emphasis">X-Y chart</em>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-scatterplot-1-1-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-scatterplot-1-1-2-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="def-scatterplot-1-1-2-3">
+<div class="para" id="def-scatterplot-1-1-2-3-1">The purpose of a scatterplot is to make a relationship (or the lack of it) apparent.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-scatterplot-1-1-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-scatterplot-1-1-2-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-scatterplot-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
 <div class="autopermalink" aria-hidden="true" data-description="Definition 40"><a tabindex="-1" href="#def-scatterplot" title="Copy heading and permalink for Definition 40" aria-label="Copy heading and permalink for Definition 40">🔗</a></div>
 </article>
-<details id="subsec-relationships-numeric-3" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<details id="subsec-relationships-numeric-6" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
 <span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">41</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Golf Statistics on the PGA tour.</span>
 </h3></summary>
 <article class="example example-like knowl__content">
-<div class="para" id="subsec-relationships-numeric-3-2">We imported 2003–2017 yearly statistics on the top 200 Professional Golf Association (PGA) Tour golf players into the file Golf Stats.xlsx.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="introduction" id="subsec-relationships-numeric-6-2">
+<div class="para" id="subsec-relationships-numeric-6-2-1">We imported 2003-2017 yearly statistics on the top 200 Professional Golf Association (PGA) Tour golf players into the file Golf Stats.xlsx.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="subsec-relationships-numeric-3-3">The file includes yearly observations including age, earnings, events played, rounds played, 36-hole cuts made, top 10s, wins, statistics about efficiency in the various parts of the game (driving, putting, greens in regulation (GIR), and sand saves), as well as about hole scores (eagles, birdies, pars, and bogies.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-relationships-numeric-6-2-2">The file includes yearly observations including age, earnings, events played, rounds played, 36-hole cuts made, top 10s, wins, statistics about efficiency in the various parts of the game (driving, putting, greens in regulation (GIR), and sand saves), as well as about hole scores (eagles, birdies, pars, and bogies.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-6-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="subsec-relationships-numeric-3-4">
-<em class="emphasis">Objective:</em> To use scatterplots in search of relationships in the golf data.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-relationships-numeric-6-2-3">
+<em class="emphasis">Objective:</em> To use scatterplots in search of relationships in the golf data.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-6-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para logical" id="subsec-relationships-numeric-3-5">
+<div class="para logical" id="subsec-relationships-numeric-6-2-4">
 <div class="para">We want to explore possible relationships in the data by answering these questions:</div>
-<ul class="disc" id="subsec-relationships-numeric-3-5-1">
-<li id="subsec-relationships-numeric-3-5-1-1">
-<div class="para" id="subsec-relationships-numeric-3-5-1-1-1">Do younger players play more events?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-3-5-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<ul class="disc" id="subsec-relationships-numeric-6-2-4-1">
+<li id="subsec-relationships-numeric-6-2-4-1-1">
+<div class="para" id="subsec-relationships-numeric-6-2-4-1-1-1">Do younger players play more events?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-6-2-4-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-numeric-3-5-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-numeric-6-2-4-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
-<li id="subsec-relationships-numeric-3-5-1-2">
-<div class="para" id="subsec-relationships-numeric-3-5-1-2-1">Are earnings related to age?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-3-5-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<li id="subsec-relationships-numeric-6-2-4-1-2">
+<div class="para" id="subsec-relationships-numeric-6-2-4-1-2-1">Are earnings related to age?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-6-2-4-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-numeric-3-5-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-numeric-6-2-4-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
-<li id="subsec-relationships-numeric-3-5-1-3">
-<div class="para" id="subsec-relationships-numeric-3-5-1-3-1">Which is most strongly related to earnings:  driving, putting, or greens in regulation?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-3-5-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<li id="subsec-relationships-numeric-6-2-4-1-3">
+<div class="para" id="subsec-relationships-numeric-6-2-4-1-3-1">Which is most strongly related to earnings:  driving, putting, or greens in regulation?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-6-2-4-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-numeric-3-5-1-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-numeric-6-2-4-1-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
-<li id="subsec-relationships-numeric-3-5-1-4">
-<div class="para" id="subsec-relationships-numeric-3-5-1-4-1">Do the answers to these questions remain the same from year to year?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-3-5-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<li id="subsec-relationships-numeric-6-2-4-1-4">
+<div class="para" id="subsec-relationships-numeric-6-2-4-1-4-1">Do the answers to these questions remain the same from year to year?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-6-2-4-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-numeric-3-5-1-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-numeric-6-2-4-1-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 </ul>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-6-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 41: Golf Statistics on the PGA tour"><a tabindex="-1" href="#subsec-relationships-numeric-3" title="Copy heading and permalink for Example 41: Golf Statistics on the PGA tour" aria-label="Copy heading and permalink for Example 41: Golf Statistics on the PGA tour">🔗</a></div>
+</div>
+<details id="subsec-relationships-numeric-6-3" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Answer</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="subsec-relationships-numeric-6-3-1">[insert solutions....]<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-6-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Answer 41.1"><a tabindex="-1" href="#subsec-relationships-numeric-6-3" title="Copy heading and permalink for Answer 41.1" aria-label="Copy heading and permalink for Answer 41.1">🔗</a></div>
+</div></details><div class="autopermalink" aria-hidden="true" data-description="Example 41: Golf Statistics on the PGA tour"><a tabindex="-1" href="#subsec-relationships-numeric-6" title="Copy heading and permalink for Example 41: Golf Statistics on the PGA tour" aria-label="Copy heading and permalink for Example 41: Golf Statistics on the PGA tour">🔗</a></div>
 </article></details>
-<article class="definition definition-like" id="def-trend-lines"><h3 class="heading">
-<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">42</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
-</h3>
-<div class="para" id="def-trend-lines-1-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-trend-lines-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
-<div class="autopermalink" aria-hidden="true" data-description="Definition 42"><a tabindex="-1" href="#def-trend-lines" title="Copy heading and permalink for Definition 42" aria-label="Copy heading and permalink for Definition 42">🔗</a></div>
-</article>
-<details id="subsec-relationships-numeric-5" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
-<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">43</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+<div class="para logical" id="subsec-relationships-numeric-7">
+<div class="para">Once you have a scatterplot, Excel enables you to superimpose one of several trend lines on the scatterplot.</div>
+<ul class="disc" id="subsec-relationships-numeric-7-1">
+<li id="subsec-relationships-numeric-7-1-1">
+<div class="para" id="subsec-relationships-numeric-7-1-1-1">A trend line is a line or curve that “fits” the scatter as well as possible.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-7-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-numeric-7-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="subsec-relationships-numeric-7-1-2">
+<div class="para" id="subsec-relationships-numeric-7-1-2-1">This could be a straight line, or it could be one of several types of curves.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-7-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-numeric-7-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-relationships-numeric-8">
+<div class="para">To add a trend line to a scatterplot, follow these steps:</div>
+<ul class="disc" id="subsec-relationships-numeric-8-1">
+<li id="subsec-relationships-numeric-8-1-1">
+<div class="para" id="subsec-relationships-numeric-8-1-1-1">right-click on any point in the chart,<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-8-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-numeric-8-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="subsec-relationships-numeric-8-1-2">
+<div class="para" id="subsec-relationships-numeric-8-1-2-1">select “Add Trendline” and<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-8-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-numeric-8-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="subsec-relationships-numeric-8-1-3">
+<div class="para" id="subsec-relationships-numeric-8-1-3-1">when the “Trendline Options” dialog box opens, select the type of curve fit you intent to display.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-8-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-relationships-numeric-8-1-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="subsec-relationships-numeric-9" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">42</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h3></summary>
-<article class="example example-like knowl__content"><div class="autopermalink" aria-hidden="true" data-description="Example 43"><a tabindex="-1" href="#subsec-relationships-numeric-5" title="Copy heading and permalink for Example 43" aria-label="Copy heading and permalink for Example 43">🔗</a></div>
+<article class="example example-like knowl__content"><div class="autopermalink" aria-hidden="true" data-description="Example 42"><a tabindex="-1" href="#subsec-relationships-numeric-9" title="Copy heading and permalink for Example 42" aria-label="Copy heading and permalink for Example 42">🔗</a></div>
 </article></details>
-<article class="definition definition-like" id="def-correlation-covariance"><h3 class="heading">
-<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">44</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+<article class="definition definition-like" id="def-cov-correl"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">43</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h3>
-<div class="para" id="def-correlation-covariance-1-1"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-correlation-covariance-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
-<div class="autopermalink" aria-hidden="true" data-description="Definition 44"><a tabindex="-1" href="#def-correlation-covariance" title="Copy heading and permalink for Definition 44" aria-label="Copy heading and permalink for Definition 44">🔗</a></div>
+<div class="para logical" id="def-cov-correl-1-1">
+<ul class="disc" id="def-cov-correl-1-1-1">
+<li id="def-cov-correl-1-1-1-1">
+<div class="para logical" id="def-cov-correl-1-1-1-1-1">
+<div class="para">
+<em class="emphasis">sample covariance:</em>  measures the direction of the linear relationship between two variables</div>
+<div class="displaymath process-math" id="def-cov-correl-1-1-1-1-1-2">
+\begin{equation*}
+\text{In Excel:  COVARIANCE.S}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-cov-correl-1-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="def-cov-correl-1-1-1-1-2">The covariance between <span class="process-math">\(X\)</span> and <span class="process-math">\(Y\text{,}\)</span> denoted by Covar(X,Y), is given by<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-cov-correl-1-1-1-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="def-cov-correl-1-1-1-1-3">
+<div class="displaymath process-math" id="def-cov-correl-1-1-1-1-3-1">
+\begin{equation*}
+\text{Covar(X,Y)}=\frac{\sum_{i=1}^n (X_i-\bar{X})(Y_i-\bar{Y})}{n-1} 
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-cov-correl-1-1-1-1-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<ul class="circle" id="def-cov-correl-1-1-1-1-4">
+<li id="def-cov-correl-1-1-1-1-4-1">
+<div class="para" id="def-cov-correl-1-1-1-1-4-1-1">Covariance is essentially an average of products of deviations from means.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-cov-correl-1-1-1-1-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-cov-correl-1-1-1-1-4-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="def-cov-correl-1-1-1-1-4-2">
+<div class="para" id="def-cov-correl-1-1-1-1-4-2-1">Covariance has a serious limitation as a descriptive measure because it is very sensititve to the units in which <span class="process-math">\(X\)</span> and <span class="process-math">\(Y\)</span> are measured.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-cov-correl-1-1-1-1-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-cov-correl-1-1-1-1-4-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-cov-correl-1-1-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="def-cov-correl-1-1-1-2">
+<div class="para logical" id="def-cov-correl-1-1-1-2-1">
+<div class="para">
+<em class="emphasis">sample correlation coefficient:</em>  measures <em class="emphasis">both</em> the strength and direction of the linear relationship between two variables</div>
+<div class="displaymath process-math" id="def-cov-correl-1-1-1-2-1-3">
+\begin{equation*}
+\text{In Excel:  CORREL}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-cov-correl-1-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="def-cov-correl-1-1-1-2-2">
+<div class="para">The correlation between <span class="process-math">\(X\)</span> and <span class="process-math">\(Y\text{,}\)</span> denoted by Correl(X,Y), is given by</div>
+<div class="displaymath process-math" id="def-cov-correl-1-1-1-2-2-3">
+\begin{equation*}
+\text{Correl(X,Y)}=\frac{Covar(X,Y)}{\sigma_X\cdot \sigma_Y} 
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-cov-correl-1-1-1-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<ul class="circle" id="def-cov-correl-1-1-1-2-3">
+<li id="def-cov-correl-1-1-1-2-3-1">
+<div class="para" id="def-cov-correl-1-1-1-2-3-1-1">Correlation is a unitless quantity that is unaffected by the measurement scale.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-cov-correl-1-1-1-2-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-cov-correl-1-1-1-2-3-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="def-cov-correl-1-1-1-2-3-2">
+<div class="para" id="def-cov-correl-1-1-1-2-3-2-1">The correlation is always between <span class="process-math">\(-1\)</span> and <span class="process-math">\(1\text{.}\)</span>  The closer it is to either of these extremes, the closer the points in a scatterplot are to a straight line, either in the negative or positive direction.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-cov-correl-1-1-1-2-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-cov-correl-1-1-1-2-3-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def-cov-correl-1-1-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-cov-correl-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 43"><a tabindex="-1" href="#def-cov-correl" title="Copy heading and permalink for Definition 43" aria-label="Copy heading and permalink for Definition 43">🔗</a></div>
 </article>
-<details id="subsec-relationships-numeric-7" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<figure class="figure figure-like" id="figure-geogebra-correlation"><div class="interactive-iframe-container"><iframe id="geogebra-correlation" style="width:600px; height:333px; display: block; " src="geogebra-correlation-if.html"></iframe></div>
+<div class="interactive-iframe-container__opener"><a href="geogebra-correlation.html" title="Open in new tab" aria-label="Open in new tab" target="_blank"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe89e;</span></a></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">44<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Correlation (Made in GeoGebra by Zbynek Konecny)<div class="autopermalink" aria-hidden="true" data-description="Figure 44"><a tabindex="-1" href="#figure-geogebra-correlation" title="Copy heading and permalink for Figure 44" aria-label="Copy heading and permalink for Figure 44">🔗</a></div></figcaption>
+</figure>
+<details id="subsec-relationships-numeric-12" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
 <span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">45</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Golf Statistics (Continued).</span>
 </h3></summary>
 <article class="example example-like knowl__content">
-<div class="para" id="subsec-relationships-numeric-7-2">In the previous subsection, you saw how relationships between several of the golf variables can be detected with scatterplots.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-7-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-relationships-numeric-12-2">In the previous subsection, you saw how relationships between several of the golf variables can be detected with scatterplots.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-12-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para logical" id="subsec-relationships-numeric-7-3">
+<div class="para logical" id="subsec-relationships-numeric-12-3">
 <div class="para">Build a correlation table of each pair of golf variables using Excel’s functions CORREL and INDIRECT.  Follow these steps:</div>
-<ol class="decimal" id="subsec-relationships-numeric-7-3-1">
-<li id="subsec-relationships-numeric-7-3-1-1">
-<div class="para" id="subsec-relationships-numeric-7-3-1-1-1">Select all columns of variables to be correlated, including their variable names in the top row, and create range names with the Create from Selection button on the Formulas ribbon.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-7-3-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<ol class="decimal" id="subsec-relationships-numeric-12-3-1">
+<li id="subsec-relationships-numeric-12-3-1-1">
+<div class="para" id="subsec-relationships-numeric-12-3-1-1-1">Select all columns of variables to be correlated, including their variable names in the top row, and create range names with the Create from Selection button on the Formulas ribbon.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-12-3-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#subsec-relationships-numeric-7-3-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#subsec-relationships-numeric-12-3-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
 </li>
-<li id="subsec-relationships-numeric-7-3-1-2">
-<div class="para" id="subsec-relationships-numeric-7-3-1-2-1">Copy variable names to the top row and left column of your correlation table.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-7-3-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<li id="subsec-relationships-numeric-12-3-1-2">
+<div class="para" id="subsec-relationships-numeric-12-3-1-2-1">Copy variable names to the top row and left column of your correlation table.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-12-3-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#subsec-relationships-numeric-7-3-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#subsec-relationships-numeric-12-3-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
 </li>
-<li id="subsec-relationships-numeric-7-3-1-3">
-<div class="para" id="subsec-relationships-numeric-7-3-1-3-1">Create a copyable formula involving the CORREL and INDIRECT functions to calculate all correlations in the table.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-7-3-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<li id="subsec-relationships-numeric-12-3-1-3">
+<div class="para" id="subsec-relationships-numeric-12-3-1-3-1">Create a copyable formula involving the CORREL and INDIRECT functions to calculate all correlations in the table.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-12-3-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#subsec-relationships-numeric-7-3-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#subsec-relationships-numeric-12-3-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
 </li>
 </ol>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-7-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relationships-numeric-12-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 45: Golf Statistics (Continued)"><a tabindex="-1" href="#subsec-relationships-numeric-7" title="Copy heading and permalink for Example 45: Golf Statistics (Continued)" aria-label="Copy heading and permalink for Example 45: Golf Statistics (Continued)">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 45: Golf Statistics (Continued)"><a tabindex="-1" href="#subsec-relationships-numeric-12" title="Copy heading and permalink for Example 45: Golf Statistics (Continued)" aria-label="Copy heading and permalink for Example 45: Golf Statistics (Continued)">🔗</a></div>
 </article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection: Relationships between Numeric Variables"><a tabindex="-1" href="#subsec-relationships-numeric" title="Copy heading and permalink for Subsection: Relationships between Numeric Variables" aria-label="Copy heading and permalink for Subsection: Relationships between Numeric Variables">🔗</a></div>
-</section><div class="autopermalink" aria-hidden="true" data-description="Section: Chapter 3:  Finding Relationships among Variables"><a tabindex="-1" href="#sec-chapter3" title="Copy heading and permalink for Section: Chapter 3:  Finding Relationships among Variables" aria-label="Copy heading and permalink for Section: Chapter 3:  Finding Relationships among Variables">🔗</a></div>
+</section><div class="autopermalink" aria-hidden="true" data-description="Section: Chapter 3:  Finding Relationships between Variables"><a tabindex="-1" href="#sec-chapter3" title="Copy heading and permalink for Section: Chapter 3:  Finding Relationships between Variables" aria-label="Copy heading and permalink for Section: Chapter 3:  Finding Relationships between Variables">🔗</a></div>
 </section>
 </div>
 <div id="ptx-content-footer" class="ptx-content-footer">
