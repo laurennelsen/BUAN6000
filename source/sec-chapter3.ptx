@@ -1,26 +1,70 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-chapter3" xmlns:xi="http://www.w3.org/2001/XInclude">
-  <title>Chapter 3:  Finding Relationships among Variables</title>
+  <title>Chapter 3:  Finding Relationships between Variables</title>
 
 
 <subsection xml:id="subsec-relationships-categorical">
     <title>Relationships between Categorical Variables</title>
     
 
-    <definition xml:id="def-crosstabs">
-        <statement>
+<p>
+    The most meaningful way to examine relationships between two categorical variables is with counts and corresponding charts of the counts.
+    <ul>
+        <li>
             <p>
-                definition of crosstabs/contingency table....
+                You can find counts of the categories of either variable separately, as well as counts of the joint categories of the two variables
             </p>
-        </statement>
-    </definition>
+        </li>
+        <li>
+            <p>
+                Corresponding percentages of totals and charts help tell the story.
+            </p>
+        </li>
+    </ul>
+</p>
+<p>
+    It is customary to display all such counts in a table called a <em>crosstabs</em> (for crosstabulations).  This is also sometimes called a <em>contingency table</em> (or a <em>pivot table</em> in Excel).
+</p>
+
+    
 <example>
     <title>Relationship between [insert and insert]</title>
     
+    <introduction>
     <p>
-        Insert an Excel example creating a contingency table.
+        The file linked below lists the smoking and drinking habits of 8761 adults.  (This is fictional data.)
     </p>
+    <p>
+        [insert Excel file!]
+    </p>
+    <p>
+        We code each person in this dataset into one of three smoking and drinking categories:
+        <ul>
+            <li>
+                <p>
+                    Smoking:  nonsmoker (NS), occasional smoker (OS), and heavy smoker (HS)
+                </p>
+            </li>
+            <li>
+                <p>
+                    Drinking:  nondrinker (ND), occasional drinker (OD), and heavy drinker (HD)
+                </p>
+            </li>
+        </ul>
+    </p>
+
+    <p>
+        Use a crosstabs to explore the relationship between smoking and drinking.
+    </p>
+
+    </introduction>
+
+    <answer>
+        <p>
+            [include solutions....]
+        </p>
+    </answer>
     
 </example>
 
@@ -31,12 +75,33 @@
 <subsection xml:id="subsec-relationships-categorical-numerical">
     <title>Relationships between Categorical Variables and a Numerical Variable</title>
     <p>
-        ...comparison problem....
+        The <em>comparison problem</em> is one of the most important problems in statistical analysis.  It occurs whenever you want to compare a numerical measure across two or more subpopulations.
+    </p>
+    <p>
+        Examples:
+        <ul>
+            <li>
+                <p>
+                    The subpopulations are males and females, and the numerical measure is salary.
+                </p>
+            </li>
+            <li>
+                <p>
+                    The subpopulations are different regions of the country, and the numerical measure is the cost of living.
+                </p>
+            </li>
+            <li>
+                <p>
+                    The subpopulations are different days of the week, and the numerical measure is the number of customers going to a particular fast-food chain.
+                </p>
+            </li>
+        </ul>
     </p>
 
 
     <example>
         <title>Baseball Salaries</title>
+        <introduction>
         <p>
             The file Baseball Salaries 2022 Extra.xlsx contains several extra categorical
 variables in addition to the salary data examined in the previous chapter.
@@ -81,6 +146,13 @@ variables in addition to the salary data examined in the previous chapter.
         <p>
             <em>Objective:</em> To break down baseball salaries by various categorical variables.
         </p>
+        </introduction>
+
+        <answer>
+            <p>
+                [insert solutions............]
+            </p>
+        </answer>
         
     </example>
 </subsection>
@@ -88,20 +160,49 @@ variables in addition to the salary data examined in the previous chapter.
 
 <subsection xml:id="subsec-relationships-numeric">
     <title>Relationships between Numeric Variables</title>
+
+    <p>
+        To study relationships among numeric variables, a new type of chart, called a <em>scatterplot</em>, and two new summary measures, <em>correlation</em>, and <em>covariance</em>, are used.
+    </p>
     
+    <p>
+        These measures can be applied to any variables that are displayed numerically.
+    </p>
+
+    <p>
+        However, they are appropriate only for truly numerical variables, not for categorical variables that have been coded numerically.
+    </p>
 
     <definition xml:id="def-scatterplot">
         <statement>
             <p>
-                
+                A <em>scatterplot</em> is a scatter of points, where each point denotes the values of an observation for two selected variables.
+                <ul>
+                    <li>
+                        <p>
+                            It is a graphical method for detecting relationships between two numerical variables.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            The two variables are often labeled generically as <m>X</m> and <m>Y</m>, so a scatterplot is sometimes called an <em>X-Y chart</em>.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            The purpose of a scatterplot is to make a relationship (or the lack of it) apparent.
+                        </p>
+                    </li>
+                </ul>
             </p>
         </statement>
     </definition>
 
 <example>
     <title>Golf Statistics on the PGA tour</title>
+    <introduction>
     <p>
-        We imported 2003–2017 yearly statistics on the top 200 Professional Golf
+        We imported 2003-2017 yearly statistics on the top 200 Professional Golf
 Association (PGA) Tour golf players into the file Golf Stats.xlsx.
     </p>
 
@@ -141,16 +242,52 @@ well as about hole scores (eagles, birdies, pars, and bogies.)
             </li>
         </ul>
     </p>
+    </introduction>
+
+    <answer>
+        <p>
+            [insert solutions....]
+        </p>
+    </answer>
     
 </example>
 
-<definition xml:id="def-trend-lines">
-    <statement>
-        <p>
-            
-        </p>
-    </statement>
-</definition>
+<p>
+    Once you have a scatterplot, Excel enables you to superimpose one of several trend lines on the scatterplot.
+    <ul>
+        <li>
+            <p>
+                A trend line is a line or curve that <q>fits</q> the scatter as well as possible.
+            </p>
+        </li>
+        <li>
+            <p>
+                This could be a straight line, or it could be one of several types of curves.
+            </p>
+        </li>
+    </ul>
+</p>
+
+<p>
+    To add a trend line to a scatterplot, follow these steps:
+    <ul>
+        <li>
+            <p>
+                right-click on any point in the chart,
+            </p>
+        </li>
+        <li>
+            <p>
+                select <q>Add Trendline</q> and
+            </p>
+        </li>
+        <li>
+            <p>
+                when the <q>Trendline Options</q> dialog box opens, select the type of curve fit you intent to display.
+            </p>
+        </li>
+    </ul>
+</p>
 
 
 <example>
@@ -159,13 +296,65 @@ well as about hole scores (eagles, birdies, pars, and bogies.)
 
 
 
-<definition xml:id="def-correlation-covariance">
+<definition xml:id="def-cov-correl">
     <statement>
         <p>
-            
+            <ul>
+                <li>
+                    <p>
+                        <em>sample covariance:</em>  measures the direction of the linear relationship between two variables
+                        <me>\text{In Excel:  COVARIANCE.S}</me>
+                    </p>
+                    <p>
+                        The covariance between <m>X</m> and <m>Y</m>, denoted by Covar(X,Y), is given by
+                    </p>
+                    <p>
+                        <me> \text{Covar(X,Y)}=\frac{\sum_{i=1}^n (X_i-\bar{X})(Y_i-\bar{Y})}{n-1} </me>
+                    </p>
+                    <ul>
+                        <li>
+                            <p>
+                                Covariance is essentially an average of products of deviations from means.
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                Covariance has a serious limitation as a descriptive measure because it is very sensititve to the units in which <m>X</m> and <m>Y</m> are measured. 
+                            </p>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <p>
+                        <em>sample correlation coefficient:</em>  measures <em>both</em> the strength and direction of the linear relationship between two variables
+                        <me>\text{In Excel:  CORREL}</me>
+                    </p>
+                    <p>
+                        The correlation between <m>X</m> and <m>Y</m>, denoted by Correl(X,Y), is given by
+                        <me> \text{Correl(X,Y)}=\frac{Covar(X,Y)}{\sigma_X\cdot \sigma_Y} </me>
+                    </p>
+                    <ul>
+                        <li>
+                            <p>
+                                Correlation is a unitless quantity that is unaffected by the measurement scale.
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                The correlation is always between <m>-1</m> and <m>1</m>.  The closer it is to either of these extremes, the closer the points in a scatterplot are to a straight line, either in the negative or positive direction.
+                            </p>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
         </p>
     </statement>
-</definition>
+  </definition>
+
+  <figure xml:id="figure-geogebra-correlation">
+              <caption>Correlation (Made in GeoGebra by Zbynek Konecny)</caption>
+              <interactive xml:id="geogebra-correlation" geogebra="ypfbzjec" aspect="9:5" />
+            </figure>
 
 <example>
 <title>Golf Statistics (Continued)</title>

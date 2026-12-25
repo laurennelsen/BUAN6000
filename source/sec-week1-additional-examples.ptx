@@ -7,6 +7,7 @@
 <exercise>
 <title>Gasoline Prices</title>
 
+<introduction>
 <p>
     The file P02_50.xlsx contains the average price of gasoline in each of the 50 states for each of several years.
 (Note: You will need to manipulate the data to some extent before performing the analyses requested below.)
@@ -14,6 +15,8 @@
 <p>
     [insert Excel file]
 </p>
+
+</introduction>
 
 <task>
     <statement>
@@ -46,7 +49,7 @@ trends?
 
 <exercise>
     <title>Alcohol Sales</title>
-    
+    <introduction>
     <p>
         The file P03_14.xlsx contains monthly sales (in millions of dollars) of beer, wine, and liquor. The data have not
 been seasonally adjusted, so there might be seasonal patterns that can be discovered.
@@ -55,6 +58,8 @@ been seasonally adjusted, so there might be seasonal patterns that can be discov
     [insert Excel file]
 </p>
 
+    </introduction>
+    
     <task>
         <statement>
             <p>

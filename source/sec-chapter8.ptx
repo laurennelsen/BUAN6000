@@ -5,29 +5,143 @@
 
 <introduction>
     <p>
-        ....big idea of statistical inference....
+        Our goal is to use a sample to understand what we can confidently say about a population (even without data for the whole population).
+    </p>
+    <p>
+        We're going to start by talking about some ways to (strategically) obtain a sample, and then we'll talk about how we can use the sample to say something about the population.
     </p>
 </introduction>
 
 <subsection xml:id="subsec-sampling">
-    <title>Sampling</title>
+    <title>Random Sampling</title>
     
+<p>
+ 
+          Different types of sampling schemes have differenct properties, and there is typically a trade-off between cost and accuracy.  Some sampling schemes are cheaper and easier to administer, whereas others are more costly but provide more accurate information.
+  
+</p>
 
-<definition xml:id="def-sampling">
+<p>
+    We're going to discuss two types of sampling (but there are others that are commonly used).
+    <ul>
+        <li>
+            <p>
+                Simple Random Sampling
+            </p>
+        </li>
+        <li>
+            <p>
+                Stratified Sampling
+            </p>
+        </li>
+    </ul>
+</p>
+
+<definition xml:id="def-simple-random">
     <statement>
         <p>
-            ...simple random sampling and stratified random sampling....
+            A <em>simple random sample</em> of size <m>n</m> is one where each possible sample of size <m>n</m> has the same chance of being chosen.
+        </p>
+
+        <p>
+            Simple random samples are used infrequently used in real applications.  There are several reasons for this:
+            <ul>
+                <li>
+                    <p>
+                        Simple random sampling requires that all sampling units be identified prior to sampling.  Sometimes this is infeasible.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Simple random sampling can result in underrepresentation or overrepresentation of certain segments of the population.
+                    </p>
+                </li>
+            </ul>
         </p>
     </statement>
 </definition>
 
+<definition xml:id="def-stratified">
+    <statement>
+        <p>
+            Suppose various subpopulations can be identified within the total population.  These subpopulations are called strata.
+        </p>
+        <p>
+            Instead of taking a simple random sample from the entire population, with <em>stratified sampling</em> we select a simple random sample from each stratum separately.
+        </p>
+
+        <p>
+            The key to using stratified sampling effectively is selecting the appropriate strata.  What is appropriate depends on the company's objectives and its product.
+        </p>
+                    <image source="sheets/stratifiedsample.png" width="100%"></image>
+
+    </statement>
+</definition>
 
 </subsection>
 
 
 <subsection xml:id="subsec-sampling-distributions">
     <title>Sampling Distributions</title>
+
+    <p>
+        We're going to start by estimating the mean <m>\mu</m> of a quantitative variable, <m>X</m>.  The way we'll do this is by
+        <ul>
+            <li>
+                <p>
+                    calculating the sample mean, <m>\bar{x}</m>, from a sample, and
+                </p>
+            </li>
+            <li>
+                <p>
+                    using <m>\bar{x}</m> to estimate <m>\mu</m>.
+                </p>
+            </li>
+        </ul>
+    </p>
     
+    <p>
+        In this case,
+        <ul>
+            <li>
+                <p>
+                    <m>\bar{x}</m> is the <em>point estimate</em> of the unknown parameter, <m>\mu</m>.
+                </p>
+            </li>
+            <li>
+                <p>
+                    The <em>sampling error</em> is the absolute difference between the point estimate <m>\bar{x}</m> and the unknown parameter <m>\mu</m>.
+                </p>
+            </li>
+        </ul>
+    </p>
+
+    <p>
+        When we discussed the Central Limit Theorem, we saw that there are three important properties that describe the distribution of sample means:
+    </p>
+    <p>
+    
+    <ol>
+      <li>
+        <p>
+          The sampling distribution of the mean of a random variable drawn from <em>any population</em> is approximately normal for sufficiently large sample size.  The larger the sample size, the more closely the sample distribution resembles a normal distribution.
+        </p>
+      </li>
+      <li>
+        <p>
+          The mean of the sample means will be the same as the population mean; that is, <me>\mu_{\overline{x}}=\mu</me>.
+        </p>
+      </li>
+      <li>
+        <p>
+          The standard deviation of the sample means will be smaller than the standard deviation of the population; specifically, <me>\sigma_{\overline{x}}=\frac{\sigma}{\sqrt{n}}.</me>
+        </p>
+      </li>
+    </ol>
+  </p>
+
+              <image source="sheets/CLT.png" width="100%"></image>
+
 
 <theorem xml:id="thm-central-limit">
     <title>The Central Limit Theorem</title>
@@ -41,7 +155,7 @@
 
 
 <p>
-    ....If we don't know <m>\mu</m> (the population mean), then we usually don't know <m>\sigma</m> (the population standard deviation).  So we replace <m>\sigma</m> with <m>s</m> (the sample standard deviation) since that is a value we can calculate using our sample data.
+   If we don't know <m>\mu</m> (the population mean), then we usually don't know <m>\sigma</m> (the population standard deviation).  So we replace <m>\sigma</m> with <m>s</m> (the sample standard deviation) since that is a value we can calculate using our sample data.
 </p>
 
 <p>
@@ -49,9 +163,6 @@
 </p>
 
 
-<p>
-    .....say stuff about the t-distribution........
-</p>
 
 </subsection>
 
@@ -59,8 +170,84 @@
 <subsection xml:id="subsec-Students-t-distribution">
     <title>T-Distribution</title>
 
+
     <p>
-        Insert Excel file that Mona has....
+    The larger critical values come from the Student's <m>t</m>-distribution developed in 1908 by an Irish brewing employee, William S. Gosset.  He was a Guinness Brewery employee researching new methods of manufacturing ale.  He needed a distribution that could be used with small samples.  Employees were not allowed to publish research results, so he published under the pseudonym, <q>Student</q>.
+  </p>
+
+  <p>
+    The key properties of the Student's <m>t</m>-Distribution:
+    <ol>
+      <li>
+        <p>
+          It is symmetric around the mean (which is 0 just like the standard normal distribution) and mound-shaped (similar to bell-shaped).
+        </p>
+      </li>
+      <li>
+        <p>
+          It is a family of curves based on the concept of <em>degrees of freedom (df)</em>, which refer to the number of values that are free to vary.  As the degrees of freedom increases, the shape of the <m>t</m>-distribution becomes similar to the normal distribution.
+        </p>
+        <p>
+          When dealing with the sample mean, <m>df=n-1</m>.
+        </p>
+      </li>
+      <li>
+        <p>
+          The area under the curve is equal to <m>1</m>.
+        </p>
+      </li>
+      <li>
+        <p>
+          The <m>t</m>-distribution is flatter and wider than the normal distribution.  This means that the critical score for the <m>t</m>-distribution is therefore higher than the critical <m>z</m>-score for the same confidence level.  This results in wider confidence intervals when using the <m>t</m>-distribution.
+        </p>
+      </li>
+    </ol>
+  </p>
+
+              <image source="sheets/tdist.png" width="100%"></image>
+
+
+    <p>
+        So if we're interested in estimating a population mean, <m>\mu</m>, with a sample size of <m>n</m> and unknown standard deviation, <m>\sigma</m>, then we replace <m>\sigma</m> with <m>s</m>, and instead of the formula for <m>z</m> shown below, we get the formula for <m>t</m>:
+        <me> z=\frac{\bar{x}-\mu}{\sigma/\sqrt{n}}\;\;\;\;\;\;  t=\frac{\bar{x}-\mu}{s/\sqrt{n}} </me>
+    </p>
+
+
+    <p>
+        The <m>t</m>-value is very similar to a typical <m>z</m>-value.  That is, the <m>t</m>-value indicates the number of standard errors by which the sample mean differs from the population mean.
+    </p>
+
+<p>
+    Excel has built-in functions for the <m>t</m>-distribution that we will use.
+</p>
+
+<p>
+    The file included below spells out the possibilites, as shown in the image below.
+    <ul>
+        <li>
+            <p>
+                The top three examples show how to find a given value's probability to the left or right of the <m>t</m> distribution.
+            </p>
+        </li>
+        <li>
+            <p>
+                The bottom three examples show how to find the value with a given probability beyond it in one or both tails of the <m>t</m> distribution.
+            </p>
+        </li>
+    </ul>
+</p>
+
+<p>
+    You can refer to this figure (and this Excel file) as often as necessary when you work with the <m>t</m> distribution!
+</p>
+
+    <p>
+        <em>Link to Excel file with t distribution calculations:</em>
+        <url href="external/sheets/t_Calculations.xlsx" />
+    </p>
+    <p>
+                    <image source="sheets/tcalculations.png" width="100%"></image>
+
     </p>
 
 
@@ -68,12 +255,26 @@
         <ul>
             <li>
                 <p>
-                   Left-tail:  .......
+                   Left-tail Student's t-Distribution:  We will use T.DIST to return a left-tailed probability. 
+                   <ul>
+                    <li>
+                        <p>
+                            The syntax is given as <em>T.DIST(x,degrees of freedom, 1)</em>
+                        </p>
+                    </li>
+                   </ul>
                 </p>
             </li>
             <li>
                 <p>
-                    Right-tail: ......
+                    Right-tail Student's t-Distribution: We will use T.DIST.RT to return a right-tailed probability.
+                    <ul>
+                    <li>
+                        <p>
+                            The syntax is given as <em>T.DIST.RT(x,degrees of freedom)</em>
+                        </p>
+                    </li>
+                   </ul>
                 </p>
             </li>
         </ul>
@@ -84,12 +285,38 @@
         <ul>
             <li>
                 <p>
-                    T.INV:  Left-tailed......
+                    T.INV:  Left-tailed Inverse of Student's t-Distribution.  We will use the T.INV function to return the left-tailed inverse of the t-distribution.  (So we'll plug in the area to the left of a t-value and it will return the t-value.)
+                    <ul>
+                        <li>
+                            <p>
+                                The syntax is given as <em>T.INV(probability,degrees of freedom)</em>
+                            </p>
+                        </li>
+                    </ul>
                 </p>
             </li>
             <li>
                 <p>
-                    two-tailed.....
+                    Two-tailed Student's t-Distribution:  We will use T.DIST.2T to find the sum of the right tail and the left tail for a t-distribution with <m>df</m> degrees of freedom. 
+                    <ul>
+                        <li>
+                            <p>
+                                The syntax is given as <em>T.DIST.2T(x,degrees of freedom)</em>
+                            </p>
+                        </li>
+                    </ul>
+                </p>
+            </li>
+            <li>
+                <p>
+                    T.INV.2T:  Two-tailed Inverse of Student's t-Distribution
+                    <ul>
+                        <li>
+                            <p>
+                                The syntax is given as <em>T.INV.2T(probability,degrees of freedom)</em>
+                            </p>
+                        </li>
+                    </ul>
                 </p>
             </li>
         </ul>
@@ -118,13 +345,100 @@
 </p>
 
 <p>
-    ....include an example about confidence interval vs. hypothesis test....
+   For example, let's say that I am interested in the average commute time for everyone at UCCS.  I take a sample of 50 people, and in my sample, the average commute time was <m>\bar{x}=16.3</m> minutes.
+</p>
+<p>
+    There are two things I can do to try to say something confidently about the average commute time for everyone at UCCS:
+    <ul>
+        <li>
+            <p>
+                Confidence interval:  I can use my sample mean and tools we've discussed to create a <em>confidence interval</em>, which is an interval around my <m>\bar{x}</m> where I think the true population mean, <m>\mu</m>, lies.  So I might be able to create an interval <m>(15.5, 17.1)</m>, and I think <m>\mu</m> is somewhere in that interval.
+            </p>
+        </li>
+        <li>
+            <p>
+                The other thing that I can do is try to make some statement about the population mean based on my sample.  In my example above, perhaps someone told me that historically the average commute time was about 15 minutes.  But in my recent sample, I got something bigger than 15 mintues.  So I think that it's possible that the average has gone up.  (It's also possible that I just happened to choose a sample that had a higher commute time than the campus as a whole.)  But I could use the <m>\bar{x}</m> that we found, along with tools we've learned to try to see if that sample gives me enough evidence to conclude that <m>\mu \gt 15</m> minutes.  This is called a <em>hypothesis test</em>.
+            </p>
+        </li>
+    </ul>
 </p>
 
+
+<definition xml:id="def-hypotheses">
+    <statement>
+        <p>
+            The hypothesis that an analyst is attempting to prove is called the <em>alternative hypothesis</em>, and is often denoted by <m>H_a</m>.  (It is also frequently called the <em>research hypothesis</em>.)
+        </p>
+        <p>
+            The opposite of the alternative hypothesis is called the <em>null hypothesis</em>, and it is denoted by <m>H_0</m>.  
+            <ul>
+                <li>
+                    <p>
+                        It usually represents the current thinking or status quo.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        That is, it is usually the accepted theory that the analyst is trying to <em>disprove</em>.
+                    </p>
+                </li>
+            </ul>
+        </p>
+        <p>
+            The burden of proof is on the alternative hypothesis.
+        </p>
+    </statement>
+</definition>
 
 <p>
-    ....stuff about hypothesis testing....
+    The null and alternative hypotheses divide all possibilites into two non-overlapping sets, exactly one of which must be true.
 </p>
+
+<p>
+    In our example above with average commute times at UCCS, our sample mean was <m>\bar{x}=16.3</m>, and our hypotheses would be the ones below:
+    <md>
+        H_0:\;\; \mu\leq 15\\
+        H_a:\;\; \mu\gt 15
+    </md>
+    
+</p>
+
+
+<definition xml:id="def-tailed-tests">
+    <statement>
+        <p>
+            <ul>
+                <li>
+                    <p>
+                        A <em>one-tailed alternative</em> is one that is supported only by evidence in a single direction.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        A <em>two-tailed alternative</em> is one that is supported by evidence in either of two directions.
+                    </p>
+                </li>
+            </ul>
+        </p>
+
+<p>
+    Once hypotheses are set up, we can see whether the test is one-tailed or two-tailed by looking at the inequality in the alternative hypothesis.
+    <ul>
+        <li>
+            <p>
+                One-tailed alternatives are phrased in terms of <q><m> \lt </m></q> or <q><m> \gt </m></q>
+            </p>
+        </li>
+        <li>
+            <p>
+                Two-tailed alternatives are phrased in terms of <q><m> \neq </m></q>.
+            </p>
+        </li>
+    </ul>
+</p>
+
+    </statement>
+</definition>
 
 <p>
     There are two approaches when we're doing hypothesis testing:
@@ -143,14 +457,89 @@
 </p>
 
 
-<p>
-    .......put stuff in about hypothesis testing.......
-</p>
+<definition xml:id="def-hyp-definitions">
+    <statement>
+        <p>
+            <ul>
+                <li>
+                    <p>
+                        The <em>rejection region</em> is the range of values for a test statistic that cause us to reject <m>H_0</m>.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        A <em>critical value</em> is the boundary that separates the rejection region from the rest.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        A <em>p-value</em> is the probability of observing a sample statistic at least as extreme as the one selected, assuming <m>H_0</m> is true.
+                    </p>
+                </li>
+            </ul>
+        </p>
+    </statement>
+</definition>
+
+</subsection>
+
+<subsection xml:id="subsec-logic-hyp-testing">
+    <title>The Logic of Hypothesis Testing</title>
+
+    <p>
+        The hypothesis test begins with the assumption that the null hypothesis, <m>H_0</m>, is true.  The goal of the process is to determine if there is enough evidence provided by the sample to infer that the alternative hypothesis, <m>H_1</m>, might be true instead.
+    </p>
+
+    <p>
+        The null hypothesis can never be accepted.  The most we can say is that we do not have enough evidence to reject the null.  The only two options are to:
+        <ol>
+            <li>
+                <p>
+                    reject the null hypothesis;
+                </p>
+            </li>
+            <li>
+                <p>
+                    fail to reject the null hypothesis.
+                </p>
+            </li>
+        </ol>
+    </p>
+
+    <p>
+        So how is the decision made to <q>reject</q> or <q>fail to reject</q> within each of our two hypothesis testing methods?
+    </p>
 
 
-<p>
-    Significance from p-values......
-</p>
+
+
+    <p>
+        <ul>
+            <li>
+                <p>
+                    <em>Traditional (Critical Value) Method:</em>
+                </p>
+                <p>
+                    In the traditional method, the decision is made by comparing the test statistic to the critical value(s).  When the test statistic falls in the rejection region, the decision is <q>reject the null hypothesis</q>.  When the test statistic does not fall in the rejection region, the decision is <q>fail to reject the null hypothesis</q>.
+                </p>
+            </li>
+            <li>
+                <p>
+                    <em>p-value Method:</em>
+                </p>
+                <p>
+                    In the p-value method, the decision is made by comparing the p-value to the significance level.  When the p-value is smaller than the significance level, the decision is <q>reject the null hypothesis</q>.  When the p-value is greater than or equal to the significance level, the decision is <q>fail to reject the null hypothesis</q>.
+                </p>
+            </li>
+        </ul>
+      
+
+    </p>
+
+
+</subsection>
+
+<subsection xml:id="subsec-hyp-test-error">
 
 <definition xml:id="def-types-error">
 <title>Type I and Type II Errors</title>
@@ -174,21 +563,128 @@
             </ul>
         </p>
         <p>
-            ....insert video or image......
+          <image source="sheets/typeIandIIerror.png" width="100%"></image>
         </p>
+       
     </statement>
 </definition>
 
+<p>
+    Below is a link to a video with some examples of Type I and Type II errors that you can watch if you're interested.
+  <figure>
+    <caption> Link to YouTube video  </caption>
+  <video youtube="hYWQT5nt6DU"/>
+  </figure>
+</p>
 
-<example>
-    <title>Errors in Hypothesis Testing</title>
-    
+
+
+
+</subsection>
+
+
+
+<subsection xml:id="subsec-Sigificance-Level-and-Rejection-Region">
+    <title>Sigificance Level and Rejection Region</title>
+
     <p>
-        ....insert an example to decide if it's a type I or type II error....
+        To decide how strong the evidence in favor of the alternative hypothesis must be to reject the null hypothesis, one approach is to prescribe the probability of a Type I error that you are willing to tolerate.
+    </p>
+
+    <p>
+        This Type I error probability is usually denoted by <m>\alpha</m> and is most commonly set to <m>0.05</m>.  (Generally we choose values between <m>0.01-0.10</m> for <m>\alpha</m>.)
+    </p>
+
+    <p>
+        The value of <m>\alpha</m> is called the <em>significance level</em> of the test.
     </p>
     
+
+<example>
+    <title>Example of a hypothesis test.</title>
+    <introduction>
+    <p>
+        Let's assume that we have historical data indicating that the average commute time for everyone at UCCS was 15 minutes.  We have a sample of 50 people, and in our sample we get that the average commute time was <m>\bar{x}=16.3</m> minutes.  (We also get that the sample standard deviation in our sample was <m>s=2.4</m>.)  We want to do the hypothesis test below with a significance level of <m>\alpha=0.05</m>.
+    </p>
+    <p>
+        <md>
+            H_0:\;\;\mu\leq 15\\
+            H_a:\;\;\mu\gt 15
+        </md>
+        
+    </p>
+    </introduction>
+    <answer>
+    <p>
+        Looking at the alternative hypothesis, we see that this is a one-tail (right-tail) test.  So we're going to assume that the null hypothesis is true (so the true population mean is at most 15) and find the probability of getting a sample mean at least as big as <m>16.3</m>.
+    </p>
+    <p>
+        The <em>test statistic</em> in this case is going to be the <m>t</m>-value of our sample mean, assuming the actual population mean is <m>\mu=15</m>.  So the test statistic is 
+        <md>
+            t=\frac{16.3-15}{2.4/\sqrt(50)}.
+        </md>
+        
+    </p>
+    <p>
+        Since this is a right-tailed test, the p-value is the area to the right of this <m>t</m>-value.  To calculate that, we will use the formula =T.DIST.RT(test stat, 50-1).
+    </p>
+    <p>
+        If we do these calculations in Excel, we'll get that the p-value is approximately 0.00018.  That means that if the null hypothesis is true (and the average commute time is at most 15), then the probability of sampling 50 people and getting an average of 16.3 or bigger is about 0.00018.  
+    </p>
+    <p>
+        That means that if the null hypothesis is true, then it is super unlikely to get a sample like the one we got!  Since our cut-off here is <m>\alpha=0.05</m>, and the p-value is smaller than that cut-off, we want to <em>reject the null hypothesis</em>.  This means that <em>we have enough evidence to conclude that the alternative hypothesis is correct</em>.  So our sample gives us enough evidence to conclude that the average commute time for <em>everyone</em> at UCCS is longer than 15 minutes.
+    </p>
+    </answer>
 </example>
 
+<p>
+    <ul>
+        <li>
+            <p>
+                If <m>\text{p-value}\lt\alpha</m>:  Reject the null, and we have enough evidence to conclude the alternative.
+            </p>
+        </li>
+        <li>
+            <p>
+                If <m>\text{p-value}\geq\alpha</m>:  Fail to reject the null, and we do NOT have enough evidence to conclude the alternative.
+            </p>
+        </li>
+    </ul>
+</p>
+
+
+<note>
+    <p>
+        <ul>
+            <li>
+                <p>
+                    The significance level, <m>\alpha</m>, determines the size of the rejection region.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Sample results in the rejection region are called <em>statistically significant</em> at the <m>\alpha</m> level.
+                </p>
+            </li>
+        </ul>
+    </p>
+</note>
+
+</subsection>
+
+
+<subsection xml:id="subsec-significance-from-p-values">
+    <title>Significance from p-values</title>
+
+    <p>
+        The <m>p</m>-value is the probability of seeing a random sample at least as extreme as the observed sample, given that <m>H_0</m> is true.
+    </p>
+    <p>
+        The smaller the <m>p</m>-value, the more evidence there is in favor of <m>H_a</m>.
+                    <image source="sheets/pvalue.png" width="100%"></image>
+
+    </p>
+    
 </subsection>
 
 

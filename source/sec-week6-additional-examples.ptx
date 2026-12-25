@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-week6-additional-examples" xmlns:xi="http://www.w3.org/2001/XInclude">
-  <title>Additional Examples</title>
+  <title>Hypothesis Test Examples</title>
 
 <introduction>
     <p>
@@ -30,40 +30,73 @@
         </ul>
     </p>
     <p>
-        ....stuff about templates....?
+       The details of the calculations follow a typical pattern described below.  However, because the calculations vary depending on the estimated parameter, we have created the following templates:
+    </p>
+    <p>
+         <url href="external/sheets/Hypothesis_Test_Template.xlsx" />
+
+    </p>
+    <p>
+         <url href="external/sheets/Confidence_Interval_Template.xlsx" />
+
     </p>
 </introduction>
+
+<subsection xml:id="subsec-steps-hypothesis">
+    <title>Steps in a Statistical Hypothesis Test</title>
+    
+<p>
+    <ol>
+        <li>
+            <p>
+                Define the parameter of interest.
+            </p>
+        </li>
+        <li>
+            <p>
+                Specify the null hypothesis (<m>H_0</m>) and alternative hypothesis (<m>H_a</m>).
+            </p>
+        </li>
+        <li>
+            <p>
+                Specify a sampling experiment and a test statistic that will be used as evidence.
+            </p>
+        </li>
+        <li>
+            <p>
+                Set an upper limit (<m>\alpha</m> level) on the probability of a Type I error.
+            </p>
+        </li>
+        <li>
+            <p>
+                Run the experiment and calculate the value of the test statistic.
+            </p>
+        </li>
+        <li>
+            <p>
+                Calculate the p-value.
+            </p>
+        </li>
+        <li>
+            <p>
+                State the decision of the test (reject <m>H_0</m> or fail to reject <m>H_0</m>) and what you can conclude about the population parameter (if anything).
+            </p>
+        </li>
+        <li>
+            <p>
+                State any necessary assumptions needed for the test results to be valid.
+            </p>
+        </li>
+    </ol>
+</p>
+
+</subsection>
 
 
 <subsection xml:id="subsec-tails">
     <title>Tails of a hypothesis test</title>
     
-<tabular>
-    <row>
-        <cell><m>H_a</m></cell>
-        <cell><m>H_0</m></cell>
-        <cell>Tails of the test</cell>
-        <cell>Picture</cell>
-    </row>
-    <row>
-        <cell><m>\neq </m></cell>
-        <cell><m> = </m></cell>
-        <cell>2-tailed </cell>
-        <cell>insert image</cell>
-    </row>
-    <row>
-        <cell><m> \lt </m></cell>
-        <cell><m> \ge </m></cell>
-        <cell>left-tailed</cell>
-        <cell>insert image</cell>
-    </row>
-    <row>
-        <cell><m> \gt </m></cell>
-        <cell><m> \le </m></cell>
-        <cell>right-tailed</cell>
-        <cell>insert image</cell>
-    </row>
-</tabular>
+<image source="sheets/tails.png" width="100%"></image>
 
 </subsection>
 
@@ -81,7 +114,7 @@
             </li>
             <li>
                 <p>
-                    <m>s/sqrt{n}</m> is the standard error estimate, and
+                    <m>s/\sqrt{n}</m> is the standard error estimate, and
                 </p>
             </li>
             <li>
@@ -94,9 +127,19 @@
 
     <example>
         <title>Testing a new drug</title>
+        <introduction>
+        <p>
+            There is an existing drug that we will call <q>drug A</q>, and the average recovery time for patients taking drug A is 15 days.
+        </p>
+        <p>
+            There is a new drug called <q>drug B</q>, and we want to investigate patients' recovery time when they take drug B.
+        </p>
         <p>
             The times to recover for 50 randomly selected patients using drug B are listed in
 column B of the file Drug Comparison.xlsx.
+        </p>
+        <p>
+            <url href="external/sheets/Drug_Comparison.xlsx" />
         </p>
         <p>
             <em>Objective:</em> To test whether patients recover, on
@@ -104,9 +147,28 @@ average, more quickly when using drug B than
 when using the existing drug A.
         </p>
 
+        </introduction>
+
+        <answer>
+
+            <p>
+                We want to test the hypotheses below, where <m>\mu</m> is the average recovery time for patients taking drug B:
+                <md>
+                    H_0:\;\;\mu\geq 15\\ 
+                    H_a:\;\; mu\lt 15
+                </md>
+                
+            </p>
+
         <p>
-            ....insert Excel file....
+            <url href="external/sheets/Drug_Comparison_Solutions.xlsx" />
         </p>
+        <p>
+            Since the p-value is less than <m>\alpha</m>, we reject the null hypothesis and have enough evidence to conclude that the average recovery time for patients taking drug B is less than 15 days.
+        </p>
+
+</answer>
+
         
     </example>
 
@@ -117,13 +179,40 @@ when using the existing drug A.
     <title>Inference about the Difference of Two Means</title>
     
     <p>
-        .....put stuff about this.....
+                    One of the most important applications of statistical inference is the comparison of two population means.
+    </p>
+
+    <p>
+        Statisticians call these general types of problems <q>comparison problems</q>.
+        <ul>
+            <li>
+                <p>
+                    Comparison problems are among the most important types of problems tackled with statistical methods.
+                </p>
+            </li>
+        </ul>
+    </p>
+
+    <p>
+        The two main procedures for the comparison of two population means depend upon how the samples have been collected.
+        <ol>
+            <li>
+                <p>
+                    In the <em>independent samples</em> case, the samples are collected <em>independently</em> of one another.  In this case, we do a <em>two-sample t-test</em>.
+                </p>
+            </li>
+            <li>
+                <p>
+                    In the <em>paired sample</em> (or <em>dependent sample</em> case), the two samples are naturally paired <em>and</em> there is a reasonably large positive correlation between them.  In this case we do a <em>paired t-test</em>.
+                </p>
+            </li>
+        </ol>
     </p>
 
 
 <example>
-    <title>Productivity and Exercise</title>
-    
+    <title>Productivity and Exercise Two-Sample t-Test</title>
+    <introduction>
     <p>
         Informatrix Software Company installed exercise equipment on site a year
 ago and wants to know if it has had an effect on productivity.
@@ -132,35 +221,102 @@ ago and wants to know if it has had an effect on productivity.
     <p>
         The company gathered data on a sample of 80 randomly chosen
 employees: 23 used the exercise facility regularly, 6 exercised regularly
-elsewhere, and 51 admitted to being nonexercisers.
+elsewhere, and 51 admitted to being nonexercisers.  (Data is included in the file below.)
     </p>
+
+    <p>
+         <url href="external/sheets/Exercise_and_Productivity.xlsx" />
+ 
+    </p>
+
 
     <p>
         Test to see if the mean productivity rating for the exerciser population (<m>\mu_1</m>) is greater than the mean productivity rating for the nonexerciser population (<m>\mu_2</m>).
     </p>
+    </introduction>
+
+    <answer>
+        <p>
+            We want to do the hypothesis test below:
+            <md>
+                \mu_1\leq \mu_2\\
+                \mu_1\gt \mu_2
+            </md>
+            
+        </p>
+
+        <p>
+            These hypotheses are equivalent to the ones shown below.  (To see that, you can subtract <m>\mu_2</m> from both sides in the inequalities above.)
+            <md>
+                \mu_1- \mu_2\leq 0\\
+                \mu_1- \mu_2\gt 0
+            </md>
+            
+        </p>
+<p>
+         <url href="external/sheets/Exercise_and_Productivity_Solutions.xlsx" />
+ 
+    </p>
+    <p>
+        Since the p-value is less than <m>\alpha</m>, we reject the null hypothesis.  So that means that we have enough evidence to conclude that <m>\mu_1\gt \mu_2</m>.  That is, we have enough evidence to conclude that the mean productivity rating for the exerciser population (<m>\mu_1</m>) is greater than the mean productivity rating for the nonexerciser population (<m>\mu_2</m>).
+    </p>
+        </answer>
     
 </example>
 
 
 <example>
-    <title>Sales Presentation Reactions</title>
+    <title>Sales Presentation Reactions Paired t-Test</title>
     
+    <introduction>
     <p>
-        ....change this to not have husbands and wives....
-    </p>
-    <p>
-        A sample of 10 husbands' and wives'
-sales presentation ratings are included in
+        Customers rate a sales presentation before receiving additional product information and then the same customers rate the presentation again after receiving the information.
+        The sales presentation ratings are included in
 the file Sales Presentation
-Ratings.xlsx.
+Ratings.xlsx:
+    </p>
+
+    <p>
+         <url href="external/sheets/Sales_Presentation_Ratings.xlsx" />
     </p>
 
     <p>
         Objective: To use a paired-sample
 procedure to test whether there is any
-difference between husbands' and wives'
+difference between the before and after
 mean presentation ratings.
     </p>
+    </introduction>
+
+    <answer>
+        <p>
+            Let <m>\mu_1</m> be the average rating of the sales presentations before receiving additional product information, and let <m>\mu_2</m> be the average rating of the sales presentations after receiving additional product information.
+        </p>
+        <p>
+            We want to see if there is a difference between <m>\mu_1</m> and <m>\mu_2</m>, so we want to do the hypothesis test below:
+            <md>
+                \mu_1=\mu_2\\
+                \mu_1\neq\mu_2
+            </md>
+    
+            
+        </p>
+        <p>
+            If we re-write these inequalities as differences, we get the hypotheses below:
+            <md>
+                \mu_1-\mu_2=0\\
+                \mu_1-\mu_2\neq 0
+            </md>
+            
+        </p>
+        <p>
+         <url href="external/sheets/Sales_Presentation_Ratings_Solutions.xlsx" />
+    </p>
+    <p>
+        We reject the null hypothesis and conclude that sales presentation ratings are, on average, different
+after receiving the additional product information. We are <m>95\%</m> confident that the mean rating difference is between 1.057 and 2.200.
+    </p>
+    </answer>
     
 </example>
 
@@ -211,7 +367,7 @@ mean presentation ratings.
 
 <example>
     <title>Customer Complaints</title>
-    
+    <introduction>
     <p>
         The manager of a customer service department estimates that <m>15\%</m> of written
 complaints have not obtained a satisfactory response within 30 days of the time the
@@ -222,6 +378,11 @@ letters were first received.
         To meet the goal of halving this value to <m>7.5\%</m> or less, the manager introduces a
 new process where the complaining customers receive a prompt and courteous
 form letter that responds to their problem.
+    </p>
+
+    <p>
+         <url href="external/sheets/Customer_Complaints.xlsx" />
+
     </p>
 
     <p>
@@ -237,22 +398,39 @@ complaint letters results in an acceptably low proportion of unsatisfied custome
         We want to test the hypotheses below, where <m>p</m> is the proportion of all complaints that are still unsatisfied after 30 days.
     </p>
     <me> H_0:\;\; p\geq 0.075 \\ H_a:\;\; p\lt 0.075 </me>
-    
+    </introduction>
+
+    <answer>
+        <p>
+         <url href="external/sheets/Customer_Complaints_Solutions.xlsx" />
+
+    </p>
+    <p>
+        Since the p-value is bigger than <m>\alpha</m>, we fail to reject the null hypothesis.  That means that we do not have enough evidence to conclude that the proportion of all complaints that are still unsatisfied after 30 days is less than <m>7.5\%</m>.
+    </p>
+    </answer>
 </example>
 
 </subsection>
 
 
 <subsection xml:id="subsec-inference-difference-proportions">
-    <title>Inference about the Difference in Proportions Between two Populations</title>
+    <title>Inference about the Difference in Proportions between Two Populations</title>
     
 <p>
-    ....say stuff about this.....
+   One of the most common uses of hypothesis testing is to test whether two
+population proportions are equal.
+</p>
+
+<p>
+    The following example illustrates a <m>z</m>-test for the equality of two population
+proportions.
 </p>
 
 <example>
     <title>Employee Empowerment</title>
     
+    <introduction>
     <p>
         ArmCo management at the Midwest plant decided to initiate a number of policies to
 respond to suggestions from employees who felt ignored by upper management.
@@ -270,13 +448,13 @@ plant.
         <ol>
             <li>
                 <p>
-                    Management at Midwest plant is responsive
+                    Management at your plant is responsive
 to employee suggestions for improvements.
                 </p>
             </li>
             <li>
                 <p>
-                    Management at Midwest plant is more
+                    Management at your plant is more
 responsive to suggestions than it used to
 be.
                 </p>
@@ -285,10 +463,74 @@ be.
     </p>
 
     <p>
-        <em>Objective:</em> To use a test for the difference
-between proportions to see whether employees
-appreciate the new suggestions program.
+         <url href="external/sheets/Employee_Empowerment.xlsx" />
+
     </p>
+
+    <p>
+        <em>Objective:</em> For each of the two survey items, test the hypothesis that the proportion of employees at the Midwest plant's who responded Yes to the question is greater than the corresponding proportion of employees from other plants.
+    </p>
+    </introduction>
+
+    <answer>
+        <p>
+         <url href="external/sheets/Employee_Empowerment_Solutions.xlsx" />
+
+    </p>
+    <p>
+        Let the Midwest plant be population 1, and the other plants be population 2.
+        <ul>
+            <li>
+                <p>
+                    Item 1:  In our sample, <m>39\%</m> from the Midwest plant answered <q>Yes</q> on the first question, and <m>31\%</m> from the other plants answered <q>Yes</q> on the first question.
+                </p>
+                <p>
+                    So we want to do the hypothesis test below:
+                    <md>
+                        H_0:\;\; p_1\leq p_2\\
+                        H_a:\;\; p_1\gt p_2
+                    </md>
+                    
+                </p>
+                <p>
+                    This is equivalent to:
+                    <md>
+                        H_0:\;\; p_1-p_2\leq 0\\
+                        H_a:\;\; p_1-p_2\gt 0
+                    </md>
+                    
+                </p>
+                <p>
+                    In the Excel file with the solutions linked above, we can see that the p-value for this test is approximately <m>0.07</m>.  Since this <m>\text{p-value}\gt\alpha</m>, we fail to reject the null hypothesis.  So we do not have enough evidence to conclude that a higher percentage of employees at the Midwest plant think that management is responsive to employee suggestions for improvements compared to the percentage of employees at other plants.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Item 2:  In our sample, <m>68\%</m> from the Midwest plant answered <q>Yes</q> on the second question, and <m>53\%</m> from the other plants answered <q>Yes</q> on the second question.
+                </p>
+                <p>
+                    So we want to do the hypothesis test below:
+                    <md>
+                        H_0:\;\; p_1\leq p_2\\
+                        H_a:\;\; p_1\gt p_2
+                    </md>
+                    
+                </p>
+                <p>
+                    This is equivalent to:
+                    <md>
+                        H_0:\;\; p_1-p_2\leq 0\\
+                        H_a:\;\; p_1-p_2\gt 0
+                    </md>
+                    
+                </p>
+                <p>
+                    In the Excel file with the solutions linked above, we can see that the p-value for this test is approximately <m>0.009</m>.  Since this <m>\text{p-value}\lt\alpha</m>, we reject the null hypothesis.  So we do have enough evidence to conclude that a higher percentage of employees at the Midwest plant think that management is more responsive to suggestions than it used to be compared to the percentage of employees at other plants.
+                </p>
+            </li>
+        </ul>
+    </p>
+    </answer>
     
 </example>
 

@@ -6,7 +6,7 @@
 
 <exercise>
     <title>Personnel Testing</title>
-
+<introduction>
     <p>
         Applicants at a certain company take an assessment as part of the application process.  The scores of job applicants are normally distributed with <m>\mu=525</m> and <m>\sigma=55</m>.
     </p>
@@ -20,13 +20,40 @@
     <p>
         Determine test scores that would be used to accept or reject job applicants under this proposed new policy.
     </p>
-    
+    </introduction>
+    <answer>
+        <p>
+            For the automatic acceptance cutoff, we're looking for the test score that has <m>15\%</m> of scores to the right of it.  So that means that the area to the left is <m>1-.15=.85</m> (since the total area under the curve needs to be <m>1</m>).
+        </p>
+        <p>
+            So to find the cutoff score for automatic acceptance, we'll calculate NORM.INV(.85,525,55), which is approximately 582.  So a test score of at least 582 will lead to automatic acceptance under this new proposed policy.
+        </p>
+        <p>
+        <figure>
+        <caption>Personnel Testing Automatically Accept Normal Distribution powered by Desmos</caption>
+        <interactive xml:id="desmos-normal-accept" desmos="knzlxqy2jg" aspect="4:3" />
+        </figure>
+        </p>
+
+        <p>
+            For the automatic rejection cutoff, we're looking for the test score that has <m>10\%</m> of scores to the left of it.
+        </p>
+        <p>
+            So to find the cutoff score for automatic rejection, we'll calculate NORM.INV(.10,525,55), which is approximately 455.  So a test score of less than 455 will lead to automatic rejection under this new proposed policy.
+        </p>
+        <p>
+        <figure>
+        <caption>Personnel Testing Automatic Rejection Normal Distribution powered by Desmos</caption>
+        <interactive xml:id="desmos-normal-reject" desmos="dsj3ypbwya" aspect="4:3" />
+        </figure>
+        </p>
+    </answer>
 </exercise>
 
 
 <exercise>
     <title>Quality Control at PaperStock</title>
-    
+    <introduction>
     <p>
         The fiber content of a typical 1000-square-foot roll produced at the PaperStock Company manufacturing facility varies according to a <m>N(\mu,\sigma)</m> distribution.
     </p>
@@ -36,7 +63,7 @@
     </p>
 
     <p>
-        The variability in fiber content is 0.10 pounds when the process is <q>good</q> but increases to 0.15 pounds when the machine goes <q>bad</q>.
+        The variability in fiber content is <m>\sigma=0.10</m> pounds when the process is <q>good</q> but increases to <m>\sigma=0.15</m> pounds when the machine goes <q>bad</q>.
     </p>
 
     <p>
@@ -47,19 +74,42 @@ quality at PaperStock Company.
 <p>
     Calculate the probability that a given roll is rejected for a setting of <m>\mu=20</m> when the machine is <q>good</q> and when it is <q>bad</q>.
 </p>
+</introduction>
+<answer>
+    <p>
+        If the machine is <q>good</q>, then the probability a given roll is rejected is equal to
+        <me> P(X\lt 19.8)+P(X\gt 20.3) = NORM.DIST(19.8,20,.10)+(1-NORM.DIST(20.3,20,.10))\approx 0.0241\approx 2.41\% </me>
+    </p>
+    <p>
+        <figure>
+        <caption>Fiber Content Normal Distribution powered by Desmos</caption>
+        <interactive xml:id="desmos-normal-fiber-good" desmos="o08ajppgkz" aspect="4:3" />
+        </figure>
+        </p>
 
+        <p>
+        If the machine is <q>bad</q>, then the probability a given roll is rejected is equal to
+        <me> P(X\lt 19.8)+P(X\gt 20.3) = NORM.DIST(19.8,20,.15)+(1-NORM.DIST(20.3,20,.15))\approx 0.1140\approx 11.4\% </me>
+    </p>
+    <p>
+        <figure>
+        <caption>Fiber Content Normal Distribution powered by Desmos</caption>
+        <interactive xml:id="desmos-normal-fiber-bad" desmos="cwm050y2ox" aspect="4:3" />
+        </figure>
+        </p>
+</answer>
 </exercise>
 
 
 <exercise>
     <title>Overbooking by Airlines</title>
-    
+    <introduction>
     <p>
         We want to assess the benefits and drawbacks of airline overbooking.
     </p>
 
     <p>
-        For a flight with 200 seats, calculate the probability that:
+        An airline has a flight with 200 seats, and they sold 215 tickets for the flight.  Calculate the probability that:
         <ul>
             <li>
                 <p>
@@ -85,8 +135,20 @@ quality at PaperStock Company.
         Assume that the no-show rate is <m>10\%</m>.  (That is, assume that each ticketed passenger shows up with probability 0.90.)
     </p>
     <p>
-        Use the BINOM.DIST function and a data table to determine the probabilities.
+        Use the BINOM.DIST function in Excel to determine the probabilities.
     </p>
+
+    <p>
+        (If you finish this, try calculating these probabilities to see what happens if they overbook by more or less tickets than they did here.)
+    </p>
+
+    </introduction>
+
+    <answer>
+        <p>
+        <url href="external/sheets/AirlineOverbookingSolutions.xlsx" />
+        </p>
+    </answer>
     
 </exercise>
 

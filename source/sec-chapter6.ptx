@@ -4,9 +4,689 @@
   <title>Chapter 6</title>
 
 
+
+
 <subsection xml:id="subsec-probability">
     <title>Probability</title>
+<p>
+    In many situations, the uncertain quantity is a numerical quantity.  In the language of probability, it is called a <em>random variable</em>.
+  </p>
+
+<p>
+    A <em>probability distribution</em> lists all of the possible values of the random variable and their corresponding probabilities.
+</p>
+
+<p>
+    <em>Uncertainty</em> and <em>risk</em> are sometimes used interchangeably, but they are not really the same.  You typically have no control over uncertainty; it is something that simply exists.  In contrast, risk depends on your position.  Even if something is uncertain, there is no risk if it makes no difference to you.
+</p>
+
+<definition xml:id="def-sample-space">
+    <statement>
+        <p>
+            The <em>sample space</em> for an experiment consists of all possible outcomes e.g., if I'm flipping a coin, the sample space is <m>S=\{\text{heads},\text{tails}\}</m>.
+        </p>
+    </statement>
+</definition>
     
+<p>
+    Label the <m>n</m> outcomes in a sample space as <m>O_1,O_2,...,O_n</m>.  Let <m>P(O_i)</m> be the probability associated with outcome <m>O_i</m>.
+</p>
+
+<p>
+    Two probability facts:
+    <ul>
+        <li>
+            <p>
+                The probability associated with any outcome must be between <m>0</m> and <m>1</m>.
+            </p>
+        </li>
+        <li>
+            <p>
+                <m>0\leq P(O_i)\leq 1</m> for each outcome <m>O_i</m>.
+            </p>
+        </li>
+    </ul>
+</p>
+
+<p>
+    The sum of the probabilities over all possible outcomes must be equal to <m>1</m>.
+    <me> P(O_1)+P(O_2)+\cdots +P(O_n)=1 </me>
+</p>
+
+<definition xml:id="def-complement">
+    <statement>
+        <p>
+            The <em>complement</em>, <m>A^C</m>, is defined as all outcomes in the sample space that are not in <m>A</m>.
+        </p>
+    </statement>
+</definition>
+
+<statement>
+    <p>
+        <em>The complement rule:</em>
+        <me>P(A)+P(A^C)=1</me>
+    </p>
+    <p>
+        If we subtract <m>P(A)</m> from both sides of the above equation, we get:
+        <me> P(A^C)=1-P(A) </me>
+                    <image source="sheets/complement.png" width="100%"></image>
+
+    </p>
+</statement>
+
+<example>
+    <introduction>
+        <p>
+            Suppose we choose two consumers at random to try a new product, and we keep track of if each consumer likes or dislikes the product.  Consumers are equally likely to like or dislike this product (and those are the only options).  What is the probability that at least one dislikes the product?
+        </p>
+    </introduction>
+    <answer>
+        <p>
+            There are four outcomes here:
+            <ul>
+                <li>
+                    <p>
+                        Person 1 likes, Person 2 likes
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Person 1 likes, Person 2 dislikes
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Person 1 dislikes, Person 2 likes
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Person 1 dislikes, Person 2 dislikes
+                    </p>
+                </li>
+            </ul>
+        </p>
+        <p>
+            Three of these outcomes have at least one <q>dislike</q>, so the probability that at least one of the two consumers dislikes the product is <m>\frac{3}{4}=75\%=0.75</m>.
+        </p>
+    </answer>
+</example>
+
+
+<definition xml:id="def-intersection-union">
+    <statement>
+        <p>
+            The <em>intersection</em> of Events A and B represents the number of times when events A and B occur at the same time
+            <ul>
+                <li>
+                    <p>
+                        Notation: <m>A\cap B</m>
+                    </p>
+                </li>
+                <li>
+                <p>
+                    An outcome is in <m>A \cap B</m> if it is in <m>A</m> AND in <m>B</m>.
+                </p>
+            </li>
+            </ul>
+        </p>
+        The <em>union</em> of Events A and B represents the number of times when event A or event B or both occur.
+        <ul>
+            <li>
+                <p>
+                    Notation: <m>A\cup B</m>
+                </p>
+            </li>
+            <li>
+                <p>
+                    An outcome is in <m>A \cup B</m> if it is in <m>A</m> OR in <m>B</m>.
+                </p>
+            </li>
+        </ul>
+        <p>
+            
+        </p>
+    </statement>
+    <figure xml:id="figure-geogebra-union-intersection">
+        <caption>
+            <p>Union and Intersection (Made in GeoGebra by Vaibhav Zade)
+</p>
+<p>
+    Link to GeoGebra:  <url href="https://www.geogebra.org/m/grxxwm4c"></url>
+</p>
+
+            </caption>
+
+        <interactive platform="geogebra" aspect="13:6">
+            <slate xml:id="geogebra-union-intersection" surface="geogebra" material="grxxwm4c" material-width="1300" material-height="600"/>
+            </interactive>
+      </figure>
+</definition>
+
+
+<definition xml:id="def-mutually-exclusive">
+    <statement>
+        <p>
+            Two events are mutually exclusive if they have no outcomes in common.
+        </p>
+    </statement>
+</definition>
+
+
+<statement>
+    <p>
+        The <em>addition rule</em> for probabilities is used to calculate the probability of the union of events.  It depends on knowing whether or not two events are mutually exclusive.
+    </p>
+
+    <p>
+        <ul>
+            <li>
+                <p>
+                    For mutually exclusive events, 
+                    <me>P(A\cup B)=P(A)+P(B)</me>
+                </p>
+            </li>
+            <li>
+                <p>
+                    For events that are <em>not</em> mutually exclusive,
+                    <me>P(A\cup B)=P(A)+P(B)-P(A\cap B)</me>
+                </p>
+            </li>
+        </ul>
+    </p>
+</statement>
+
+
+
+<example>
+    <title>Computing the Probability of Mutually Exclusive Events</title>
+    
+    <introduction>
+        <p>
+            Assume we're rolling two 6-sided dice, and we're interested in the value of the sum of the two dice.  Below are the possible dice sums and the number of ways we could get a combination of two dice that add up to that sum.
+        </p>
+        <p>
+            <tabular>
+            <row>
+                <cell>Die Sum</cell>
+                <cell>Frequency</cell>
+            </row>
+
+            <row>
+                <cell>2</cell>
+                <cell>1</cell>
+            </row>
+
+            <row>
+                <cell>3</cell>
+                <cell>2</cell>
+            </row>
+
+            <row>
+                <cell>4</cell>
+                <cell>3</cell>
+            </row>
+
+            <row>
+                <cell>5</cell>
+                <cell>4</cell>
+            </row>
+
+            <row>
+                <cell>6</cell>
+                <cell>5</cell>
+            </row>
+
+            <row>
+                <cell>7</cell>
+                <cell>6</cell>
+            </row>
+
+            <row>
+                <cell>8</cell>
+                <cell>5</cell>
+            </row>
+
+            <row>
+                <cell>9</cell>
+                <cell>4</cell>
+            </row>
+
+            <row>
+                <cell>10</cell>
+                <cell>3</cell>
+            </row>
+
+            <row>
+                <cell>11</cell>
+                <cell>2</cell>
+            </row>
+
+            <row>
+                <cell>12</cell>
+                <cell>1</cell>
+            </row>
+
+            <row top="minor">
+                <cell>Sum</cell>
+                <cell>36</cell>
+            </row>
+
+            </tabular>
+        </p>
+    </introduction>
+
+    <task>
+        <statement>
+            <p>
+                Let <m>A=\{7,11\}</m>.  Find <m>P(A)</m>.
+            </p>
+        </statement>
+        <answer>
+            <p>
+                <m>P(A)=\frac{8}{36}</m>
+            </p>
+        </answer>
+    </task>
+
+    <task>
+        <statement>
+            <p>
+                Let <m>B=\{2,3,12\}</m>.  Find <m>P(B)</m>.
+            </p>
+        </statement>
+        <answer>
+            <p>
+                <m>P(B)=\frac{4}{36}</m>
+            </p>
+        </answer>
+    </task>
+
+    <task>
+        <statement>
+            <p>
+                Find <m>P(A\cup B)=P(A\text{ or }B)</m>.
+            </p>
+        </statement>
+        <answer>
+            <p>
+                <m>P(A\cup B)=\frac{8}{36}+\frac{4}{36}=\frac{12}{36}</m>
+            </p>
+        </answer>
+    </task>
+
+
+<task>
+        <statement>
+            <p>
+                Let <m>C=\{2,3,12\}</m>.  Find <m>P(C)</m>.
+            </p>
+        </statement>
+        <answer>
+            <p>
+                <m>P(C)=\frac{4}{36}</m>
+            </p>
+        </answer>
+    </task>
+
+    <task>
+        <statement>
+            <p>
+                Let <m>E=\{2,4,6,8,10,12\}</m>.  Find <m>P(E)</m>.
+            </p>
+        </statement>
+        <answer>
+            <p>
+                <m>P(E)=\frac{18}{36}</m>
+            </p>
+        </answer>
+    </task>
+
+    <task>
+        <statement>
+            <p>
+                Find <m>P(C\cap E)=P(C\text{ and }E)</m>.
+            </p>
+        </statement>
+        <answer>
+            <p>
+                <m>P(C\cap E)=P(\{2,12\})=\frac{2}{36}</m>
+            </p>
+        </answer>
+    </task>
+
+    <task>
+        <statement>
+            <p>
+                Find <m>P(C\cup E)=P(C\text{ or }E)</m>.
+            </p>
+        </statement>
+        <answer>
+            <p>
+                <m>P(C\cup E)=P(A)+P(B)-P(A\cap B)=\frac{4}{36}+\frac{18}{36}-\frac{2}{36}=\frac{20}{36}</m>
+            </p>
+        </answer>
+    </task>
+    
+
+    
+</example>
+
+
+
+<definition xml:id="def-condition-probability">
+    <statement>
+        <p>
+            <em>Conditional probability</em> is the probability that event A will occur given that event B has occurred.
+        </p>
+
+        <p>
+            This probability is denoted by <m>P(A|B)</m>, and is <q>the probability of A given B</q>.
+        </p>
+    </statement>
+</definition>
+
+
+<figure xml:id="figure-geogebra-conditional-prob">
+    <caption>(Made in GeoGebra by Virginia Keith)</caption>
+    <interactive xml:id="geogebra-conditional-prob" geogebra="db6dmGM9" aspect="9:5" />
+  </figure>
+
+<exercise>
+    <statement>
+        <p>
+            Which of the following is the formula used to calculate <m>P(A|B)</m>?
+        </p>
+    </statement>
+    <choices>
+        <choice correct="yes">
+            <statement>
+                <p>
+                    <m>\frac{P(A\cap B)}{P(B)}</m>
+                </p>
+            </statement>
+        </choice>
+        <choice>
+            <statement>
+                <p>
+                    <m>\frac{P(A\cap B)}{P(A)}</m>
+                </p>
+            </statement>
+        </choice>
+        <choice>
+            <statement>
+                <p>
+                    <m>\frac{P(A\cup B)}{P(A)}</m>
+                </p>
+            </statement>
+        </choice>
+        <choice>
+            <statement>
+                <p>
+                    <m>\frac{P(A\cup B)}{P(B)}</m>
+                </p>
+            </statement>
+        </choice>
+    
+    </choices>
+
+</exercise>
+
+
+<note>
+    <m>P(A\cap B)=P(B\cap A)</m>
+</note>
+
+
+<example>
+    <title>Conditional probability example</title>
+    
+    <introduction>
+        <p>
+            Let H be the event that a patient has a headache, and let T be the event that a patient has a brain tumor.
+        </p>
+        <p>
+            <ul>
+                <li>
+                    <p>
+                        <m>P(H|T)=0.99</m>
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        <m>P(H)=0.6</m>
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        <m>P(T)=0.0061</m>
+                    </p>
+                </li>
+            </ul>
+        </p>
+        <p>
+            What is the probability that a patient with a headache has a brain tumor?  (We're looking for <m>P(T|H)</m>.)
+        </p>
+    </introduction>
+
+    <answer>
+        <p>
+            <m>P(T|H)=\frac{P(T\cap H)}{P(H)}=\frac{P(H\cap T)}{P(H)}</m>.
+        </p>
+        <p>
+            To find <m>P(H\cap T)</m>, we need to use the information we're given, along with the formula for conditional probability that we saw earlier.
+        </p>
+        <p>
+            Using the formula for conditional probability, we get:
+            <me> P(H|T)=\frac{P(H\cap T)}{P(T)} </me>
+        </p>
+        <p>
+            If we multiply both sides of the equation above by <m>P(T)</m>, we'll get
+            <me> P(H\cap T)=P(T)\cdot P(H|T). </me>
+        </p>
+        <p>
+        Plugging in the values we were given in the problem, we get
+           <me> P(H\cap T)=(.0061)\cdot (0.99)\approx 0.00604 </me>
+        </p>
+        <p>
+            So <me> P(H|T)\approx\frac{0.00604}{.6}\approx 0.01. </me>
+        </p>
+    </answer>
+    
+</example>
+
+<example>
+    <title>Assessing Uncertainty at Bender Company</title>
+    
+    <introduction>
+        <p>
+            Bender Company supplies building materials to contractors and has a contract to fulfill an order by the end of July.  However, there's uncertainty about meeting this deadline because they aren't sure if they'll get the necessary materials from a supplier by mid-July.  Today is July 1st.  How can they assess this uncertainty?
+        </p>
+        <p>
+            Let A be the event that Bender meets its end-of-July deadline, and let B be the event that Bender receives the materials it needs from its supplier by the middle of July.
+        </p>
+        <p>
+            <em>Objective:</em> Apply probability rules to calculate the probability that Bender will meet its end-of-July deadline, given the information it has at the beginning of July.
+        </p>
+        <p>
+            Bender estimates that the chances of getting the materials on time are 2 out of 3, so that <m>P(B)=\frac{2}{3}</m>.
+        </p>
+        <p>
+            Bender estimates that if it receives the required materials on time, the chances of meeting the deadline are 3 out of 4, so that <m>P(A|B)=\frac{3}{4}</m>.
+        </p>
+        <p>
+            The uncertain situation is depicted graphically in the form of a <em>probability tree</em>.
+                        <image source="sheets/probtree.png" width="100%"></image>
+
+        </p>
+    </introduction>
+
+    <answer>
+        <p>
+            The addition rule for mutually exclusive events implies that
+            <me> P(A\cap B)+P(A\cap \bar{B})=\frac{1}{2}+\frac{1}{15}=\frac{17}{30}\approx 0.5667. </me>
+        </p>
+    </answer>
+    
+</example>
+
+
+<definition xml:id="def-independent-events">
+    <statement>
+        <p>
+           <ul>
+            <li>
+                <p>
+                    Two events are <em>independent</em> if the occurrence of one event has no impact on the occurrence of the other event.  The definition for two independent events is:
+                    <me>P(A|B)=P(A)</me>
+                </p>
+            </li>
+            <li>
+                <p>
+                    Events are <em>dependent</em> if the occurrence of one event affects the occurrence of another event.
+                </p>
+            </li>
+           </ul>
+        </p>
+    </statement>
+</definition>
+
+<statement>
+    <p>
+        The <em>multiplication rule</em> for probabilities is used to calculate the probability for intersection (or joint probability) of two events occurring.
+    </p>
+
+    <p>
+        It depends on knowing whether or not two events are independent or dependent.
+        <ul>
+            <li>
+                <p>
+                    For dependent events, <me>P(A\cap B)=P(B)\cdot P(A|B)</me>
+                </p>
+            </li>
+            <li>
+                <p>
+                    For independent events, <me>P(A\cap B)=P(A)\cdot P(B)</me>
+                </p>
+            </li>
+        </ul>
+    </p>
+  </statement>
+
+
+  <p>
+      Many things in our world involve some level of uncertainty.  We want to use tools from probability to make decisions and see what we can confidently say about whatever it is we're investigating.
+    </p>
+
+  <p> A <em>random variable</em> is a variable whose possible values are the result of some random process, or experiment. </p>
+
+
+<p>
+  Examples of Random Variables:
+  <ul>
+    <li>
+      <p>
+        Coin toss: The number of heads from tossing two coins
+      </p>
+    </li>
+    <li>
+      <p>
+        Dice: The outcome of rolling a die
+      </p>
+    </li>
+    <li>
+      <p>
+        Stock dividend: The expected dividend payment on a stock
+      </p>
+    </li>
+    <li>
+      <p>
+        Investment returns: The expected standard deviation of investment returns
+      </p>
+    </li>
+    <li>
+      <p>
+        Cars passing a road: The number of cars that drive through a certain intersection in a given time period
+      </p>
+    </li>
+  </ul>
+</p>
+
+
+
+
+
+<investigation>
+    <p>
+      The 2020 United States Census found the number of households of different sizes.  (Source: Table H2 from <url href="https://www.census.gov/data/tables/2023/demo/families/cps-2023.html" />)
+    </p>
+    <p>
+      Below are the probabilities for different values of household size.
+    </p>
+    <p>
+      <tabular>
+        <row header="yes" bottom="medium">
+          <cell header="yes" right="medium">Size</cell>
+          <cell right="medium"> 1 member</cell>
+          <cell right="medium">2 members</cell>
+          <cell>3 or more members</cell>
+        </row>
+        <row header="yes">
+          <cell right="medium">Probability</cell>
+          <cell right="medium">0.290</cell>
+          <cell right="medium">0.350</cell>
+          <cell>0.360</cell>
+        </row>
+      </tabular>
+    </p>
+    <p>
+      <image source="sheets/HouseholdBarChart.png" width="50%">
+      </image>
+    </p>
+    <p>
+      What was the average household size in the United States in 2020?
+    </p>
+  </investigation>
+
+
+
+
+  <definition>
+    <statement>
+  <p> 
+   
+    <ul>
+      <li>
+        <p>
+          The mean, or <em>expected value</em> of a discrete probability distribution is the weighted average of all outcomes of the random variable.
+        </p>
+        <me>E(X)=\mu=\sum_{i=1}^n x_iP(x_i)</me>
+      </li>
+      <li>
+        <p>
+          The <em>expected monetary value</em> is the mean when the discrete random variable is in dollars ($)
+        </p>
+      </li>
+      <li>
+        <p>
+          The <em>variance</em> of a discrete probability distribution measures the spread of the individual values around the mean.
+          </p>
+          <me>\sigma^2=\sum_{i=1}^n (x_i-\mu)^2P(x_i)</me>
+      </li>
+      <li>
+        <p>
+          The <em>standard deviation</em> of a discrete probability distribution measures the dispersion of the outcome of the random variable in relation to the mean.
+        </p>
+        <me>\sigma=\sqrt{\sigma^2}</me>
+      </li>
+    </ul>
+  
+  </p>
+  </statement>
+</definition>
+
+
+
 
 <exercise>
     <title>Market Return</title>
@@ -72,18 +752,190 @@ For each outcome, the investor has estimated the market return and assessed the 
 
 <subsection xml:id="subsec-discrete-continuous">
     <title>Discrete and Continuous Random Variables</title>
-    
+
+
+  <definition xml:id="def-RandomVariables">
+    <statement>
+        <p> Two Types of Random Variables:
+            <ul> 
+              <li> discrete random variable:  outcomes are whole numbers after performing an experiment</li>
+              <li> continuous random variable:  outcomes are any numerical value (including decimals or fractions) after performing an experiment </li>
+            </ul>
+        </p>
+    </statement>
+  </definition>
+
+
+  <exercise>
+    <statement>
+      <p>
+        Which of the following are discrete random variables?
+      </p>
+    </statement>
+    <choices multiplecorrect="yes" randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p>
+            The number of heads from tossing two coins
+          </p>
+        </statement>
+      </choice>
+      <choice correct="yes">
+        <statement>
+          <p>
+            The outcome of rolling a die
+          </p>
+        </statement>
+      </choice>
+      <choice correct="no">
+        <statement>
+          <p>
+            The expected dividend payment on a stock
+          </p>
+        </statement>
+      </choice>
+      <choice correct="no">
+        <statement>
+          <p>
+            The expected standard deviation of investment returns
+          </p>
+        </statement>
+      </choice>
+      <choice correct="yes">
+        <statement>
+          <p>
+            The number of cars that drive through a certain intersection in a given time period
+          </p>
+        </statement>
+      </choice>
+      <choice correct="no">
+        <statement>
+          <p>
+            The height of a random student at UCCS
+          </p>
+        </statement>
+      </choice>
+    </choices>
+  </exercise>
+
+
+
+<p>
+    For continuous distributions, instead of a list of possible values, there is a continuum of possible values, such as all values between 0 and 100, or all values greater than 0.
+</p>
+
+<p>
+    Instead of assigning probabilities to each individual value (since there are infinitely-many possible values), the total probability of 1 is spread over the interval.  The key to this spreading is called a <em>density function</em>, which acts a bit like a histogram.  The higher the value of the density function, the more likely values in that portion of the interval are to occur.
+</p>
+
+
 </subsection>
 
 <subsection xml:id="subsec-cont-dist">
     <title>Continuous Distributions and
 Density Functions</title>
+
+<definition xml:id="def-density-function">
+    <statement>
+        <p>
+            A <em>density function</em>, usually denoted by <m>f(x)</m>, specifies the probability distribution of a continuous random variable, <m>X</m>.
+            <ul>
+                <li>
+                    <p>
+                        The higher <m>f(x)</m> is, the more likely <m>x</m> is.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        The total area between the graph of <m>f(x)</m> and the horizontal axis, which represents the total probability, is equal to 1.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        <m>f(x)</m> is nonnegative for all possible values of <m>x</m>.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Probabilities are found from a density function as areas under the curve.
+                    </p>
+                    <p>
+                        <figure xml:id="figure-geogebra-normal-probability">
+            <caption>Normal Distribution Probability Calculator (Made in GeoGebra by Andreas Lindner) Area under the curve is the probability of being between the two values chosen.</caption>
+            <interactive xml:id="geogebra-normal-probability" geogebra="KzkYq4Bt" aspect="9:5" />
+          </figure>
+                    </p>
+                </li>
+            </ul>
+        </p>
+    </statement>
+</definition>
+    
     
 </subsection>
 
 <subsection xml:id="subsec-normal-dist">
     <title>The Normal Distribution</title>
     
+    <p>
+        The single most important distribution in statistics is the normal distribution (for reasons we'll see later).  It is a continuous distribution and the basis of the familiar symmetric bell-shaped curve.
+                    <image source="sheets/normaldist.png" width="100%"></image>
+
+    </p>
+
+   <question>
+    <p>
+        In the applet below, how does changing the mean and standard deviation change the normal distribution curve?
+    </p>
+   </question>
+
+<figure xml:id="figure-geogebra-normal-dist-changing-parameters">
+            <caption>Normal Distribution - Change mean and standard deviation (Made in GeoGebra by Meg Clemens)</caption>
+            <interactive xml:id="geogebra-normal" geogebra="QrNaGua4" aspect="9:5" />
+          </figure>
+
+
+<definition xml:id="def-standard-normal">
+            <statement>
+                <p>
+                    When the original random variable, <m>x</m>, follows a normal distribution, <m>z</m>-scores also follow a normal distribution with <m>\mu=0</m>, <m>\sigma=1</m>.  It is called the <em>standard normal distribution</em>.
+                </p>
+            </statement>
+        </definition>
+
+
+        <figure>
+            <caption>Graph of Standard Normal Distribution powered by Desmos</caption>
+            <interactive xml:id="desmos-standard-normal" desmos="elacje4bcl" aspect="4:3" />
+          </figure>
+
+
+<definition xml:id="def-standardizing">
+    <statement>
+        <p>
+            To <em>standardize</em> a variable, subtract its mean and then divide the difference by the standard deviation:
+            <me> z=\frac{x-\mu}{\sigma} </me>
+        </p>
+        <p>
+            Standardizing (also called finding the <m>z</m>-value) allows measuring variables with different means and/or standard deviations on a single scale.
+        </p>
+        <p>
+            A <m>z</m>-value tells us the number of standard deviations that the original value is to the right or left of the mean.
+            <ul>
+                <li>
+                    <p>
+                        If <m>z</m> is positive, the original value is to the right of the mean.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        If <m>z</m> is negative, the original value is to the left of the mean.
+                    </p>
+                </li>
+            </ul>
+        </p>
+    </statement>
+</definition>
 
 
 <exercise>
@@ -107,14 +959,79 @@ the standardizing formula to calculate the corresponding Z-value.
         
 </exercise>
 
+<definition xml:id="def-cdf">
+    <statement>
+        <p>
+            A <em>cumulative distribution</em>, <m>F(X)</m>, represents the probability that the random variable <m>X</m> is less than or equal to <m>x</m>: <m>P(X\leq x</m>
+        </p>
+        <p>
+            <m>F(X)</m> represents the area under the density function to the left of <m>x</m>.
+        </p>
+        <p>
+            <m>P(a\le X\le b)</m> is the area under the density function between <m>a</m> and <m>b</m>.
+            <me> P(a\le X\le b)=P(X\le b)-P(X\le a)=F(b)-F(a) </me>
+        </p>
+    </statement>
+</definition>
+
+<statement>
+<p>
+    Two types of calculations are typically made with normal distributions:  finding probabilities and finding percentiles.
+</p>
+<p>
+    Two functions are used for normal probability calculations return left-tail probabilities:
+    <ul>
+        <li>
+            <p>
+                <m>NORM.S.DIST(z,TRUE)</m> applies only to <m>N(0,1)</m> <q>standard normal</q> calculations
+            </p>
+        </li>
+        <li>
+            <p>
+                <m>NORM.DIST(x,\mu,\sigma,TRUE)</m> applies to any normal distributions
+            </p>
+        </li>
+    </ul>
+</p>
+</statement>
+
+<note>
+    <p>
+        TRUE (or 1) is used to obtain the cumulative normal probability (which is usually what is required in this class when we're working with continuous distributions).
+    </p>
+</note>
+
+
+<statement>
+<p>
+    Percentile calculations that take a probability and return a value are often called inverse calculations.
+</p>
+<p>
+    The Excel functions for normal percentile calculations are
+    <ul>
+        <li>
+            <p>
+                <m>NORM.INV(p,\mu,\sigma)</m> where <m>p</m> is a probability you supply and returns an <m>x</m> value
+            </p>
+        </li>
+        <li>
+            <p>
+                <m>NORM.S.INV(p)</m> applies to <q>standard normal</q> distribution calculations and returns a <m>z</m>-value
+            </p>
+        </li>
+    </ul>
+</p>
+    </statement>
+
+
 <exercise>
     <title>Using NORM.DIST to Compute Normal Probabilities</title>
-    
+    <introduction>
     <p>
         The distribution for customer demand (units per month) is normal with
 mean (<m>\mu</m>) = 750 and standard deviation (<m>\sigma</m>) = 100
     </p>
-
+</introduction>
     <task>
         <statement>
             <p>
@@ -169,20 +1086,219 @@ mean (<m>\mu</m>) = 750 and standard deviation (<m>\sigma</m>) = 100
             </p>
         </answer>
     </task>
+
+    <task>
+        <statement>
+            <p>
+                Check that the Empirical Rule requirement that approximately <m>95\%</m> of the data is within 2 standard deviations.
+            </p>
+        </statement>
+        <answer>
+            <p>
+                The mean is <m>750</m>, and the standard deviation is <m>100</m>, so if we go up and down from the mean by 2 standard deviations, we will be looking at the interval between <m>550</m> and <m>950</m>.
+            </p>
+            <p>
+                <m>P(550\le X\le 950)=NORM.DIST(950,750,100,1)-NORM.DIST(550,750,100,1)\approx .954\approx 95.4\%</m>
+            </p>
+        </answer>
+    </task>
     
 </exercise>
 
 
 </subsection>
 
+<subsection xml:id="subsec-central-limit-theorem">
+    <title>Central Limit Theorem</title>
+
+    <p>
+    In addition to knowing how individual data values vary about the mean for a population, statisticians are interested in knowing how the means of samples of the same size taken from the same population vary about the population mean.  (i.e., how do groups of data compare to the overall data?)  This leads to arguably the most important topic in all of statistics, which is called the <em>Central Limit Theorem</em>.
+  </p>
+
+  <theorem xml:id="thm-Central-Limit">
+  <statement>
+    <p>
+      In short, the <em>Central Limit Theorem</em> says:
+    </p>
+    <p>
+      For any population distribution with a sufficiently large sample, the sample means are normally distributed.
+    </p>
+  </statement>
+</theorem>
+
+<p>
+    To see this, you can explore using the applet below to draw samples from a normal distribution and explore how sample means behave.
+  </p>
+  <p>
+    <em> To change the sample size, enter <q><m>n=\#</m></q> for the number you want to be the sample size. </em>
+  </p>
+    <p>(This applet was made in GeoGebra by Steve Phelps.)
+      <p>
+                  Link to GeoGebra:  <url href="https://www.geogebra.org/m/kUmJeEwx"></url>
+                </p>
+              
+              <interactive xml:id="geogebra-samplingdist" geogebra="kUmJeEwx" width="90%" aspect="9:5" shift-drag-zoom="yes" toolbar="yes" reset-icon="yes" algebra-input="yes" />
+            
+  </p>
+
+<p>
+    There are three important properties that describe the distribution of sample means:
+    <ol>
+      <li>
+        <p>
+          The sampling distribution of the mean of a random variable drawn from <em>any population</em> is approximately normal for sufficiently large sample size.  The larger the sample size, the more closely the sample distribution resembles a normal distribution.
+        </p>
+      </li>
+      <li>
+        <p>
+          The mean of the sample means will be the same as the population mean; that is, <me>\mu_{\overline{x}}=\mu</me>.
+        </p>
+      </li>
+      <li>
+        <p>
+          The standard deviation of the sample means will be smaller than the standard deviation of the population; specifically, <me>\sigma_{\overline{x}}=\frac{\sigma}{\sqrt{n}}.</me>
+        </p>
+      </li>
+    </ol>
+  </p>
+
+<p>
+  There are basically three scenarios that come up that involve the use of the Central Limit Theorem:
+  <ol>
+    <li>
+      <p>
+        If the samples are drawn from a normal population, then the sampling distribution of the sample means will also be normally distributed regardless of the size of the samples.
+      </p>
+    </li>
+    <li>
+      <p>
+        The sampling distribution of the sample means will be normally distributed when samples of size <m>n\geq 30</m> are drawn from a population that is not necessarily normal.
+      </p>
+    </li>
+    <li>
+      <p>
+        If samples of size <m>n\lt 30</m> are drawn from a population that is not necessarily normal, then the Central Limit Theorem does not apply and we cannot draw conclusions about the sampling distribution of the sample means.
+      </p>
+    </li>
+  </ol>
+</p>
+
+<p>
+    Below is a nice video with more explanation about the Central Limit Theorem in case you're interested.
+</p>
+
+<p>
+    <figure>
+      <caption> 3Blue1Brown Video: <q>But what is the Central Limit Theorem?</q>
+      </caption>
+      <video youtube="zeJD6dqJ5lo"/>
+    </figure>  
+  
+  </p>
+    
+</subsection>
+
 <subsection xml:id="subsec-random-variable">
     <title>The Probability Distribution of a Random Variable</title>
+
+    <p>
+        We've been discussing the Normal Distribution, which is <em>continuous</em>.  Now we're going to discuss probability distributions of <em>discrete</em> random variables.
+    </p>
+    <p>
+        To specify the probability distribution of <m>X</m>, we need to specify its possible values and their probabilities.  We assume that there are <m>k</m> possible values, denoted by <m>x_1,x_2,...,x_k</m>.
+    </p>
+    <p>
+        The probability of a typical value <m>x_i</m> is denoted in one of two ways, either <m>P(X=x_i)</m> or <m>p(x_i)</m>.
+    </p>
+
+    <p>
+        Probability distributions must satisfy two criteria:
+        <ul>
+            <li>
+                <p>
+                    The probabilities must be nonnegative.
+                </p>
+            </li>
+            <li>
+                <p>
+                    They must sum to 1.
+                </p>
+            </li>
+        </ul>
+    </p>
     
 </subsection>
 
 <subsection xml:id="subsec-binomial">
     <title>The Binomial Distribution</title>
     
+
+    <definition xml:id="def-Binomial">
+    <statement>
+      <p>
+        A <em>binomial experiment</em> is a probability experiment possessing the following characteristics:
+        <ol>
+          <li>
+            <p>
+              It has a fixed number of trials, <m>n</m>.
+            </p>
+          </li>
+          <li>
+            <p>
+             Each trial has only two possible outcomes:  success or failure.
+            </p>
+          </li>
+          <li>
+            <p>
+              The probability of success, <m>p</m>, and the probability of failure, <m>q</m>, are constant.
+            </p>
+          </li>
+          <li>
+            <p>
+              Each trial is independent of the other trials.
+            </p>
+          </li>
+        </ol>
+      </p>
+
+      <p>
+        The outcomes of a binomial experiment and the corresponding probabilities of these outcomes are called a <em>binomial distribution</em>.
+      </p>
+
+
+    </statement>
+  </definition>
+
+<p>
+    Define <m>X</m> to be the random number of successes in the <m>n</m> trials.  Then <m>X</m> has a binomial distribution with parameters <m>n</m> and <m>p</m>.
+</p>
+
+<figure xml:id="figure-geogebra-binomial-pmf">
+                <caption>Binomial Distribution - Interactive (Made in GeoGebra by Vivax Solutions)</caption>
+                <interactive platform="geogebra" aspect="1600:1600">
+                    <slate xml:id="geogebra-binomial-pmf" surface="geogebra" material="mx4qqb7s" material-width="900" material-height="900"/>
+                    </interactive>
+            </figure>
+
+<statement>
+
+    <p>
+        It can be shown that the mean and standard deviation of a binomial distribution with parameters <m>n</m> and <m>p</m> are given by the following equations:
+        <me> E(X)=\mu=np </me>
+        <me> Stdev(X)=\sigma=\sqrt{np(1-p)} </me>
+    </p>
+
+    </statement>
+
+    <p>
+        In Excel:
+        </p>
+        <p>
+          <m>\text{The formula is } BINOM.DIST(x,n,p,\text{cumulative})\text{, where }\text{cumulative=TRUE (x or fewer successes) or FALSE (exactly x successes)}</m>
+        </p>
+        <p>
+        <me>\boxed{ P(X\leq x)=BINOM.DIST(x,n,p,TRUE)\;\;\;\text{ and }\;\;\; P(X=x)=BINOM.DIST(x,n,p,FALSE) }</me>
+      </p>
 
 
 <exercise>
@@ -206,12 +1322,68 @@ has a 0.2 probability of making a purchase. Find the probability that exactly
     </answer>
 </exercise>
 
-[insert stuff about TRUE/FALSE for discrete distributions like this in Excel]
 
+<exercise>
+  <title>Binomial Matching Activity</title>
+  
+  <p>
+    Go to this link to do a matching activity to practice calculating probabilities for binomial distributions:  <url href="https://student.desmos.com/join/639uu8">Link to Desmos Binomial Matching Activity</url>  (After clicking on the link, you can choose <q>Continue without signing in</q>.)  
+    </p>
+    <p>
+        (Below are the answers to this activity.)
+    </p>
+  <answer>
+    <p>
+      <tabular>
+        <row>
+          <cell>10</cell>
+          <cell>A</cell>
+        </row>
+        <row>
+          <cell>9</cell>
+          <cell>C</cell>
+        </row>
+        <row>
+          <cell>8</cell>
+          <cell>E</cell>
+        </row>
+        <row>
+          <cell>7</cell>
+          <cell>F</cell>
+        </row>
+        <row>
+          <cell>6</cell>
+          <cell>B</cell>
+        </row>
+        <row>
+          <cell>5</cell>
+          <cell>Q</cell>
+        </row>
+        <row>
+          <cell>4</cell>
+          <cell>Z</cell>
+        </row>
+        <row>
+          <cell>3</cell>
+          <cell>P</cell>
+        </row>
+        <row>
+          <cell>2</cell>
+          <cell>U</cell>
+        </row>
+        <row>
+          <cell>1</cell>
+          <cell>T</cell>
+        </row>
+      </tabular>
+    </p>
+  </answer>
+  
+</exercise>
 
 <exercise>
     <title>Daily Sales at a Supermarket</title>
-    
+    <introduction>
     <p>
         Historical data indicate that the amount spent per customer at a supermarket is normally distributed with mean <m>\mu=\$85</m> and standard deviation is <m>\sigma=\$30</m>.  If 500 customers shop daily, calculate <m>\mu</m> and <m>\sigma</m> for the number of customers who spend at least <m>\$100</m>.  Then calculate the probability that at least <m>30\%</m> of all customers spend at least <m>\$100</m>.
     </p>
@@ -219,6 +1391,13 @@ has a 0.2 probability of making a purchase. Find the probability that exactly
     <p>
         [insert Excel file]
     </p>
+    </introduction>
+
+    <answer>
+        <p>
+            [insert answers....]
+        </p>
+    </answer>
     
 </exercise>
 
@@ -228,10 +1407,66 @@ has a 0.2 probability of making a purchase. Find the probability that exactly
 <subsection xml:id="subsec-poisson-exponential">
     <title>The Poisson and Exponential Distributions</title>
     
+<p>
+    Two other examples of probability distributions are the <em>Poisson Distribution</em> and the <em>Exponential Distribution</em>.
+</p>
 
+<p>
+    In many statistical applications, these distributions play a less important role than the binomial and the normal distributions.  However, in many applied management science models, the Poisson and exponential distributions are key distributions.
+</p>
+
+<p>
+    For example, much of the study of probabilistic inventory models, queuing models, and reliability models relies heavily on these two distributions.
+</p>
+
+<definition xml:id="def-Poisson">
+    <statement>
+        <p>
+            The <em>Poisson distribution</em> is a discrete distribution.  It usually applies to the <em>number</em> of occurrences of an event occurring within a specified period of time or space.
+        </p>
+        <p>
+            Its possible values are all of the nonnegative integers:  0, 1, 2, and so on <ndash/> there is no upper limit.
+        </p>
+        <p>
+            Even though there is an infinite number of possible values, this causes no real problems because the probabilities of all sufficiently large values are very close to zero.
+        </p>
+        <p>
+            The Poisson distribution is characterized by a single parameter, usually labeled <m>\lambda</m> (Greek lambda), which must be positive.
+            <ul>
+                <li>
+                    <p>
+                        <m>\lambda</m> is often called a rate <ndash/> arrivals per hour, for example
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        <m>\lambda</m> is both the mean and the variance of the Poisson distribution
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        <m>\sigma=\sqrt{\lambda}</m>
+                    </p>
+                </li>
+            </ul>
+        </p>
+    </statement>
+</definition>
+
+<statement>
+<p>
+          In Excel, we'll use the formula:
+          <me>\boxed{POISSON.DIST(x,\lambda,\text{cumulative})}</me>
+          where cumulative=TRUE (<m>x</m> or fewer occurrences) or FALSE (exactly <m>x</m> occurrences).
+        </p>
+    </statement>
+
+    <p>
+     <image source="sheets/PoissonExample.png" width="100%"></image>
+    </p>
 
 <exercise>
-    <title>Managin TV Inventory</title>
+    <title>Managing TV Inventory</title>
     
 <p>
     A department store needs to
@@ -259,6 +1494,105 @@ a Poisson distribution.
     
 </exercise>
 
+
+</subsection>
+
+
+<subsection xml:id="subsec-exponential-distribution">
+    <title>Exponential Distribution</title>
+
+
+    <definition>
+
+    <p>
+        
+        The exponential probability distribution is a continuous distribution commonly used in business to measure the time between customer arrivals or the time between failures in a business process
+
+    </p>
+
+    <p>
+        The mathematical expression that describes the shape of the curve for the exponential probability distribution is called the exponential probability density function:
+        <me>f(x)=\lambda e^{-\lambda x}\text{, where }\lambda=\text{the mean number of occurrences over an interval}</me>
+    </p>
+
+    <p>
+        Recall the we saw <m>\lambda</m> previously when the discrete Poisson distribution was introduced.  It is not a coincidence that we are using <m>\lambda</m> in both of these distributions.  A <em>discrete</em> random variable that follows a Poisson distribution with a mean equal to <m>\lambda</m> has a counterpart <em>continuous</em> random variable that follows the exponential distribution with a mean equal to <m>\mu=\frac{1}{\lambda}</m>.
+    </p>
+
+    <p>
+(If the number of events occurring during an interval of time has a Poisson distribution, then the time between events is exponentially distributed.)
+        </p>
+
+    <p>
+        It is easy to confuse the two -- try to remember that <m>\lambda</m> is a countable (discrete) rate while <m>\mu</m> is a measurable (continuous) interval.
+    </p>
+
+    <p>
+        A small bit of good news:  the standard deviation for an exponential distribution is equal to its mean.  That is, <m>\sigma=\mu=\frac{1}{\lambda}</m>.
+    </p>
+
+    </definition>
+
+
+  
+
+    <p>
+    The only parameter in the formula is <m>\lambda</m>.  Let's look at how it impacts the shape of the distribution.
+
+    <figure>
+        <caption>Exponential Distribution powered by Desmos</caption>
+        <interactive xml:id="desmos-expon" desmos="kq2tps7jbe" aspect="4:3" />
+      </figure>
+
+    </p>
+
+
+<p>
+     <image source="sheets/ExponDist.png" width="100%"></image>
+    </p>
+    
+</subsection>
+
+<subsection xml:id="subsec-conclusion">
+    <title>Conclusion</title>
+    
+<p>
+    The normal distribution is the cornerstone for much of statistical theorey.
+    <ul>
+        <li>
+            <p>
+                As you will see in later chapters on statistical inference and regression, an assumption of normality is behind most of the procedures we use.
+            </p>
+        </li>
+        <li>
+            <p>
+                Therefore, it is important for you to understand the properties of the normal distribution and how to work with it in Excel.
+            </p>
+        </li>
+    </ul>
+</p>
+
+<p>
+    The binomial, Poisson, and exponential distributions are also important, although not used as frequently as the normal distribution in our textbook.
+    <ul>
+        <li>
+            <p>
+                The examples we have discussed indicate how these distributions can be used in various business situations.
+            </p>
+        </li>
+    </ul>
+</p>
+
+<p>
+    Finally, when a situation involves uncertainty, the rules of probability are relevant.
+    <ul>
+        <li>
+            <p>
+                Although we haven't discussed the mathematical details of probability in much depth, you must be familiar with the basic rules of probability discussed here.
+            </p>
+        </li>
+    </ul>
+</p>
 
 </subsection>
 

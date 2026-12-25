@@ -7,7 +7,25 @@
     <title>Introduction to Regression</title>
     
 <p>
-    say stuff about what regression is and what the variables are.....
+    In every regression study, there is a single variable that we are trying to explain or predict, called the <em>dependent</em> variable, often denoted as <m>y</m>.
+    <ul>
+        <li>
+            <p>
+                It is also called the <em>response</em> variable or the <em>target</em> variable.
+            </p>
+        </li>
+    </ul>
+</p>
+
+<p>
+    To help explain or predict the dependent variable, we use one or more <em>explanatory</em> variables, often denoted as <m>x_1,x_2,</m> etc.
+    <ul>
+        <li>
+            <p>
+                They are also called <em>independent</em> or <em>predictor</em> variables.
+            </p>
+        </li>
+    </ul>
 </p>
 
 
@@ -44,7 +62,42 @@
 
 
 <p>
-    Include some examples with pictures.....
+    Some examples:
+
+    <ul>
+        <li>
+            <p>
+                How do wages of employees depend on years of experience, years of education, and type of position?
+            </p>
+        </li>
+        <li>
+            <p>
+                How does the current price of a stock depend on its own past
+values, as well as the current and past values of a market index?
+            </p>
+        </li>
+        <li>
+            <p>
+                How does a company's current sales level depend on its current and
+past advertising levels, the advertising levels of its competitors,
+and the company's own past sales levels, and the general level of
+the market?
+            </p>
+        </li>
+        <li>
+            <p>
+                How does the total cost of producing a batch of items depend on
+the total quantity of items that have been produced?
+            </p>
+        </li>
+        <li>
+            <p>
+                How does the selling price of a house depend on such factors as the
+appraised value of the house, the square footage, the number of
+bedrooms, and the number of bathrooms?
+            </p>
+        </li>
+    </ul>
 </p>
 
 <definition xml:id="def-cross-sec-time-series">
@@ -75,13 +128,29 @@
 </definition>
 
 
-<definition xml:id="def-single-multiple-regression">
+<definition xml:id="def-simple-multiple-regression">
     <statement>
         <p>
-            
+            <ul>
+                <li>
+                    <p>
+                        If there is a single explanatory variable, the analysis is called <em>simple regression</em>.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        If there are several explanatory variables, it is called <em>multiple regression</em>.
+                    </p>
+                </li>
+            </ul>
         </p>
     </statement>
 </definition>
+
+<p>
+    Regression can be <em>linear</em> (<em>straight-line</em> relationships) or <em>nonlinear</em>.
+     <image source="sheets/linear.png" width="100%"></image>
+</p>
 
 
 <p>
@@ -115,35 +184,48 @@
 </p>
 
 <p>
-    .....insert geogebra link with  moving points and correlation coefficients.....
+     <image source="sheets/correlation.png" width="100%"></image>
 </p>
 
 <example>
     <title>Sales versus Promotions at Pharmex</title>
-    
+    <introduction>
     <p>
         Pharmex has collected data from 50 randomly selected metropolitan regions
 to see how effective its advertising and other promotional activities are.
     </p>
     <p>
-        [insert Excel file]
+        <url href="external/sheets/Drugstore_Sales.xlsx" />
     </p>
     <p>
-        There are two variables: Pharmex’s promotional expenditures as a percentage
-of those of the leading competitor (“Promote”) and Pharmex’s sales as a
-percentage of those of the leading competitor (“Sales”).
+        There are two variables: Pharmex's promotional expenditures as a percentage
+of those of the leading competitor (<q>Promote</q>) and Pharmex's sales as a
+percentage of those of the leading competitor (<q>Sales</q>).
     </p>
 
     <p>
         Use a scatterplot to examine the relationship between promotional expenditures and sales at Pharmex.
     </p>
+    </introduction>
+
+    <answer>
+        <p>
+            (Note that we haven't included units/descriptions of these variables in the scatterchart below.)
+        </p>
+        <p>
+            <image source="sheets/PharmexScatterplot.png" width="100%"></image>
+        </p>
+        <p>
+            It looks like large promotional expenditures tend to <q>cause</q> larger values of sales.
+        </p>
+    </answer>
     
 </example>
 
 
 <example>
     <title>Explaining Overhead Costs at Bendrix</title>
-    
+    <introduction>
     <p>
         A company manufactures various types of parts for automobiles.  The manager of the company wants to get a better understanding of overhead costs.
     </p>
@@ -152,7 +234,7 @@ percentage of those of the leading competitor (“Sales”).
         The data file below contains observations of overhead costs, machine hours, and the number of production runs at the company.
     </p>
     <p>
-        [insert Excel file]
+        <url href="external/sheets/Overhead_Costs.xlsx" />
     </p>
     <p>
         We want to use scatterplots to examine the relationships among overhead, machine hours, and production runs at Bendrix.
@@ -160,6 +242,53 @@ percentage of those of the leading competitor (“Sales”).
     <p>
         (Each observation/row corresponds to a single month.)
     </p>
+    </introduction>
+    <task>
+        <statement>
+            <p>
+        Examine scatterplots between each explanatory variable (Machine Hours and Production Runs) and the dependent variable (Overhead).
+            </p>
+        </statement>
+        <answer>
+            <p>
+                <image source="sheets/MachineHoursvsOverhead.png" width="100%"></image>
+                <image source="sheets/ProductionRunsvsOverhead.png" width="100%"></image>
+            </p>
+        </answer>
+    </task>
+
+    <task>
+        <statement>
+            <p>
+                Create a time-series graph for Overhead to show how it changes over time.
+            </p>
+        </statement>
+        <answer>
+            <p>
+                <image source="sheets/OverheadTimeSeries.png" width="100%"></image>
+            </p>
+            <p>
+                There doesn't appear to be an apparent time series trend or pattern here.
+            </p>
+        </answer>
+    </task>
+
+    <task>
+        <statement>
+            <p>
+                Create a scatterplot showing Production Runs versus Machine Hours.
+            </p>
+        </statement>
+        <answer>
+            <p>
+                <image source="sheets/ProductionRunsvsMachineHours.png" width="100%"></image>
+            </p>
+            <p>
+                The scatterplot doesn't indicate a relationship worth pursuing between these two variables.
+            </p>
+        </answer>
+    </task>
+    
     
 </example>
 
@@ -217,7 +346,8 @@ percentage of those of the leading competitor (“Sales”).
     
 <p>
     Scatterplots are especially useful for identifying <em>outliers</em> <ndash/> observations that fall outside of the general pattern of the rest of the observations.
-    [include example!!!]
+    <image source="sheets/2024Movies.png" width="100%"></image>
+    <image source="sheets/MedalistsScatter.png" width="100%"></image>
     <ul>
         <li>
             <p>
@@ -266,14 +396,14 @@ ways to deal with it.
                 </p>
             </li>
         </ul>
-        [insert example image!!!]
+        <image source="sheets/unequalvariance.png" width="100%"></image>
     </p>
 </subsection>
 
 <subsection xml:id="subsec-scatterplots-no-relationship">
     <title>Scatterplots:  No Relationship</title>
     <p>
-        A scatterplot can provide one other useful piece of information:                      It can indicate that there is no relationship between a pair of variables.  (At least no relationship worth pursuing.)
+        A scatterplot can provide one other useful piece of information:  It can indicate that there is no relationship between a pair of variables.  (At least no relationship worth pursuing.)
 
         <ul>
            
@@ -296,7 +426,7 @@ need for further analysis.
                 </p>
             </li>
         </ul>
-        [insert example image!!!!]
+        <image source="sheets/correl0.png" width="100%"></image>
     </p>
 </subsection>
 
@@ -314,17 +444,150 @@ where there is a <em>single</em> explanatory variable (<m>x</m>).
     </p>
     <p>
         A simple regression model will be of the form
-        <me> \hat{y}=b_0+b_1x</me>
+        <me> \hat{y}=a+bx</me>
     </p>
 
 <p>
-    stuff about least squares and multiple regression, etc.
+    A regression model with more than one independent variable is called a <em>multiple regression</em> model.
 </p>
+<p>
+    A multiple regression model will be of the form
+    <md>
+        \hat{y}=a+b_1x_1+b_2x_2+\cdots+b_kx_k
+    </md>
+    
+</p>
+
+<definition xml:id="def-residual">
+    <statement>
+        <p>
+            The regression line will usually not pass through each of the data points.  Hence, there is error between the true value of <m>y</m> from the data and the value, <m>\hat{y}</m>, predicted by the regression line.  This difference is called the <em>residual</em>, <m>e_i</m>.
+        </p>
+    </statement>
+</definition>
+
+
+<figure>
+    <caption>Regression Line with Error powered by Desmos</caption>
+    <interactive xml:id="desmos-regression-error-again" desmos="zgizpxbhxz" aspect="4:3" />
+  </figure>
+
+  <exercise>
+    <introduction>
+        <p>
+            Let's look at the regression model below and think about the actual versus the predicted <m>y</m>-values.
+        </p>
+        <figure>
+            <caption>Regression Line Error powered by Desmos</caption>
+            <interactive xml:id="desmos-regression-error-example" desmos="23aj4jd4nw" aspect="4:3" />
+          </figure>
+    </introduction>
+    <task>
+        <statement>
+            <p>
+                For <m>x=1</m>, what is the corresponding <m>y</m>-value, and what is <m>\hat{y}</m>?
+            </p>
+        </statement>
+        <choices>
+            <choice correct="yes">
+                <statement>
+                    <p>
+                        <m>y=3</m>
+                    </p>
+                    <p>
+                        <m>\hat{y}\approx 1.581</m>
+                    </p>
+                </statement>
+            </choice>
+            <choice correct="no">
+                <statement>
+                    <p>
+                        <m>y\approx 1.581</m>
+                    </p>
+                    <p>
+                        <m>\hat{y}\approx 3</m>
+                    </p>
+                </statement>
+            </choice>
+            <choice correct="no">
+                <statement>
+                    <p>
+                        <m>y=1</m>
+                    </p>
+                    <p>
+                        <m>\hat{y}=1</m>
+                    </p>
+                </statement>
+            </choice>
+        
+        </choices>
+    </task>
+    <task>
+        <statement>
+            <p>
+                For <m>x=1</m>, what is <m>y-\hat{y}</m>?
+            </p>
+        </statement>
+        <choices>
+            <choice correct="yes">
+                <statement>
+                    <p>
+                        <m>y-\hat{y}\approx 3-1.581=1.419</m>
+                    </p>
+                </statement>
+            </choice>
+            <choice correct="no">
+                <statement>
+                    <p>
+                        <m>y-\hat{y}\approx 0.5-1.581=-1.081</m>
+                    </p>
+                </statement>
+            </choice>
+            <choice correct="no">
+                <statement>
+                    <p>
+                        <m>y-\hat{y}\approx 0.5-0=0.5</m>
+                    </p>
+                </statement>
+            </choice>
+        
+        </choices>
+    </task>
+  </exercise>
+
+
+<definition xml:id="def-least-squares">
+    <statement>
+        <p>
+            The mathematical procedure that is used to find the regression line is the <em>least squares method</em>.  The least squares method aims to minimize the total squared error between the values of <m>y</m> and <m>\hat{y}</m>.  This sum is also called the <em>sum of squares error (SSE)</em>, and is definted by the formula
+            <me>
+                SSE=\sum_{i=1}^n (y_i-\hat{y_i})^2.
+            </me>
+
+            Minimizing the SSE results in the best fitting line through the data points.
+        </p>
+    </statement>
+
+    <figure xml:id="figure-geogebra-SSE">
+        <caption>
+            <p>Least Squares Visualization (Made in GeoGebra by Ivan Gatewood)
+                </p>
+                <p>
+                    Link to GeoGebra:  <url href="https://www.geogebra.org/m/tRUGb6Hg"></url>
+                </p>
+            </caption>
+
+        <interactive platform="geogebra" aspect="9:5">
+            <slate xml:id="geogebra-SSE" surface="geogebra" material="tRUGb6Hg" material-width="1350" material-height="750"/>
+            </interactive>
+      </figure>
+
+</definition>
 
 
 <example>
     <title>Sales vs. Promotions (continued)</title>
-    
+    <introduction>
     <p>
         Find the least squares line for sales as a function of promotional expenses at
 Pharmex using both of the following approaches:
@@ -342,37 +605,121 @@ Pharmex using both of the following approaches:
 </ul>
     </p>
     <p>
-        [insert Excel file]
+         <url href="external/sheets/Drugstore_Sales.xlsx" />
     </p>
+    </introduction>
+
+    <answer>
+        <p>
+            [insert solutions]
+        </p>
+    </answer>
     
 </example>
 
 <note>
     <p>
-        The methods in the example above apply only 
+        The methods in the example above apply only when there is a single <m>x</m> variable.
     </p>
 </note>
 
 
 <example>
     <title>Sales vs. Promotions (continued) using LINEST function</title>
-    
+    <introduction>
+        
     <p>
         We can also use Excel's LINEST function to find the regression model.  (It is a strange function, and we generally don't recommend it, but it is available for simple or multiple regression.)
     </p>
 
     <p>
-        [insert Excel file]
+         <url href="external/sheets/Drugstore_Sales.xlsx" />
     </p>
+    </introduction>
+
+    <answer>
+        <p>
+            [include solutions]
+        </p>
+    </answer>
     
 </example>
 
 
+
+</subsection>
+
+<subsection xml:id="subsec-standard-error">
+    <title>Standard Error of Estimate</title>
+    
 <p>
-    ....put stuff in about standard error of estimate and R-squared
+    The magnitude of the residuals provide a good indication of how useful the regression line is for predicting <m>y</m> values from <m>x</m> values.  Because there are numerous residuals, it is useful to summarize them with a single numerical measure.
+    <ul>
+        <li>
+            <p>
+                This measure is called the <em>standard error of estimate</em> and is denoted by <m>s_e</m>.
+            </p>
+        </li>
+        <li>
+            <p>
+                It is essentially the standard deviation of the residuals, and is given by this equation:
+                <md>
+                    s_e=\sqrt{\frac{\sum e_i^2}{n-2}}
+                </md>
+                
+            </p>
+        </li>
+    </ul>
+</p>
+<p>
+    In general, the standard error of estimate indicates the level of accuracy of predictions made from the regression equation.  The smaller it is, the more accurate predictions tend to be.
 </p>
 
 
+</subsection>
+
+<subsection xml:id="subsec-R-Square">
+    <title>The Percentage of Variation:  R-Square</title>
+
+    <definition xml:id="def-Rsquared">
+        <statement>
+            <p>
+                <m>R^2</m> is an important measure of the goodness of fit of the least squares line.
+                <ul>
+                    <li>
+                        <p>
+                            It is the percentage of variation of the dependent variable explained by the regression.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            It always ranges between 0 and 1.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            The better the linear fit is, the closer <m>R^2</m> is to 1.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Formula for <m>R^2</m>:
+                            <md>
+                                R^2=1-\frac{\sum e_i^2}{\sum(y_i-\bar{y})^2}
+                            </md>
+                            
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            In simple linear regression, <m>R^2</m> is the square of the correlation between <m>x</m> and <m>y</m>.
+                        </p>
+                    </li>
+                </ul>
+            </p>
+        </statement>
+    </definition>
+    
 </subsection>
 
 
@@ -380,23 +727,88 @@ Pharmex using both of the following approaches:
     <title>Multiple Regression</title>
 
     <p>
-        ...put stuff in about this....
+        To obtain improved fits in regression, several explanatory variables could be included in the regression equation.  This is the realm of <em>multiple regression</em>.
+    </p>
+    <p>
+        Graphically, you are no longer fitting a <em>line</em> to a set of points.  If there are two explanatory variables, you are fitting a <em>plane</em> to data in three-dimensional space.
+    </p>
+    <p>
+        <ul>
+            <li>
+                <p>
+                    The regression equation is still estimated by the least squares method, but it is not practical to do this by hand.
+                </p>
+            </li>
+            <li>
+                <p>
+                    There is a slope term for each explanatory variable in the equation, but the interpretation of these terms is different.
+                </p>
+            </li>
+            <li>
+                <p>
+                    The standard error of estimate and <m>R^2</m> summary measures are almost exactly as in simple regression.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Many <em>types</em> of explanatory variables can be included in the regression equation.
+                </p>
+            </li>
+        </ul>
     </p>
 
+    <p>  General multiple regression equation:
+        <md>
+            \hat{y}=a+b_1x_1+b_2x_2+\cdots+b_kx_k
+        </md>
+        The <m>a</m> and the <m>b</m>s in the equation are called <em>regression coefficients</em>.
+        <ul>
+            <li>
+                <p>
+                    <m>a</m> is the <m>y</m>-intercept
+                </p>
+            </li>
+            <li>
+                <p>
+                    <m>b_1,...,b_k</m> are the slopes in each direction
+                </p>
+            </li>
+        </ul>
+    </p>
+
+<p>
+    Each slope coefficient is the predicted change in <m>y</m> when this particular <m>x</m> increases by one unit <em>and the other x's in the equation remain constant</em>.  This means that the estimates of the <m>b</m>s depend on which other <m>x</m>s are included in the regression model.
+</p>
 
     <example>
         <title>Multiple Regression of Overhead Data</title>
-        
+        <introduction>
         <p>
             Use the dataset below to estimate and interpret the equation for Overhead when both explanatory variables,
 Machine Hours and Production Runs, are included in the regression equation.  (Use the Regression tool in Excel's built-in Analysis ToolPak add-in.)
         </p>
         <p>
-            ...insert data....
+          <url href="external/sheets/Overhead_Costs.xlsx" />
+
         </p>
-        
+        </introduction>
+        <answer>
+            <p>
+                [include solutions]
+            </p>
+        </answer>
     </example>
 
+<p>
+    The multiple regression output is very similar to simple regression output.
+</p>
+<p>
+    The standard error of estimate is essentially the standard deviation of residuals, but it is now given by the equation below, where <m>n</m> is the number of observations and <m>k</m> is the number of explanatory variables:
+    <md>
+        s_e=\sqrt{\frac{\sum e_i^2}{n-k-1}}
+    </md>
+    
+</p>
 
     <p>
         The <m>R^2</m> value is again the percentage of variation of the
@@ -422,18 +834,203 @@ extra explanatory variables are added to an equation.  So when we're doing multi
 
 
     <p>
-        ...talk about the p-value in multiple regression......
+        The p-value for each term is for the hypothesis test to see if that coefficient is different than zero.  (If the coefficient could be equal to zero, that means that we don't want that variable in our model.)
+    </p>
+    <p>
+        A low p-value (<m>\lt 0.05</m>) indicates that you can reject the null hypothesis and conclude the coefficient is non-zero.  In other words, a predictor that has a low p-value is likely to be a meaningful addition to your model because changes in the predictor's value are related to changes in the response variable.
+    </p>
+    <p>
+        Conversely, a larger p-value suggests that changes in the predictor are not associated with changes in the response (and we probably do not want that predictor variable in our model.)
     </p>
     
+</subsection>
+
+<subsection xml:id="subsec-modeling-possibilities">
+    <title>Modeling Possibilities</title>
+
+    <p>
+        We are going to examine the following potential candidates as explanatory variables for the inclusion in a multiple regression equation
+        <ul>
+            <li>
+                <p>
+                    dummy variables
+                </p>
+            </li>
+            <li>
+                <p>
+                    nonlinear transformations
+                </p>
+            </li>
+        </ul>
+    </p>
+    
+    <p>
+        The techniques in this section provide many alternative approaches to modeling the relationship between a dependent variable and potential explanatory variables.
+    </p>
+
+    <p>
+        In many applications, these techniques produce a much better fit than you could obtain without them.
+    </p>
+
 </subsection>
 
 <subsection xml:id="subsec-dummy-variables">
     <title>Dummy Variables</title>
     
 <p>
-    .....add all the other stuff at the end of this chapter.....
+    Some potential explanatory variables are categorical and cannot be measured on a quantitative scale.  However, these categorical variables are often related to the dependent variable, so they need to be included in the regression equation.
 </p>
 
+<p>
+    The trick is to use <em>dummy variables</em>.
+    <ul>
+        <li>
+            <p>
+                A dummy variable is a variable with possible values of 0 and 1.
+            </p>
+        </li>
+        <li>
+            <p>
+                It is called a <m>0-1</m> variable or an <em>indicator</em> variable.
+            </p>
+        </li>
+        <li>
+            <p>
+                It equals 1 if the observation is in a particular category and 0 if it is not.
+            </p>
+        </li>
+    </ul>
+</p>
+
+<p>
+    Categorical variables are used in two situations:
+    <ul>
+        <li>
+            <p>
+                When there are only two categories (example:  completed training, did not complete training)
+            </p>
+        </li>
+        <li>
+            <p>
+                When there are more than two categories (example:  quarters)
+                <ul>
+                    <li>
+                        <p>
+                            In this case, multiple dummy variables must be created.
+                        </p>
+                    </li>
+                </ul>
+            </p>
+        </li>
+    </ul>
+</p>
+
+<p>
+    First, you need to create dummy variables for the various categorical variables using IF functions.
+</p>
+<p>
+    Then run a regression analysis.
+</p>
+
+<p>
+    When a categorical variable has <m>k</m> levels, we need to add <m>k-1</m> additional variables to the model.
+    <ul>
+        <li>
+            <p>
+                Don't use any of the <em>original</em> categories (such as Education) that the dummy variables are based on.
+            </p>
+        </li>
+        <li>
+            <p>
+                Always use <em>one fewer dummy</em> than the number of categories for any categorical variable.
+            </p>
+        </li>
+    </ul>
+</p>
+
+<example>
+    <title>Employee Salaries</title>
+    
+    <introduction>
+        <p>
+             The Employee Salaries Excel file provides data for 35.
+employees.  Use multiple regression to predict Salary as a function of
+Age and MBA.
+        </p>
+        <p>
+             <url href="external/sheets/EmployeeSalaries.xlsx" />
+        </p>
+    </introduction>
+    
+    <answer>
+        <p>
+            [insert solutions]
+        </p>
+    </answer>
+    
+</example>
+
+</subsection>
+
+<subsection xml:id="subsec-nonlinear-transformations">
+    <title>Nonlinear Transformations</title>
+
+    <p>
+        We can transform the dependent variable (<m>y</m>) or any of
+the independent variables (<m>x</m>).
+            <image source="sheets/transforms.png" width="100%"></image>
+    </p>
+
+    <p>
+        The logarithmic transformation is one of the most
+commonly used transformations as it is easier to
+interpret. You can use natural log (LN) or log-based 10 to
+remove skewness from your dependent variable
+    </p>
+
+    <p>
+        A learning curve relates the unit of production time (or cost) to
+the cumulative volume of output since the production process
+first began.
+<ul>
+    <li>
+        <p>
+            Empirical studies indicate that production times tend to decrease by a
+relatively constant percentage every time cumulative output doubles.
+        </p>
+    </li>
+    <li>
+        <p>
+            This constant is often called the <em>learning rate</em>.
+        </p>
+    </li>
+</ul>
+    </p>
+
+
+    <example>
+        <title>The Learning Curve for
+Production of a New Product</title>
+
+<introduction>
+    <p>
+        The sata set below contains the times (in hours) to produce each batch
+of a new product at a certain company.  We want to use a multiplicative regression equation to
+estimate the learning rate for production time.
+    </p>
+    <p>
+         <url href="external/sheets/Learning_Curve.xlsx" />
+
+    </p>
+</introduction>
+        
+        <answer>
+            <p>
+                [insert solutions]
+            </p>
+        </answer>
+    </example>
+    
 </subsection>
 
   </section>

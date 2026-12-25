@@ -685,7 +685,7 @@ performed on it.
                 </li>
                 <li>
                     <p>
-                        Count the number of observations in each category.  (The resulting counts can be reported as <q>raw coutns</q> or as percentages of totals.)
+                        Count the number of observations in each category.  (The resulting counts can be reported as <q>raw counts</q> or as percentages of totals.)
                         <ul>
                             <li>
                                 <p>
@@ -1184,6 +1184,11 @@ players in the 2022 season.
         <slate xml:id="geogebra-empirical" surface="geogebra" material="vsznbtjh" material-width="1100" material-height="500"/>
         </interactive>
   </figure>
+
+  <figure>
+        <caption><p>Normal Distribution visualizing standard deviations</p> <p> <url href="https://www.desmos.com/calculator/o46blttvec">Link to Desmos</url> </p></caption>
+        <interactive xml:id="desmos-normal-stdev" desmos="o46blttvec" aspect="4:3" />
+      </figure>
 
 
   <exercise>
