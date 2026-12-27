@@ -10,10 +10,10 @@
 <introduction>
 <p>
     The file P02_50.xlsx contains the average price of gasoline in each of the 50 states for each of several years.
-(Note: You will need to manipulate the data to some extent before performing the analyses requested below.)
+(Note: You will need to <q>clean</q>/manipulate the data to some extent before performing the analyses requested below.)
 </p>
 <p>
-    [insert Excel file]
+    <url href="external/sheets/P02_50.xlsx" />
 </p>
 
 </introduction>
@@ -26,6 +26,11 @@ mean and standard deviation of these distributions change over time? If so, how 
 trends?
         </p>
     </statement>
+    <answer>
+    <p>
+    <url href="external/sheets/P02_50_Solutions.xlsx" />
+</p>
+</answer>
 </task>
 
 <task>
@@ -34,6 +39,11 @@ trends?
             In which regions of the country did gasoline prices change the most?
         </p>
     </statement>
+    <answer>
+    <p>
+    <url href="external/sheets/P02_50_Solutions.xlsx" />
+</p>
+</answer>
 </task>
 
 <task>
@@ -42,7 +52,14 @@ trends?
             In which regions of the country did gasoline prices remain relatively stable?
         </p>
     </statement>
+    <answer>
+    <p>
+    <url href="external/sheets/P02_50_Solutions.xlsx" />
+</p>
+</answer>
 </task>
+
+
 
 </exercise>
 
@@ -55,7 +72,7 @@ trends?
 been seasonally adjusted, so there might be seasonal patterns that can be discovered.
     </p>
 <p>
-    [insert Excel file]
+    <url href="external/sheets/P03_14.xlsx" />
 </p>
 
     </introduction>
@@ -63,10 +80,15 @@ been seasonally adjusted, so there might be seasonal patterns that can be discov
     <task>
         <statement>
             <p>
-                reate a new Month Name variable with values Jan, Feb, and so on. (Use Excel’s MONTH function and
+               Create a new Month Name variable with values Jan, Feb, and so on. (Use Excel's MONTH function and
 then a lookup table.)
             </p>
         </statement>
+        <answer>
+            <p>
+    <url href="external/sheets/P03_14_Solutions.xlsx" />
+</p>
+        </answer>
     </task>
 
 
@@ -77,6 +99,11 @@ then a lookup table.)
 differences across months for either the level of sales or the variability of sales?
             </p>
         </statement>
+        <answer>
+            <p>
+    <url href="external/sheets/P03_14_Solutions.xlsx" />
+</p>
+        </answer>
     </task>
     
 </exercise>

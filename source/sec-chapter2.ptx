@@ -147,6 +147,7 @@
 
     <example>
         <title>Survey Data</title>
+        <introduction>
         <p>
             The dataset linked below shows a few of the 30 responses from a questionnaire concerning certain environmental policies.
         </p>
@@ -172,6 +173,13 @@
                 </li>
             </ul>
         </p>
+        </introduction>
+
+        <answer>
+            <p>
+                [insert solution file...]
+            </p>
+        </answer>
         
     </example>
 

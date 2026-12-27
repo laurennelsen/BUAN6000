@@ -29,14 +29,14 @@
 
     
 <example>
-    <title>Relationship between [insert and insert]</title>
+    <title>Relationship between two categorical variables</title>
     
     <introduction>
     <p>
         The file linked below lists the smoking and drinking habits of 8761 adults.  (This is fictional data.)
     </p>
     <p>
-        [insert Excel file!]
+        <url href="external/sheets/Smoking_Drinking.xlsx" />
     </p>
     <p>
         We code each person in this dataset into one of three smoking and drinking categories:
@@ -62,7 +62,7 @@
 
     <answer>
         <p>
-            [include solutions....]
+           <url href="external/sheets/Smoking_Drinking_Solutions.xlsx" />
         </p>
     </answer>
     
@@ -104,7 +104,8 @@
         <introduction>
         <p>
             The file Baseball Salaries 2022 Extra.xlsx contains several extra categorical
-variables in addition to the salary data examined in the previous chapter.
+variables in addition to the salary data examined in the previous chapter:
+<url href="external/sheets/Baseball_Salaries_2022_Extra.xlsx" />
 <ul>
     <li>
         <p>
@@ -150,7 +151,53 @@ variables in addition to the salary data examined in the previous chapter.
 
         <answer>
             <p>
-                [insert solutions............]
+                There are a lot of numbers and variables to digest here, and so it's difficult to get a clear picture of differences across positions.
+            </p>
+            <p>
+                It can be helpful to see a graphical summary of this information.  Side-by-side boxplots are a good graphical way to compare the distribution of a numerical variable across categories of some categorical variables.
+            </p>
+            <p>
+                To create side-by-side box plots of salary by position:
+                <ol>
+                    <li>
+                        <p>
+                            Select data columns Position and Salary.  
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Select a box plot from the Statistical charts list on the Insert ribbon.
+                        </p>
+                    </li>
+                </ol>
+                 <image source="sheets/BoxplotSalaryPosition.png" width="100%"></image>
+            </p>
+            <p>
+                Similar results may be obtained when plotting the salary by pitcher/non-pitcher.
+                <image source="sheets/BoxplotSalaryPitcherYesNo.png" width="100%"></image>
+            </p>
+            <p>
+                <image source="sheets/BoxplotSalaryPlayoffYesNo.png" width="100%"></image>
+            </p>
+            <p>
+                Miscellanous insights from the boxplots:
+                <ul>
+                    <li>
+                        <p>
+                            Pitchers make about the same as other players (not including outliers).
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            The Yankees payroll is much larger than the payrolls for the rest of the teams.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Aside from the many outliers, the playoff teams tend to have larger payrolls than the non-playoff teams.
+                        </p>
+                    </li>
+                </ul>
             </p>
         </answer>
         
@@ -207,6 +254,10 @@ Association (PGA) Tour golf players into the file Golf Stats.xlsx.
     </p>
 
     <p>
+       <url href="external/sheets/Golf_Stats.xlsx" />
+        </p>
+
+    <p>
         The file includes yearly observations including age, earnings, events played, rounds
 played, 36-hole cuts made, top 10s, wins, statistics about efficiency in the various
 parts of the game (driving, putting, greens in regulation (GIR), and sand saves), as
@@ -246,7 +297,24 @@ well as about hole scores (eagles, birdies, pars, and bogies.)
 
     <answer>
         <p>
-            [insert solutions....]
+            The scatterplots shown below are essentially a shapeless swarm of points indicating <q>no relationship</q>.  Thus, the possibly surprising results are that age is practically unrelated to the number of events played and to earnings.
+            <image source="sheets/AgeEvents.png" width="100%"></image>
+            <image source="sheets/AgeEarnings.png" width="100%"></image>
+        </p>
+        <p>
+            The scatterplots below confirm that players who play in more events tend to earn more (although there are a number of exceptions to this pattern), and players who make more 36-hole cuts tend to earn more.
+            <image source="sheets/EarningsCutsMade.png" width="100%"></image>
+            <image source="sheets/EarningsEvents.png" width="100%"></image>
+        </p>
+        <p>
+            The scatterplots below indicate a slight positive relationship between earnings and driving length and a faint relationship between earnings and driving accuracy (which is the percent of fairways hit).
+            <image source="sheets/EarningsYardsDrive.png" width="100%"></image>
+            <image source="sheets/EarningsDrivingAccuracy.png" width="100%"></image>
+        </p>
+        <p>
+            The scatterplots below indicate a slight positive relationship between earnings and greens in regulation and a negative relationship between earnings and putting average.
+            <image source="sheets/EarningsGreens.png" width="100%"></image>
+            <image source="sheets/EarningsPutting.png" width="100%"></image>
         </p>
     </answer>
     
@@ -292,9 +360,18 @@ well as about hole scores (eagles, birdies, pars, and bogies.)
 
 <example>
 <title>Trend Line</title>
+<introduction>
+<p>
+In the file below, add a trend line to the scatterplot for Yards/Drive vs. Driving Accuracy.
 
-
-    ....insert example of adding trend line to scatterplot.....
+       <url href="external/sheets/Golf_Stats.xlsx" />
+        </p>
+        </introduction>
+        <answer>
+            <p>
+                <image source="sheets/trendlinescatter.png" width="100%"></image>
+            </p>
+        </answer>
 </example>
 
 
@@ -361,6 +438,7 @@ well as about hole scores (eagles, birdies, pars, and bogies.)
 
 <example>
 <title>Golf Statistics (Continued)</title>
+<introduction>
     <p>
         In the previous subsection, you saw how relationships between several of the golf
 variables can be detected with scatterplots.
@@ -388,6 +466,12 @@ to calculate all correlations in the table.
         </li>
     </ol>
 </p>
+</introduction>
+<answer>
+    <p>
+        <url href="external/sheets/Golf_Stats_Solutions.xlsx" />
+    </p>
+</answer>
 </example>
 
 </subsection>
